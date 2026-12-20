@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat Pump Water Heater vs Gas Tank Operating Cost Calculator (2026)</title>
+<meta name="description" content="Compare a heat pump water heater with a gas tank using UEF ratings and September 2026 EIA state prices. See annual operating cost, savings, and simple payback — with a 50-state table, worked example, and FAQ.">
+<link rel="canonical" href="https://homeheatcalc.com/heat-pump-water-heater-cost.html">
+<meta name="theme-color" content="#0b5d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeHeatCalc">
+<meta property="og:title" content="Heat Pump Water Heater vs Gas Tank Operating Cost Calculator">
+<meta property="og:description" content="UEF-based annual operating cost, savings, and simple payback for a heat pump water heater versus a gas tank.">
+<meta property="og:url" content="https://homeheatcalc.com/heat-pump-water-heater-cost.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://homeheatcalc.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Heat Pump Water Heater Cost", "item": "https://homeheatcalc.com/heat-pump-water-heater-cost.html"}
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Heat Pump Water Heater vs Gas Tank Operating Cost Calculator",
+      "url": "https://homeheatcalc.com/heat-pump-water-heater-cost.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "description": "Compares annual operating cost, savings, and simple payback of a heat pump water heater and a gas storage water heater using UEF and EIA state fuel prices."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a heat pump water heater really cost less to run than a gas tank?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At U.S. average September 2026 prices (18.17 cents/kWh and $26.05/Mcf, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $211 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year, a saving of about $303 a year. A heat pump water heater usually beats a basic gas tank in most states, but the margin shrinks where natural gas is cheap and electricity is expensive, and it depends on the UEF of the specific models being compared."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is UEF, and why can a heat pump water heater be over 3.0?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uniform Energy Factor (UEF) is the U.S. Department of Energy metric under 10 CFR 430 Subpart B Appendix E. It is the useful heat delivered in the standard 24-hour simulated-use test divided by the total energy consumed, including standby losses. A gas tank typically rates about 0.6 to 0.7, while ENERGY STAR integrated heat pump water heaters must rate at least 3.30 and many rate 3.3 to 4.1. Values above 1.0 are possible because a heat pump moves heat from surrounding air into the water instead of burning fuel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the payback period calculated, and what does it leave out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simple payback = (heat pump water heater installed cost minus gas tank installed cost minus rebates or incentives) divided by annual operating savings. With the calculator defaults ($2,500 installed for the heat pump unit versus $1,300 for the gas tank, and about $303 a year saved at U.S. average prices), payback is about 4.0 years, or about 2.3 years with a $500 rebate. It leaves out maintenance, inflation in fuel prices, cold-garage performance, and any space-heating or cooling side effects. Federal Section 25C tax credits ended December 31, 2025; state and utility rebates vary, so verify them with official sources."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a heat pump water heater work in a cold climate or garage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with caveats. Heat pump water heaters work best in a space that stays roughly 40 to 90 degrees F with adequate air volume around the unit, and most 240 V models have backup electric resistance elements for cold rooms or heavy demand. 120 V plug-in models are available with lower UEF ratings (at least 2.20 for ENERGY STAR). In an unconditioned garage or basement the unit works harder, delivers lower real-world efficiency than its label, and cools the air around it. It also needs a condensate drain or pump and, if replacing a gas tank, usually a new 240 V circuit. Ask a licensed installer about your specific space."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="HomeHeatCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.3 3.6 5 6 5 9.6a5 5 0 0 1-10 0c0-2 .8-3.2 2.3-4.7.5 1.5 1.1 2.3 2.2 3 0-3 0-5.2.5-7.9z" fill="#ffd08a"/></svg></span>
+      <span>HomeHeatCalc<small>US home heating calculators</small></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-water-heater-cost.html" aria-current="page">Heat Pump Water Heater</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><span>Heat Pump Water Heater Cost</span></p>
+    <p class="eyebrow">Water heater operating cost calculator</p>
+    <h1>Heat Pump Water Heater vs Gas Tank Operating Cost Calculator</h1>
+    <p class="lead">Both heaters deliver the same hot water; the difference is how much energy they use to do it. Enter your daily hot-water use, the UEF rating from each unit's yellow EnergyGuide label, and your state's prices to see annual cost, savings, and simple payback.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <p class="updated">Fuel prices: EIA, September 2026 (electricity released Nov 24, 2026; natural gas released Nov 30, 2026). Method: DOE Uniform Energy Factor, 10 CFR 430 Subpart B Appendix E. Last checked December 20, 2026.</p>
+
+    <section aria-label="Heat pump water heater cost calculator">
+      <div class="calc">
+        <div class="panel">
+          <p class="panel-title"><span class="dot" aria-hidden="true"></span>Your inputs</p>
+
+          <div class="field">
+            <label for="whState">State</label>
+            <select id="whState"></select>
+            <span class="hint">Sets the EIA September 2026 residential electricity and natural gas prices. Both stay editable.</span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="whElec">Electricity price</label>
+              <div class="input-wrap"><input id="whElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.17"><span class="unit">¢/kWh</span></div>
+            </div>
+            <div class="field">
+              <label for="whGas">Natural gas price</label>
+              <div class="input-wrap"><input id="whGas" type="number" inputmode="decimal" min="0" step="0.01" value="26.05"><span class="unit">$/Mcf</span></div>
+            </div>
+          </div>
+          <p class="field-note" id="whPriceNote">U.S. average, September 2026. $26.05/Mcf = $2.51 per therm (10.37 therms per Mcf).</p>
+
+          <div class="field">
+            <label for="whGallons">Daily hot water use</label>
+            <div class="input-wrap"><input id="whGallons" type="number" inputmode="decimal" min="1" step="0.1" value="64.3"><span class="unit">gal/day</span></div>
+            <span class="hint">DOE's Energy Saver reference is 64.3 gal/day (about a 3-person household). UEF draw-pattern bins use 38 (low), 55 (medium), and 84 (high) gal/day.</span>
+          </div>
+          <div class="chips" role="group" aria-label="Daily hot water presets">
+            <button type="button" data-target="whGallons" data-value="38">1–2 people · 38</button>
+            <button type="button" data-target="whGallons" data-value="55">3–4 people · 55</button>
+            <button type="button" data-target="whGallons" data-value="64.3">DOE reference · 64.3</button>
+            <button type="button" data-target="whGallons" data-value="84">5+ people · 84</button>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="whInlet">Incoming water temp</label>
+              <div class="input-wrap"><input id="whInlet" type="number" inputmode="decimal" min="32" max="90" step="1" value="58"><span class="unit">°F</span></div>
+            </div>
+            <div class="field">
+              <label for="whOutlet">Hot water setpoint</label>
+              <div class="input-wrap"><input id="whOutlet" type="number" inputmode="decimal" min="90" max="160" step="1" value="125"><span class="unit">°F</span></div>
+            </div>
+          </div>
+          <p class="field-note">DOE's UEF test uses a nominal <strong>67°F rise</strong> (58°F inlet, 125°F outlet). Your current rise: <strong id="whDtOut">67°F</strong>.</p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="whHpwhUef">Heat pump water heater UEF</label>
+              <div class="input-wrap"><input id="whHpwhUef" type="number" inputmode="decimal" min="1" step="0.05" value="3.3"><span class="unit">UEF</span></div>
+            </div>
+            <div class="field">
+              <label for="whGasUef">Gas tank UEF</label>
+              <div class="input-wrap"><input id="whGasUef" type="number" inputmode="decimal" min="0.3" max="1.2" step="0.01" value="0.64"><span class="unit">UEF</span></div>
+            </div>
+          </div>
+          <div class="chips" role="group" aria-label="Heat pump water heater UEF presets">
+            <button type="button" data-target="whHpwhUef" data-value="2.2">2.2 · 120V plug-in</button>
+            <button type="button" data-target="whHpwhUef" data-value="3.3">3.3 · ENERGY STAR min</button>
+            <button type="button" data-target="whHpwhUef" data-value="3.5">3.5 · typical</button>
+            <button type="button" data-target="whHpwhUef" data-value="3.9">3.9 · premium</button>
+          </div>
+          <p class="field-note">Gas tank UEF presets: 0.58 federal minimum (40–50 gal, medium draw) · 0.64 typical standard tank · 0.81 ENERGY STAR gas tank · 0.95 gas tankless (reference).</p>
+          <div class="chips" role="group" aria-label="Gas water heater UEF presets">
+            <button type="button" data-target="whGasUef" data-value="0.58">0.58 · fed. min</button>
+            <button type="button" data-target="whGasUef" data-value="0.64">0.64 · typical tank</button>
+            <button type="button" data-target="whGasUef" data-value="0.81">0.81 · ENERGY STAR tank</button>
+            <button type="button" data-target="whGasUef" data-value="0.95">0.95 · tankless</button>
+          </div>
+
+          <div class="field-row-3">
+            <div class="field">
+              <label for="whHpwhCost">HPWH installed cost</label>
+              <div class="input-wrap"><input id="whHpwhCost" type="number" inputmode="decimal" min="0" step="50" value="2500"><span class="unit">$</span></div>
+            </div>
+            <div class="field">
+              <label for="whGasCost">Gas tank installed cost</label>
+              <div class="input-wrap"><input id="whGasCost" type="number" inputmode="decimal" min="0" step="50" value="1300"><span class="unit">$</span></div>
+            </div>
+            <div class="field">
+              <label for="whRebate">Rebates / incentives</label>
+              <div class="input-wrap"><input id="whRebate" type="number" inputmode="decimal" min="0" step="50" value="0"><span class="unit">$</span></div>
+            </div>
+          </div>
+          <p class="field-note">ENERGY STAR's cost guide lists $1,500–$3,000 installed for a heat pump water heater and $500–$1,500 for a gas tank. Switching from gas usually adds a 240 V circuit. Rebates vary by state and utility — verify locally.</p>
+        </div>
+
+        <div data-results aria-live="polite">
+          <div class="panel result-main">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated annual operating cost</p>
+            <div class="big-num" id="whHeadline">$211 / yr</div>
+            <p class="big-sub" id="whSubline">Heat pump water heater vs gas tank at U.S. average prices</p>
+            <div class="result-grid">
+              <div class="result-tile">
+                <div class="k">Heat pump water heater</div>
+                <div class="v" id="whTileHpCost">$211</div>
+                <div class="s" id="whTileHpKwh">1,163 kWh/yr</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Gas tank</div>
+                <div class="v" id="whTileGasCost">$514</div>
+                <div class="s" id="whTileGasTherms">204.7 therms/yr</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Annual savings</div>
+                <div class="v" id="whTileSavings">$303</div>
+                <div class="s" id="whTileSavingsSub">heat pump cheaper</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Simple payback</div>
+                <div class="v" id="whTilePayback">4.0 yrs</div>
+                <div class="s" id="whTilePaybackSub">after $1,200 premium</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" style="margin-top:18px;">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Details &amp; other water heater types</p>
+            <ul class="stat-list">
+              <li><span class="k">Temperature rise</span><span class="v" id="whStatDt">67°F (58°F → 125°F)</span></li>
+              <li><span class="k">Heat delivered to water each year</span><span class="v" id="whStatHeat">13.10 MMBtu</span></li>
+              <li><span class="k">Heat pump water heater (UEF <span id="whStatHpUef">3.3</span>)</span><span class="v" id="whStatHp">1,163 kWh · $211/yr</span></li>
+              <li><span class="k">Gas tank (UEF <span id="whStatGasUef">0.64</span>)</span><span class="v" id="whStatGas">204.7 therms · $514/yr</span></li>
+              <li><span class="k">Electric resistance tank (UEF 0.93, reference)</span><span class="v" id="whStatResist">4,128 kWh · $750/yr</span></li>
+              <li><span class="k">Gas tankless (UEF 0.95, reference)</span><span class="v" id="whStatTankless">137.9 therms · $346/yr</span></li>
+              <li><span class="k">Gas price used</span><span class="v" id="whStatTherm">$2.51 / therm</span></li>
+              <li><span class="k">Installed cost premium after rebates</span><span class="v" id="whStatPremium">$1,200</span></li>
+              <li><span class="k">10-year cost (installed + 10 yrs operation)</span><span class="v" id="whStat10yr">HPWH $4,614 · Gas $6,441</span></li>
+            </ul>
+            <div class="note-box" id="whNoteBox">
+              <p><strong>What's not included</strong>Maintenance, electricity or gas price changes, cold-garage efficiency loss, space-heating or cooling side effects, ducting, condensate pump, and any electrical panel upgrade. Estimates only — not a quote or professional advice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>How this calculator works</h2>
+      <p>The comparison starts from the energy needed to heat your daily hot water, then divides by each unit's <strong>Uniform Energy Factor (UEF)</strong> — the efficiency rating printed on every yellow EnergyGuide label and measured under DOE's 10 CFR 430 Appendix E test procedure.</p>
+      <div class="formula" aria-label="Formulas used by the calculator">
+Daily heat (Btu/day)      = gallons/day × 8.33 lb/gal × ΔT (°F)
+Annual heat (Btu)         = Daily heat × 365
+
+HPWH electricity (kWh)    = Annual heat ÷ 3,412.14 ÷ UEF_hpwh
+HPWH cost ($/yr)          = kWh × Electricity price ($/kWh)
+
+Gas tank fuel (therms)    = Annual heat ÷ 100,000 ÷ UEF_gas
+Gas tank cost ($/yr)      = therms × (Gas price $/Mcf ÷ 10.37)
+
+Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ Annual savings
+      </div>
+      <ul>
+        <li><strong>UEF</strong> is a ratio: useful hot-water energy delivered ÷ total energy consumed over DOE's 24-hour simulated-use test, including standby losses. Values above 1.0 are possible because a heat pump moves heat from the surrounding air into the water instead of burning fuel.</li>
+        <li><strong>Test conditions:</strong> a nominal 67°F temperature rise (58°F inlet, 125°F outlet) and defined draw patterns of 10 (very small), 38 (low), 55 (medium), and 84 (high) gallons per day.</li>
+        <li><strong>8.33 lb/gal</strong> is the density of water used for heating calculations; DOE's test procedure uses 8.24 lb/gal at 125°F, which changes results by about 1%.</li>
+        <li><strong>10.37 therms per Mcf</strong>: EIA 2025 average heat content of delivered natural gas (1,037 Btu/cf).</li>
+      </ul>
+    </section>
+
+    <section class="prose">
+      <h2>Worked example: U.S. average prices, DOE reference hot-water use</h2>
+      <div class="example-box">
+        <h3>Inputs</h3>
+        <ul>
+          <li>Hot water use: <strong>64.3 gal/day</strong>; inlet <strong>58°F</strong>, setpoint <strong>125°F</strong> → ΔT = <strong>67°F</strong>.</li>
+          <li>Heat pump water heater UEF <strong>3.3</strong>; gas tank UEF <strong>0.64</strong>.</li>
+          <li>Electricity <strong>18.17 ¢/kWh</strong>; natural gas <strong>$26.05/Mcf</strong> ÷ 10.37 = <strong>$2.51/therm</strong> — EIA U.S. averages, September 2026.</li>
+          <li>Installed cost: HPWH <strong>$2,500</strong>, gas tank <strong>$1,300</strong>; rebates $0.</li>
+        </ul>
+        <h3>Step 1 — Heat delivered to the water</h3>
+        <p>64.3 gal/day × 8.33 lb/gal × 67°F = 35,886 Btu/day → × 365 = 13,098,563 Btu/yr = <strong>13.10 MMBtu per year</strong>.</p>
+        <h3>Step 2 — Heat pump water heater</h3>
+        <p>13.10 MMBtu ÷ UEF 3.3 = 3.97 MMBtu = <strong>1,163 kWh</strong> per year. At $0.1817/kWh: <strong>$211 per year</strong>.</p>
+        <h3>Step 3 — Gas tank</h3>
+        <p>13.10 MMBtu ÷ UEF 0.64 = 20.47 MMBtu = <strong>204.7 therms</strong> per year. At $2.512/therm: <strong>$514 per year</strong>.</p>
+        <h3>Step 4 — Savings and payback</h3>
+        <p>Annual savings: 514 − 211 = <strong>$303 per year</strong>. Installed premium: 2,500 − 1,300 = $1,200. Simple payback: 1,200 ÷ 303 = <strong>3.96 years</strong> (about 2.3 years if you receive a $500 rebate).</p>
+        <h3>Step 5 — Reference points</h3>
+        <ul>
+          <li>An electric resistance tank (UEF 0.93) would use 4,128 kWh and cost <strong>$750 per year</strong> — the heat pump saves $539 a year against it.</li>
+          <li>A gas tankless unit (UEF 0.95) would use 137.9 therms and cost <strong>$346 per year</strong>.</li>
+          <li><strong>Massachusetts</strong> (30.97¢/kWh; $31.72/Mcf = $3.06/therm): HPWH $360/yr vs gas tank $626/yr → saves $266/yr.</li>
+          <li><strong>Minnesota</strong> (17.37¢/kWh; $16.93/Mcf = $1.63/therm): HPWH $202/yr vs gas tank $334/yr → saves $132/yr.</li>
+          <li><strong>Texas</strong> (15.91¢/kWh; $39.03/Mcf = $3.76/therm): HPWH $185/yr vs gas tank $770/yr → saves $585/yr.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Heat pump water heater vs gas tank — state-by-state snapshot</h2>
+      <p class="section-lead">Annual operating cost for the DOE reference use (<strong>64.3 gal/day, 67°F rise</strong>) using EIA September 2026 residential prices, a heat pump water heater at UEF 3.3, and a gas tank at UEF 0.64. Change any input in the calculator above.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Estimated annual operating cost and savings by state (checked December 20, 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col">State</th>
+              <th scope="col" class="num">Electricity (¢/kWh)</th>
+              <th scope="col" class="num">Natural gas ($/Mcf)</th>
+              <th scope="col" class="num">Heat pump WH (UEF 3.3)</th>
+              <th scope="col" class="num">Gas tank (UEF 0.64)</th>
+              <th scope="col" class="num">Annual savings</th>
+            </tr>
+          </thead>
+          <tbody>
+<!-- STATE_TABLE_WH_START -->
+<tr class="us-row"><td class="state">U.S. average</td><td class="num">18.17</td><td class="num">26.05</td><td class="num">$211</td><td class="num">$514</td><td class="num">$303</td></tr>
+<tr><td class="state">Alabama</td><td class="num">16.64</td><td class="num">26.27</td><td class="num">$194</td><td class="num">$518</td><td class="num">$325</td></tr>
+<tr><td class="state">Alaska</td><td class="num">28.00</td><td class="num">16.15</td><td class="num">$326</td><td class="num">$319</td><td class="num">−$7</td></tr>
+<tr><td class="state">Arizona</td><td class="num">14.92</td><td class="num">26.96</td><td class="num">$174</td><td class="num">$532</td><td class="num">$359</td></tr>
+<tr><td class="state">Arkansas</td><td class="num">14.54</td><td class="num">33.33</td><td class="num">$169</td><td class="num">$658</td><td class="num">$489</td></tr>
+<tr><td class="state">California</td><td class="num">30.86</td><td class="num">—</td><td class="num">$359</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Colorado</td><td class="num">17.88</td><td class="num">16.55</td><td class="num">$208</td><td class="num">$327</td><td class="num">$119</td></tr>
+<tr><td class="state">Connecticut</td><td class="num">27.09</td><td class="num">27.94</td><td class="num">$315</td><td class="num">$551</td><td class="num">$236</td></tr>
+<tr><td class="state">Delaware</td><td class="num">18.89</td><td class="num">36.42</td><td class="num">$220</td><td class="num">$719</td><td class="num">$499</td></tr>
+<tr><td class="state">District of Columbia</td><td class="num">25.82</td><td class="num">—</td><td class="num">$300</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Florida</td><td class="num">14.74</td><td class="num">—</td><td class="num">$171</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Georgia</td><td class="num">16.27</td><td class="num">44.56</td><td class="num">$189</td><td class="num">$879</td><td class="num">$690</td></tr>
+<tr><td class="state">Hawaii</td><td class="num">48.31</td><td class="num">75.90</td><td class="num">$562</td><td class="num">$1,498</td><td class="num">$936</td></tr>
+<tr><td class="state">Idaho</td><td class="num">14.39</td><td class="num">11.77</td><td class="num">$167</td><td class="num">$232</td><td class="num">$65</td></tr>
+<tr><td class="state">Illinois</td><td class="num">19.14</td><td class="num">21.58</td><td class="num">$223</td><td class="num">$426</td><td class="num">$203</td></tr>
+<tr><td class="state">Indiana</td><td class="num">17.05</td><td class="num">21.47</td><td class="num">$198</td><td class="num">$424</td><td class="num">$225</td></tr>
+<tr><td class="state">Iowa</td><td class="num">14.99</td><td class="num">21.51</td><td class="num">$174</td><td class="num">$425</td><td class="num">$250</td></tr>
+<tr><td class="state">Kansas</td><td class="num">15.83</td><td class="num">—</td><td class="num">$184</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Kentucky</td><td class="num">13.54</td><td class="num">35.12</td><td class="num">$158</td><td class="num">$693</td><td class="num">$536</td></tr>
+<tr><td class="state">Louisiana</td><td class="num">13.33</td><td class="num">—</td><td class="num">$155</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Maine</td><td class="num">31.29</td><td class="num">—</td><td class="num">$364</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Maryland</td><td class="num">21.54</td><td class="num">—</td><td class="num">$251</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Massachusetts</td><td class="num">30.97</td><td class="num">31.72</td><td class="num">$360</td><td class="num">$626</td><td class="num">$266</td></tr>
+<tr><td class="state">Michigan</td><td class="num">23.17</td><td class="num">17.16</td><td class="num">$270</td><td class="num">$339</td><td class="num">$69</td></tr>
+<tr><td class="state">Minnesota</td><td class="num">17.37</td><td class="num">16.93</td><td class="num">$202</td><td class="num">$334</td><td class="num">$132</td></tr>
+<tr><td class="state">Mississippi</td><td class="num">14.47</td><td class="num">35.40</td><td class="num">$168</td><td class="num">$699</td><td class="num">$530</td></tr>
+<tr><td class="state">Missouri</td><td class="num">16.01</td><td class="num">34.14</td><td class="num">$186</td><td class="num">$674</td><td class="num">$488</td></tr>
+<tr><td class="state">Montana</td><td class="num">15.69</td><td class="num">13.88</td><td class="num">$183</td><td class="num">$274</td><td class="num">$91</td></tr>
+<tr><td class="state">Nebraska</td><td class="num">13.87</td><td class="num">25.54</td><td class="num">$161</td><td class="num">$504</td><td class="num">$343</td></tr>
+<tr><td class="state">Nevada</td><td class="num">13.25</td><td class="num">15.73</td><td class="num">$154</td><td class="num">$310</td><td class="num">$156</td></tr>
+<tr><td class="state">New Hampshire</td><td class="num">29.17</td><td class="num">—</td><td class="num">$339</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">New Jersey</td><td class="num">24.64</td><td class="num">19.26</td><td class="num">$287</td><td class="num">$380</td><td class="num">$93</td></tr>
+<tr><td class="state">New Mexico</td><td class="num">16.96</td><td class="num">—</td><td class="num">$197</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">New York</td><td class="num">28.42</td><td class="num">28.70</td><td class="num">$331</td><td class="num">$566</td><td class="num">$236</td></tr>
+<tr><td class="state">North Carolina</td><td class="num">15.41</td><td class="num">—</td><td class="num">$179</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">North Dakota</td><td class="num">14.29</td><td class="num">27.02</td><td class="num">$166</td><td class="num">$533</td><td class="num">$367</td></tr>
+<tr><td class="state">Ohio</td><td class="num">19.09</td><td class="num">—</td><td class="num">$222</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Oklahoma</td><td class="num">15.22</td><td class="num">44.30</td><td class="num">$177</td><td class="num">$874</td><td class="num">$697</td></tr>
+<tr><td class="state">Oregon</td><td class="num">15.73</td><td class="num">20.54</td><td class="num">$183</td><td class="num">$405</td><td class="num">$222</td></tr>
+<tr><td class="state">Pennsylvania</td><td class="num">22.20</td><td class="num">26.42</td><td class="num">$258</td><td class="num">$521</td><td class="num">$263</td></tr>
+<tr><td class="state">Rhode Island</td><td class="num">29.93</td><td class="num">30.65</td><td class="num">$348</td><td class="num">$605</td><td class="num">$257</td></tr>
+<tr><td class="state">South Carolina</td><td class="num">16.50</td><td class="num">28.88</td><td class="num">$192</td><td class="num">$570</td><td class="num">$378</td></tr>
+<tr><td class="state">South Dakota</td><td class="num">16.31</td><td class="num">17.00</td><td class="num">$190</td><td class="num">$336</td><td class="num">$146</td></tr>
+<tr><td class="state">Tennessee</td><td class="num">13.29</td><td class="num">22.17</td><td class="num">$155</td><td class="num">$438</td><td class="num">$283</td></tr>
+<tr><td class="state">Texas</td><td class="num">15.91</td><td class="num">39.03</td><td class="num">$185</td><td class="num">$770</td><td class="num">$585</td></tr>
+<tr><td class="state">Utah</td><td class="num">13.41</td><td class="num">12.63</td><td class="num">$156</td><td class="num">$249</td><td class="num">$93</td></tr>
+<tr><td class="state">Vermont</td><td class="num">24.83</td><td class="num">32.37</td><td class="num">$289</td><td class="num">$639</td><td class="num">$350</td></tr>
+<tr><td class="state">Virginia</td><td class="num">17.74</td><td class="num">—</td><td class="num">$206</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Washington</td><td class="num">15.00</td><td class="num">20.95</td><td class="num">$174</td><td class="num">$413</td><td class="num">$239</td></tr>
+<tr><td class="state">West Virginia</td><td class="num">16.23</td><td class="num">35.00</td><td class="num">$189</td><td class="num">$691</td><td class="num">$502</td></tr>
+<tr><td class="state">Wisconsin</td><td class="num">19.42</td><td class="num">17.00</td><td class="num">$226</td><td class="num">$336</td><td class="num">$110</td></tr>
+<tr><td class="state">Wyoming</td><td class="num">14.96</td><td class="num">—</td><td class="num">$174</td><td class="num">—</td><td class="num">—</td></tr>
+<!-- STATE_TABLE_WH_END -->
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Heat pump cost = 13.0986 MMBtu ÷ 3.3 × 293.07 kWh/MMBtu × price. Gas tank cost = 13.0986 MMBtu ÷ 0.64 × 10 therms/MMBtu × (gas $/Mcf ÷ 10.37). “—” means EIA did not publish a September 2026 residential natural gas price for that state; enter your own rate above. Negative savings mean the gas tank is cheaper at that state's prices.</p>
+    </section>
+
+    <section>
+      <h2>Efficiency and cost reference</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Water heater type</th>
+              <th scope="col">UEF threshold / typical</th>
+              <th scope="col">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Integrated heat pump water heater (240 V)</td><td><strong>≥ 3.30</strong> ENERGY STAR; typical 3.3–4.1</td><td>Most common heat pump type; uses surrounding air; needs ~1,000 cu ft of air space and a condensate drain.</td></tr>
+            <tr><td>120 V plug-in heat pump water heater</td><td><strong>≥ 2.20</strong> ENERGY STAR</td><td>Fits an existing 120 V outlet; lower efficiency and slower recovery than 240 V models.</td></tr>
+            <tr><td>Split-system heat pump water heater</td><td><strong>≥ 2.20</strong> ENERGY STAR</td><td>Compressor outdoors; useful in tight or cold spaces.</td></tr>
+            <tr><td>Gas storage tank (20–55 gal)</td><td>~0.58 federal minimum (medium draw); typical 0.60–0.70; <strong>≥ 0.81</strong> ENERGY STAR (medium), ≥ 0.86 (high)</td><td>Standby losses lower the rating; condensing/ENERGY STAR tanks are higher.</td></tr>
+            <tr><td>Gas tankless</td><td><strong>≥ 0.95</strong> ENERGY STAR</td><td>No standby tank loss, but higher installed cost and flow limits.</td></tr>
+            <tr><td>Electric resistance tank</td><td>~0.92–0.95 (reference 0.93)</td><td>Cheapest to buy; highest operating cost of the electric options.</td></tr>
+            <tr><td>2029 federal standard (electric storage)</td><td><strong>2.30</strong> UEF for &gt;20–55 gal; 2.50 for &gt;55–120 gal</td><td>Applies to units manufactured on or after May 6, 2029; in practice moves most electric tanks to heat-pump technology.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Sources: ENERGY STAR Water Heater Key Product Criteria (Version 5.0, effective April 18, 2023); DOE final rule 89 FR 37778 (May 6, 2024); eCFR 10 CFR 430.32(d) and Appendix E. Installed-cost ranges: ENERGY STAR, “Is a Heat Pump Water Heater Right for Your Home?” ($1,500–$3,000 HPWH; $500–$1,500 gas tank, 2024).</p>
+    </section>
+
+    <section>
+      <h2>Data &amp; sources</h2>
+      <div class="panel">
+        <ul class="source-list">
+          <li><strong>Electricity:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — <strong>September 2026</strong> data, released <strong>November 24, 2026</strong> (next release December 23, 2026). U.S. residential average 18.17 ¢/kWh. Checked December 20, 2026.</li>
+          <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — <strong>September 2026</strong> data, released <strong>November 30, 2026</strong> (next release December 31, 2026). U.S. average $26.05/Mcf. <a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a>: 1 Mcf = 10.37 therms (1,037 Btu/cf 2025 average; September 2026: 1,033 Btu/cf).</li>
+          <li><strong>UEF test method:</strong> <a href="https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430/subpart-B/appendix-Appendix%20E%20to%20Subpart%20B%20of%20Part%20430" rel="noopener">10 CFR Part 430, Subpart B, Appendix E — Uniform Test Method for Measuring the Energy Consumption of Water Heaters</a> (nominal 67°F rise, 58°F inlet, 125°F outlet; draw patterns 10/38/55/84 gal/day).</li>
+          <li><strong>Efficiency criteria:</strong> <a href="https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria" rel="noopener">ENERGY STAR — Water Heater Key Product Criteria</a> (integrated HPWH UEF ≥ 3.30; 120 V and split-system ≥ 2.20; gas storage ≥ 0.81/0.86; gas tankless ≥ 0.95); <a href="https://www.energystar.gov/products/ask-the-experts/what-uniform-energy-factor-and-why-does-it-matter" rel="noopener">ENERGY STAR — What is Uniform Energy Factor?</a> (HPWH UEF 3.3–4.1; traditional water heaters 0.63–0.95).</li>
+          <li><strong>Installed costs:</strong> <a href="https://www.energystar.gov/products/ask-the-experts/heat-pump-water-heater-right-your-home" rel="noopener">ENERGY STAR — Is a Heat Pump Water Heater Right for Your Home?</a> (HPWH $1,500–$3,000; gas tank $500–$1,500; annual fuel cost ranges).</li>
+          <li><strong>2029 standards:</strong> DOE final rule, <a href="https://www.federalregister.gov/documents/2024/05/06/2024-09209/energy-conservation-program-energy-conservation-standards-for-consumer-water-heaters" rel="noopener">89 FR 37778 (May 6, 2024)</a> — electric storage UEF 2.30 (&gt;20–55 gal) / 2.50 (&gt;55–120 gal) for products manufactured on or after May 6, 2029.</li>
+          <li><strong>Btu conversion:</strong> U.S. EIA, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412 Btu; 1 therm = 100,000 Btu).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>Does a heat pump water heater really cost less to run than a gas tank?</summary>
+          <p>At U.S. average September 2026 prices (18.17¢/kWh and $26.05/Mcf, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $211 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year — a saving of about $303 a year. A heat pump water heater usually beats a basic gas tank in most states, but the margin shrinks where natural gas is cheap and electricity is expensive, and it depends on the UEF of the specific models being compared.</p>
+        </details>
+        <details>
+          <summary>What is UEF, and why can a heat pump water heater be over 3.0?</summary>
+          <p>Uniform Energy Factor (UEF) is the U.S. Department of Energy metric under 10 CFR 430 Subpart B Appendix E. It is the useful heat delivered in the standard 24-hour simulated-use test divided by the total energy consumed, including standby losses. A gas tank typically rates about 0.6 to 0.7, while ENERGY STAR integrated heat pump water heaters must rate at least 3.30 and many rate 3.3 to 4.1. Values above 1.0 are possible because a heat pump moves heat from surrounding air into the water instead of burning fuel.</p>
+        </details>
+        <details>
+          <summary>How is the payback period calculated, and what does it leave out?</summary>
+          <p>Simple payback = (heat pump water heater installed cost − gas tank installed cost − rebates or incentives) ÷ annual operating savings. With the calculator defaults ($2,500 installed for the heat pump unit versus $1,300 for the gas tank, and about $303 a year saved at U.S. average prices), payback is about 4.0 years, or about 2.3 years with a $500 rebate. It leaves out maintenance, inflation in fuel prices, cold-garage performance, and any space-heating or cooling side effects. Federal Section 25C tax credits ended December 31, 2025; state and utility rebates vary, so verify them with official sources.</p>
+        </details>
+        <details>
+          <summary>Will a heat pump water heater work in a cold climate or garage?</summary>
+          <p>Yes, with caveats. Heat pump water heaters work best in a space that stays roughly 40 to 90°F with adequate air volume around the unit, and most 240 V models have backup electric resistance elements for cold rooms or heavy demand. 120 V plug-in models are available with lower UEF ratings (at least 2.20 for ENERGY STAR). In an unconditioned garage or basement the unit works harder, delivers lower real-world efficiency than its label, and cools the air around it. It also needs a condensate drain or pump and, if replacing a gas tank, usually a new 240 V circuit. Ask a licensed installer about your specific space.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>Related calculators</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Heat Pump vs Gas Furnace Operating Cost</h3>
+          <p>Compare space-heating costs with seasonal COP and furnace AFUE, using the same state prices.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Tankless Water Heater Sizing Calculator</h3>
+          <p>Another water heater option: size a gas or electric tankless unit for your winter groundwater.</p>
+          <a class="card-link" href="tankless-water-heater-sizing.html">Open the calculator</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="updated">Last updated: December 20, 2026. Prices are historical averages and change monthly or weekly — re-check before buying. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">HomeHeatCalc</span>
+        <p>Free, independent US calculators for home heating and water-heating costs, built on public EIA and DOE data. No sign-up, no email wall.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
+          <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
+          <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="index.html">All calculators</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 20, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>© 2026 HomeHeatCalc. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/calculators.js" defer></script>
+</body>
+</html>

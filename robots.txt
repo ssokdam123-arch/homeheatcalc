@@ -1,0 +1,16 @@
+# robots.txt for HomeHeatCalc
+# All crawlers, including Google AdSense crawlers, may index the whole site.
+
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://homeheatcalc.com/sitemap.xml

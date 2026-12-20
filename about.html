@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About HomeHeatCalc — Methodology, Data Sources &amp; Editorial Standards</title>
+<meta name="description" content="How HomeHeatCalc works: operating purpose, formulas, official EIA and DOE data sources with dates, update schedule, and editorial standards.">
+<link rel="canonical" href="https://homeheatcalc.com/about.html">
+<meta name="theme-color" content="#0b5d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeHeatCalc">
+<meta property="og:title" content="About HomeHeatCalc — Methodology &amp; Data Sources">
+<meta property="og:description" content="Operating purpose, formulas, official EIA and DOE data sources, and editorial standards.">
+<meta property="og:url" content="https://homeheatcalc.com/about.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://homeheatcalc.com/"},
+        {"@type": "ListItem", "position": 2, "name": "About", "item": "https://homeheatcalc.com/about.html"}
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "name": "About HomeHeatCalc",
+      "url": "https://homeheatcalc.com/about.html",
+      "description": "Operating purpose, methodology, official EIA and DOE data sources, and editorial standards for HomeHeatCalc.",
+      "isPartOf": {"@type": "WebSite", "name": "HomeHeatCalc", "url": "https://homeheatcalc.com/"}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="HomeHeatCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.3 3.6 5 6 5 9.6a5 5 0 0 1-10 0c0-2 .8-3.2 2.3-4.7.5 1.5 1.1 2.3 2.2 3 0-3 0-5.2.5-7.9z" fill="#ffd08a"/></svg></span>
+      <span>HomeHeatCalc<small>US home heating calculators</small></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><span>About</span></p>
+    <p class="eyebrow">About &amp; methodology</p>
+    <h1>About HomeHeatCalc</h1>
+    <p class="lead">HomeHeatCalc is an independent, free-to-use website that turns public U.S. energy data into plain-English calculators for home heating and water-heating costs.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap narrow prose">
+    <p class="updated">Last updated: December 20, 2026</p>
+
+    <h2>Why this site exists</h2>
+    <p>Choosing between a heat pump and a gas furnace, sizing a tankless water heater, or deciding whether a heat pump water heater is worth the extra cost usually starts with the same question: <em>how much will it cost to run?</em> Manufacturer brochures quote efficiency ratings, utility bills show averages, and forum answers often rely on stale fuel prices. Our aim is simpler: show the arithmetic openly, use official U.S. government data with its date attached, and let you put in your own numbers.</p>
+    <p>We do not sell HVAC equipment, install systems, or accept payment for rankings. The calculators are free and require no account. The site is supported by display advertising, which never changes the calculations or results a page shows.</p>
+
+    <h2>What you will find here</h2>
+    <ul>
+      <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Operating Cost Calculator</a> — compares annual space-heating cost using your state's EIA prices, heat pump seasonal COP (from HSPF2), and furnace AFUE; also shows propane and heating oil furnaces and the break-even COP.</li>
+      <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing Calculator</a> — adds up simultaneous fixture flow, applies your winter groundwater temperature, and returns the temperature rise, peak GPM, required BTU/h (or kW and amps), and unit size class.</li>
+      <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater vs Gas Tank Operating Cost Calculator</a> — compares annual operating cost using Uniform Energy Factor (UEF), then estimates simple payback from installed costs and any rebates you enter.</li>
+    </ul>
+
+    <h2>Methodology</h2>
+    <p>Every calculator page repeats its formulas, units, and assumptions. In brief:</p>
+
+    <h3>1. Space heating — heat pump vs combustion furnace</h3>
+    <div class="formula">
+Heat pump kWh  = Demand (MMBtu) × 293.07 ÷ COP
+Gas therms     = Demand (MMBtu) × 10 ÷ (AFUE ÷ 100)
+Gas cost       = therms × (Gas price $/Mcf ÷ 10.37)
+Break-even COP = heat pump cost at COP 1.0 ÷ gas furnace cost
+    </div>
+    <p>293.07 kWh per MMBtu comes from 1,000,000 Btu ÷ 3,412.14 Btu/kWh. One therm equals 100,000 Btu. EIA's 2025 average heat content of delivered natural gas is 1,037 Btu per cubic foot, so 1 Mcf = 10.37 therms (EIA FAQ #45). Seasonal COP is converted from HSPF2 by dividing by 3.412. Propane and heating oil use EIA's heat contents of 91,452 and 138,500 Btu per gallon. Heating demand in the preset buttons is based on EIA's 2020 Residential Energy Consumption Survey: the average U.S. household that heats used 34.4 MMBtu of site energy for space heating (natural gas homes 46.7, electric homes 11.7, fuel-oil homes 64.6, propane homes 50.8).</p>
+
+    <h3>2. Tankless water heater sizing</h3>
+    <div class="formula">
+ΔT (°F)               = Outlet temperature − Incoming temperature
+Peak flow (GPM)       = Σ (fixture quantity × fixture flow)
+Required heat (BTU/h) = 500 × GPM × ΔT
+Gas input (BTU/h)     = Required heat ÷ efficiency
+Electric kW           = Required heat ÷ 3,412.14 ÷ 0.99
+Amps                  = kW × 1,000 ÷ voltage
+    </div>
+    <p>The 500 constant is 8.33 lb per gallon × 60 minutes per hour × 1 Btu per lb per °F (≈500.4), the same relationship used in the DOE/PNNL Building America instantaneous water heater sizing tool. Fixture flow defaults come from ASHRAE flow-rate ranges published by PNNL and DOE's tankless measure guideline. State groundwater presets use the colder end of the Rinnai U.S. groundwater map (2022), which reproduces the EPA shallow groundwater map (after Collins, 1925). Manufacturer GPM ratings are measured at a 67°F rise (58°F in, 125°F out) under DOE test procedures.</p>
+
+    <h3>3. Water heaters — UEF operating cost and payback</h3>
+    <div class="formula">
+Daily heat (Btu)       = gallons/day × 8.33 lb/gal × ΔT
+Annual heat (Btu)      = Daily heat × 365
+Electricity (kWh)      = Annual heat ÷ 3,412.14 ÷ UEF
+Gas fuel (therms)      = Annual heat ÷ 100,000 ÷ UEF
+Simple payback (years) = (HPWH installed − gas installed − rebates) ÷ annual savings
+    </div>
+    <p>UEF is the U.S. Department of Energy's Uniform Energy Factor under 10 CFR Part 430, Subpart B, Appendix E. The test uses a nominal 67°F temperature rise (58°F inlet to 125°F outlet) and draw patterns of 10, 38, 55, and 84 gallons per day; the default of 64.3 gallons per day follows DOE Energy Saver's reference example. We use 8.33 lb/gal for water density (the DOE test procedure uses 8.24 lb/gal at 125°F, a difference of about 1%).</p>
+
+    <h2>Official data sources</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Data</th><th scope="col">Source</th><th scope="col">Data period</th><th scope="col">Released</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Residential electricity prices by state and U.S.</td><td><a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">EIA Electric Power Monthly, Table 5.6.A</a></td><td>September 2026</td><td>Nov 24, 2026</td></tr>
+          <tr><td>Residential natural gas prices by state and U.S.</td><td><a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">EIA Natural Gas Monthly, Average Residential Price</a></td><td>September 2026</td><td>Nov 30, 2026</td></tr>
+          <tr><td>Natural gas heat content</td><td><a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_epg0_vgth_btucf_a.htm" rel="noopener">EIA Heat Content of Natural Gas Delivered to Consumers</a>; <a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a></td><td>Annual 2025 (1,037 Btu/cf); Sept 2026 (1,033)</td><td>Nov 30, 2026</td></tr>
+          <tr><td>Residential propane prices</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td><td>Week of Dec 14, 2026</td><td>Dec 16, 2026</td></tr>
+          <tr><td>Residential heating oil prices</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td><td>Week of Dec 14, 2026</td><td>Dec 16, 2026</td></tr>
+          <tr><td>Fuel Btu conversion factors</td><td><a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">EIA Energy Explained — British thermal units</a></td><td>Current factors</td><td>—</td></tr>
+          <tr><td>Household heating energy use</td><td><a href="https://www.eia.gov/consumption/residential/data/2020/state/pdf/ce3.1.st.pdf" rel="noopener">EIA 2020 Residential Energy Consumption Survey, Table CE3.1</a></td><td>2020 survey</td><td>Jun 2023 (final Mar 2024)</td></tr>
+          <tr><td>Water heater UEF test procedure</td><td><a href="https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430/subpart-B/appendix-Appendix%20E%20to%20Subpart%20B%20of%20Part%20430" rel="noopener">10 CFR Part 430, Subpart B, Appendix E</a></td><td>Current eCFR</td><td>—</td></tr>
+          <tr><td>Water heater efficiency criteria</td><td><a href="https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria" rel="noopener">ENERGY STAR Water Heater Key Product Criteria (v5.0)</a></td><td>Effective Apr 18, 2023</td><td>—</td></tr>
+          <tr><td>Furnace AFUE standards</td><td><a href="https://www.federalregister.gov/documents/2023/12/18/2023-25514/energy-conservation-program-energy-conservation-standards-for-consumer-furnaces" rel="noopener">DOE final rule, 88 FR 87502 (Dec 18, 2023)</a>; <a href="https://www.energy.gov/cmei/buildings/consumer-furnaces" rel="noopener">energy.gov Consumer Furnaces</a></td><td>80% now; 95% from Dec 18, 2028</td><td>Dec 18, 2023</td></tr>
+          <tr><td>Heat pump HSPF2 standards &amp; cold-climate criteria</td><td><a href="https://www.ahrinet.org/advocacy/residential-heat-pumps" rel="noopener">AHRI Residential Heat Pumps</a>; <a href="https://www.energystar.gov/products/air_source_heat_pumps/key-product-criteria" rel="noopener">ENERGY STAR Heat Pump Key Product Criteria</a></td><td>2023 national standard; current ENERGY STAR</td><td>—</td></tr>
+          <tr><td>Tankless sizing formula &amp; fixture flow rates</td><td><a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">PNNL Building America Solution Center — DHW Instantaneous Sizing</a>; <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">DOE Measure Guideline: Transitioning to a Tankless Water Heater (2012)</a></td><td>Current tool / 2012 guideline</td><td>—</td></tr>
+          <tr><td>Groundwater temperature map</td><td><a href="https://www.rinnai.ca/download/download?filename=Condensing+Group+Water+Temperature+Guide+US+and+Canada.pdf&amp;path=%2Fs--mf1nDZGN--%2Fq9skyf0gbfxyyuvgba9h.pdf" rel="noopener">Rinnai U.S. &amp; Canada Ground Water Temperature Map (08/2022)</a>, based on the EPA shallow groundwater map</td><td>2022 map</td><td>Aug 2022</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">All sources were last accessed and checked on December 20, 2026. EIA publishes electricity and natural gas data about two months after the month ends and heating-fuel prices weekly during the heating season (October–March).</p>
+
+    <h2>Update schedule and accuracy</h2>
+    <ul>
+      <li><strong>Electricity and natural gas:</strong> EIA releases new monthly data at the end of each month (electricity around the 24th–26th, natural gas on the last business day). We refresh the state tables and checked dates after each release cycle.</li>
+      <li><strong>Propane and heating oil:</strong> EIA releases weekly during the heating season (Wednesdays). We refresh during the winter and note the exact week used.</li>
+      <li><strong>Standards and programs:</strong> when DOE or ENERGY STAR changes an efficiency threshold or compliance date, we update the relevant page and record the change date.</li>
+      <li><strong>Corrections:</strong> if you find an error, please tell us through the <a href="contact.html">contact page</a> with the page URL and source. Verified corrections are made promptly and noted on the page.</li>
+    </ul>
+
+    <h2>Editorial standards</h2>
+    <ul>
+      <li><strong>No invented numbers.</strong> Every fuel price, standard, and conversion factor traces to a linked government or standards-body source with a data period.</li>
+      <li><strong>Show the math.</strong> Each calculator publishes its formulas, a reproducible worked example, and a plain-language explanation of assumptions and limits.</li>
+      <li><strong>Keep inputs editable.</strong> Prefilled state averages are starting points; you can replace every price and efficiency rating with the numbers on your bill or EnergyGuide label.</li>
+      <li><strong>Separate estimates from advice.</strong> Results are planning estimates, not quotes, engineering designs, or tax, legal, or safety advice. See our <a href="disclaimer.html">disclaimer</a>.</li>
+      <li><strong>Independence.</strong> We do not accept payment for inclusion, rankings, or favorable results. Advertising is separated from editorial content and does not influence calculations.</li>
+    </ul>
+
+    <h2>About the publisher</h2>
+    <p>HomeHeatCalc is an independent website published by a small editorial team focused on practical, data-driven home-energy tools. The site runs on this domain, <strong>homeheatcalc.com</strong>, and does not operate any other brands. Questions, corrections, and partnership inquiries are welcome via our <a href="contact.html">contact page</a> or <a href="mailto:contact@homeheatcalc.com">contact@homeheatcalc.com</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">HomeHeatCalc</span>
+        <p>Free, independent US calculators for home heating and water-heating costs, built on public EIA and DOE data. No sign-up, no email wall.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
+          <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
+          <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="index.html">All calculators</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 20, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>© 2026 HomeHeatCalc. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
