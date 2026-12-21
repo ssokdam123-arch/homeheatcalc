@@ -29,6 +29,18 @@
     return DATA.states[code] || DATA.us;
   }
 
+  function initialCode(select) {
+    var code = select.getAttribute ? select.getAttribute('data-default-state') : null;
+    var search = (window.location && window.location.search) ? window.location.search : '';
+    var m = /[?&]state=([A-Za-z]{2})(?:&|$)/.exec(search);
+    if (m) { code = m[1]; }
+    if (code) {
+      code = String(code).toUpperCase();
+      if (code === 'US' || Object.prototype.hasOwnProperty.call(DATA.states, code)) { return code; }
+    }
+    return 'US';
+  }
+
   function fillStates(select, usLabel) {
     if (!select) { return; }
     var html = '<option value="US">' + (usLabel || 'U.S. average') + '</option>';
@@ -39,7 +51,7 @@
       html += '<option value="' + k + '">' + DATA.states[k].name + '</option>';
     });
     select.innerHTML = html;
-    select.value = 'US';
+    select.value = initialCode(select);
   }
 
   function updateChips() {
