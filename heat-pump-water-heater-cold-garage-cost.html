@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat Pump Water Heater in a Cold Garage: Cost & Efficiency Penalty Calculator (2026)</title>
+<meta name="description" content="Estimate how much a cold garage, basement, or unconditioned space raises heat pump water heater operating cost. Based on ORNL and NREL placement research with EIA state prices.">
+<link rel="canonical" href="https://homeheatcalc.com/heat-pump-water-heater-cold-garage-cost.html">
+<meta name="theme-color" content="#0b5d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeHeatCalc">
+<meta property="og:title" content="Heat Pump Water Heater in a Cold Garage — Cost Calculator">
+<meta property="og:description" content="Cold garage = lower HPWH efficiency, and resistance-only below ~45°F. Estimate the annual cost with EIA state prices.">
+<meta property="og:url" content="https://homeheatcalc.com/heat-pump-water-heater-cold-garage-cost.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Heat Pump Water Heater in a Cold Garage — Cost Calculator — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://homeheatcalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Heat Pump Water Heater Cost",
+          "item": "https://homeheatcalc.com/heat-pump-water-heater-cost.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cold Garage",
+          "item": "https://homeheatcalc.com/heat-pump-water-heater-cold-garage-cost.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "name": "Heat Pump Water Heater in a Cold Garage Operating Cost Calculator",
+      "url": "https://homeheatcalc.com/heat-pump-water-heater-cold-garage-cost.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Estimates how a cold garage, basement, or other unconditioned space changes heat pump water heater efficiency and annual operating cost using ORNL and NREL placement research and EIA state electricity prices.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/heat-pump-water-heater-cold-garage-cost.html"
+      },
+      "featureList": [
+        "Cold-space efficiency derate estimate",
+        "Resistance-heat lockout below 45°F",
+        "Annual cost and comparison with a gas tank",
+        "State EIA electricity prices"
+      ],
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-23",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "dateModified": "2026-12-23",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a heat pump water heater work in a cold garage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with a penalty. Integrated heat pump water heaters use a heat pump as long as the air around the unit stays above roughly 45°F; below that temperature most 240 V models switch to electric resistance elements, which use about three times more electricity for the same hot water. In an unconditioned garage the heat pump runs at lower efficiency than its yellow EnergyGuide UEF, and it cools the air around it by roughly 1.4–1.7°C per heating cycle (about 3% of COP in the ORNL garage study). Check your model's rated ambient operating range; many are listed for 45–120°F ambient. Modeled numbers on this page are estimates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much extra does a cold garage cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the ORNL garage study, daily COP changed by about 10% for every 8°C (14.4°F) of ambient temperature around 20°C (68°F) while the heat pump was running. Relative to the 67.5°F rating room, that works out to roughly 16% lower efficiency at 45°F and about 23% lower at 35°F. At U.S. average September 2026 prices (18.17¢/kWh) and 64.3 gal/day, a UEF 3.3 unit that is rated at $211 a year would cost about $251 in a 45°F garage. Below the 45°F lockout temperature the heat pump stops and the estimate jumps to about $698 a year (3,839 kWh), which is more than a UEF 0.64 gas tank at $514."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What temperature is too cold for a heat pump water heater?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 45°F (7.2°C) is the common low-temperature cutoff for integrated 240 V heat pump water heaters. NREL's laboratory evaluation found the heat pump generally cuts off at 45°F and electric resistance elements are used exclusively below that temperature; the ORNL garage unit switched to backup heat below 7.2°C entering-air temperature. Actual cutoffs vary by model, and some units resume heat-pump operation at higher or lower temperatures. Read your model's specification sheet and measure the winter air temperature where the unit will sit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an unheated basement better than a garage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes. NREL's regional analysis found unconditioned basements are buffered by the ground and conditioned space, stay less variable than garages, and keep a heat pump water heater above its cutout temperature more of the year. A garage swings with outdoor weather and a garage door opening on a cold day can drop the inlet air enough to trigger resistance heat. Any unheated space also needs a condensate drain or pump, and the unit will cool that space slightly."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9019975975881056" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QXSB87JF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QXSB87JF2');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="HomeHeatCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.3 3.6 5 6 5 9.6a5 5 0 0 1-10 0c0-2 .8-3.2 2.3-4.7.5 1.5 1.1 2.3 2.2 3 0-3 0-5.2.5-7.9z" fill="#ffd08a"/></svg></span>
+      <span>HomeHeatCalc<small>US home heating calculators</small></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a><span class="sep">/</span><span>Cold Garage</span></p>
+    <p class="eyebrow">HPWH placement &amp; cold-space calculator</p>
+    <h1>Heat Pump Water Heater in a Cold Garage: Operating Cost Calculator</h1>
+
+  <div class="answer-box" aria-label="Quick answer">
+    <p><strong>Quick answer:</strong> At U.S. average September 2026 prices (18.17¢/kWh) and 64.3 gal/day, a UEF 3.3 heat pump water heater rated at $211 a year costs about $251 in a 45°F garage (effective UEF ≈ 2.78, estimate) — still about $264 a year less than a UEF 0.64 gas tank at $514.</p>
+    <p>Below about 45°F ambient the heat pump locks out and resistance heat takes over: at 40°F the same unit uses about 3,839 kWh and costs about $698 a year, so the gas tank becomes about $183 a year cheaper.</p>
+    <p class="answer-note">Estimate based on ORNL HPWH placement research (10% COP per 8°C / 14.4°F around 68°F) and NREL lab testing (≈45°F heat-pump cutoff) plus EIA September 2026 prices. Last checked December 23, 2026. Not a manufacturer rating — check your model's spec sheet.</p>
+  </div>
+    <p class="lead">A heat pump water heater's yellow EnergyGuide UEF is measured in a ~67.5°F test room. In a cold garage it works harder, and below roughly 45°F the heat pump shuts off and electric resistance heat does the job. Pick your state, daily hot-water use, rated UEF, and the air temperature around the unit to estimate the real annual cost and how it compares with a gas tank.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <p class="updated">Estimate method: ORNL HPWH placement study (Munk et al., 2014) and NREL laboratory evaluation (Sparn et al., 2015); prices: EIA, September 2026. Last checked December 23, 2026.</p>
+
+    <section aria-label="Cold garage heat pump water heater calculator">
+      <div class="calc">
+        <div class="panel">
+          <p class="panel-title"><span class="dot" aria-hidden="true"></span>Your inputs</p>
+
+          <div class="field">
+            <label for="cgState">State</label>
+            <select id="cgState"></select>
+            <span class="hint">Sets the EIA September 2026 residential electricity and natural gas prices. Both stay editable.</span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="cgElec">Electricity price</label>
+              <div class="input-wrap"><input id="cgElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.17"><span class="unit">¢/kWh</span></div>
+            </div>
+            <div class="field">
+              <label for="cgGas">Natural gas price</label>
+              <div class="input-wrap"><input id="cgGas" type="number" inputmode="decimal" min="0" step="0.01" value="26.05"><span class="unit">$/Mcf</span></div>
+            </div>
+          </div>
+          <p class="field-note" id="cgPriceNote">U.S. average, September 2026. Natural gas converts at 10.37 therms per Mcf.</p>
+
+          <div class="field">
+            <label for="cgAmbient">Air temperature around the water heater</label>
+            <div class="input-wrap"><input id="cgAmbient" type="number" inputmode="decimal" min="20" max="100" step="1" value="45"><span class="unit">°F</span></div>
+            <span class="hint">Use the winter low where the unit sits. Below about 45°F most 240 V integrated units lock out the heat pump and use resistance elements only (NREL). Measure with a cheap thermometer for a day or two in January.</span>
+          </div>
+          <div class="chips" role="group" aria-label="Ambient temperature presets">
+            <button type="button" data-target="cgAmbient" data-value="68">Conditioned 68°F</button>
+            <button type="button" data-target="cgAmbient" data-value="60">Basement 60°F</button>
+            <button type="button" data-target="cgAmbient" data-value="50">Mild garage 50°F</button>
+            <button type="button" data-target="cgAmbient" data-value="45">Cold garage 45°F</button>
+            <button type="button" data-target="cgAmbient" data-value="40">Very cold 40°F</button>
+            <button type="button" data-target="cgAmbient" data-value="32">Freezing 32°F</button>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="cgGallons">Daily hot water use</label>
+              <div class="input-wrap"><input id="cgGallons" type="number" inputmode="decimal" min="1" step="0.1" value="64.3"><span class="unit">gal/day</span></div>
+            </div>
+            <div class="field">
+              <label for="cgUef">Rated HPWH UEF</label>
+              <div class="input-wrap"><input id="cgUef" type="number" inputmode="decimal" min="1" max="5" step="0.05" value="3.3"><span class="unit">UEF</span></div>
+            </div>
+          </div>
+          <div class="chips" role="group" aria-label="Rated UEF presets">
+            <button type="button" data-target="cgUef" data-value="2.2">2.2 · 120V plug-in</button>
+            <button type="button" data-target="cgUef" data-value="3.3">3.3 · ENERGY STAR min</button>
+            <button type="button" data-target="cgUef" data-value="3.5">3.5 · typical</button>
+            <button type="button" data-target="cgUef" data-value="3.9">3.9 · premium</button>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="cgInlet">Incoming water temp</label>
+              <div class="input-wrap"><input id="cgInlet" type="number" inputmode="decimal" min="32" max="90" step="1" value="58"><span class="unit">°F</span></div>
+            </div>
+            <div class="field">
+              <label for="cgOutlet">Hot water setpoint</label>
+              <div class="input-wrap"><input id="cgOutlet" type="number" inputmode="decimal" min="90" max="160" step="1" value="125"><span class="unit">°F</span></div>
+            </div>
+          </div>
+          <p class="field-note">DOE's UEF test uses a 67.5°F ambient air temperature and a nominal 67°F water rise (58°F inlet, 125°F outlet). This model is an estimate based on published lab research, not a manufacturer rating.</p>
+        </div>
+
+        <div data-results aria-live="polite">
+          <div class="panel result-main">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated annual operating cost in this space</p>
+            <div class="big-num" id="cgHeadline">$251 / yr</div>
+            <p class="big-sub" id="cgSubline">Heat pump running at 45°F ambient: effective UEF about 2.78 (estimate).</p>
+            <div class="result-grid">
+              <div class="result-tile">
+                <div class="k">Effective UEF (estimate)</div>
+                <div class="v" id="cgAdjustedUef">2.78</div>
+                <div class="s" id="cgFactor">84.4% of rated UEF</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Annual cost in this space</div>
+                <div class="v" id="cgCost">$251</div>
+                <div class="s" id="cgCostSub">1,379 kWh/yr</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Extra vs nameplate</div>
+                <div class="v" id="cgExtraCost">+$39</div>
+                <div class="s" id="cgExtraSub">above the nameplate estimate</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">vs gas tank (UEF 0.64)</div>
+                <div class="v" id="cgDelta">HPWH saves $264/yr</div>
+                <div class="s" id="cgDeltaSub">at 45°F ambient</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" style="margin-top:18px;">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Details</p>
+            <ul class="stat-list">
+              <li><span class="k">Heat-pump status at this temperature</span><span class="v" id="cgMode">Heat pump + backup</span></li>
+              <li><span class="k">Heat delivered to water each year</span><span class="v" id="cgHeat">13.10 MMBtu/yr</span></li>
+              <li><span class="k">Electricity used in this space</span><span class="v" id="cgKwh">1,379 kWh/yr</span></li>
+              <li><span class="k">Cost at nameplate UEF (67.5°F test room)</span><span class="v" id="cgRatedCost">$211</span></li>
+              <li><span class="k">Rated-ambient basis</span><span class="v" id="cgRatedSub">1,163 kWh/yr at nameplate UEF 3.3</span></li>
+              <li><span class="k">Cost per MMBtu delivered</span><span class="v" id="cgCostPerMmbtu">$19 / MMBtu</span></li>
+              <li><span class="k">Gas tank at UEF 0.64 (reference)</span><span class="v" id="cgGasCost">$514 / yr</span></li>
+              <li><span class="k">Gas tank basis</span><span class="v" id="cgGasSub">gas tank at UEF 0.64 (reference)</span></li>
+            </ul>
+            <div class="note-box" id="cgNoteBox">
+              <p><strong>What's not included</strong>Space-heating or cooling side effects (heat removed from the garage air), heavy-draw resistance heat, defrost, standby losses, installation cost, and rebates. Estimate only — not a manufacturer rating or professional advice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>How this estimate works</h2>
+      <p>The water-heating load is the same calculation used in our <a href="heat-pump-water-heater-cost.html">heat pump water heater cost calculator</a>. What changes in a cold garage is the <strong>effective UEF</strong> the unit achieves at the air temperature around it.</p>
+      <div class="formula" aria-label="Formulas used by the cold garage estimate">
+Heat to water (Btu/yr)  = gal/day × 8.33 lb/gal × ΔT (°F) × 365
+
+Above 45°F ambient:
+Effective UEF (estimate) = rated UEF × [1 + 0.10 × (ambient °F − 67.5) ÷ 14.4]
+kWh/yr                   = Heat to water ÷ 3,412.14 ÷ Effective UEF
+
+Below 45°F ambient:
+Heat pump locks out     → resistance elements only, COP ≈ 1.0 (UEF 1.00)
+kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
+      </div>
+      <ul>
+        <li><strong>The 10% per 14.4°F slope (≈ 10% per 8°C):</strong> Oak Ridge National Laboratory measured two identical 50-gallon heat pump water heaters — one in conditioned space and one in an unconditioned garage — and found "a 10% increase in daily COP for an 8°C increase in ambient temperature above 20°C. Likewise, an 8°C decrease in ambient temperature yields a 10% decrease in daily COP" while the heat pump was running (Munk et al., ORNL, 2014).</li>
+        <li><strong>The 45°F cutoff:</strong> NREL's laboratory evaluation of integrated heat pump water heaters reported that "the low temperature cutoff for heat pump operation is generally 45°F, and below that temperature the electric resistance elements are used exclusively" (Sparn, Hudon &amp; Christensen, NREL, 2015). The ORNL garage unit switched to backup resistance heat below 7.2°C (45°F) entering air temperature.</li>
+        <li><strong>The refrigerator effect:</strong> in the ORNL garage, the unit cooled the air around it by about 1.4–1.7°C per heating cycle and the authors estimated a ~3% COP impact — plus any cold air that has to be re-warmed by the house in winter is an extra, uncounted cost.</li>
+        <li><strong>Why UEF is a 67.5°F number:</strong> DOE's UEF test (10 CFR 430 Subpart B Appendix E) runs in a controlled room around 67.5°F dry-bulb air, a nominal 67°F water rise, and defined daily draw patterns. A garage in January is not that room.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Ambient temperature vs heat pump water heater cost (U.S. average prices)</h2>
+      <p class="section-lead">64.3 gal/day, 58°F inlet → 125°F setpoint, rated UEF 3.3, electricity 18.17¢/kWh (EIA, September 2026). Estimates from the model above.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Estimated heat pump water heater cost by air temperature around the unit (checked December 23, 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Air temperature</th>
+              <th scope="col">What the unit does</th>
+              <th scope="col" class="num">Effective UEF (est.)</th>
+              <th scope="col" class="num">kWh / yr</th>
+              <th scope="col" class="num">Cost / yr</th>
+              <th scope="col" class="num">vs nameplate ($211)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="state">68°F</td><td>Heat pump derated</td><td class="num">3.31</td><td class="num">1,159</td><td class="num">$211</td><td class="num">$0</td></tr>
+            <tr><td class="state">60°F</td><td>Heat pump derated</td><td class="num">3.13</td><td class="num">1,227</td><td class="num">$223</td><td class="num">+$12</td></tr>
+            <tr><td class="state">55°F</td><td>Heat pump derated</td><td class="num">3.01</td><td class="num">1,274</td><td class="num">$231</td><td class="num">+$20</td></tr>
+            <tr><td class="state">50°F</td><td>Heat pump derated</td><td class="num">2.90</td><td class="num">1,324</td><td class="num">$241</td><td class="num">+$29</td></tr>
+            <tr><td class="state">45°F</td><td>Heat pump derated</td><td class="num">2.78</td><td class="num">1,379</td><td class="num">$251</td><td class="num">+$39</td></tr>
+            <tr><td class="state">44°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$698</td><td class="num">+$486</td></tr>
+            <tr><td class="state">40°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$698</td><td class="num">+$486</td></tr>
+            <tr><td class="state">32°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$698</td><td class="num">+$486</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Below 45°F the model assumes electric resistance only (COP ≈ 1.0), which is why every row from 44°F down shows the same 3,839 kWh. A UEF 0.64 gas tank at U.S. average September 2026 gas prices ($26.05/Mcf) costs about $514 a year for the same hot water — cheaper than the HPWH only once the garage drops below the heat pump's lockout temperature. State gas and electricity prices change the crossover (try the calculator above with your state).</p>
+    </section>
+
+    <section class="prose">
+      <h2>Worked example: a UEF 3.3 heat pump water heater in a 45°F garage</h2>
+      <div class="example-box">
+        <h3>Inputs</h3>
+        <ul>
+          <li>Hot water use: <strong>64.3 gal/day</strong>; 58°F inlet, 125°F setpoint → ΔT = <strong>67°F</strong>.</li>
+          <li>Rated UEF <strong>3.3</strong>; garage air <strong>45°F</strong>; electricity <strong>18.17¢/kWh</strong>; gas <strong>$26.05/Mcf</strong>.</li>
+        </ul>
+        <h3>Step 1 — Heat delivered to the water</h3>
+        <p>64.3 × 8.33 × 67 × 365 = 13,098,563 Btu/yr = <strong>13.10 MMBtu per year</strong>.</p>
+        <h3>Step 2 — Cold-space derate</h3>
+        <p>Factor = 1 + 0.10 × (45 − 67.5) ÷ 14.4 = 1 − 0.156 = <strong>0.844</strong>. Effective UEF = 3.3 × 0.844 ≈ <strong>2.78</strong> (estimate).</p>
+        <h3>Step 3 — Electricity and cost</h3>
+        <p>13.10 MMBtu ÷ 2.78 = 4.71 MMBtu of electricity → <strong>1,379 kWh</strong> × $0.1817 = <strong>$251 per year</strong>, about $39 more than the nameplate-room estimate of $211.</p>
+        <h3>Step 4 — What happens at 40°F</h3>
+        <p>Below the ~45°F cutoff the heat pump stops: 13.10 MMBtu ÷ 1.00 = 3,839 kWh × $0.1817 = <strong>$698 per year</strong>. That is $183 a year more than the $514 gas tank — the opposite of the answer at 45°F. If your garage regularly falls below 45°F, a condensing gas tank, an insulated/conditioned location, or a larger tank with a mixing valve to cut resistance use deserve a look.</p>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>Ways to limit the cold-garage penalty</h2>
+      <ul>
+        <li><strong>Keep the winter air around the unit above ~45°F.</strong> An insulated garage door, sealing gaps, or moving the unit to the warmest corner / an insulated mechanical closet can keep the heat pump running all winter.</li>
+        <li><strong>Prefer a buffered basement over a garage.</strong> NREL's regional analysis found ground-buffered basements stay nearer the heat pump's operating range and vary less than garages.</li>
+        <li><strong>Avoid resistance spikes from big draws.</strong> The ORNL study noted a single draw of more than 76–95 L (20–25 gal) could trigger the resistance elements; a larger tank or a mixing valve with a higher tank setpoint can avoid that.</li>
+        <li><strong>Check the model's operating range and ducting options.</strong> Many 240 V units are rated for 45–120°F ambient; some can be ducted to draw warmer indoor air. Read the installation manual before buying.</li>
+        <li><strong>Run the full comparison.</strong> Use the <a href="heat-pump-water-heater-cost.html">HPWH vs gas tank calculator</a> for installed cost and payback, then come back here for the placement derate.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data &amp; sources</h2>
+      <div class="panel">
+        <ul class="source-list">
+          <li><strong>Placement study:</strong> Munk, J., Ally, M., Gehl, A., Baxter, V. (Oak Ridge National Laboratory), <a href="https://www.osti.gov/biblio/1132349" rel="noopener">Impact of HPWH Placement on Water Heating Performance and Effect on Air Temperature in its Immediate Environment</a>, 11th IEA Heat Pump Conference (2014), OSTI 1132349. Two 50-gallon HPWHs (conditioned space vs garage); ~10% daily COP per 8°C ambient; resistance below 7.2°C entering air; garage cooled 1.4–1.7°C per cycle.</li>
+          <li><strong>Low-temperature cutoff:</strong> Sparn, B., Hudon, K., Christensen, D. (NREL), <a href="https://www.osti.gov/servlets/purl/1221043" rel="noopener">Laboratory Performance Evaluation of Residential Integrated Heat Pump Water Heaters</a>, OSTI 1221043. Performance mapping from 8°C to 40.5°C; heat pump cutoff generally 45°F.</li>
+          <li><strong>Unconditioned spaces:</strong> Maguire, J., Burch, J., Merrigan, T., Ong, S. (NREL), <a href="https://www.osti.gov/servlets/purl/1220279" rel="noopener">Regional Variation in Residential Heat Pump Water Heater Performance in the U.S.</a>, OSTI 1220279. 50-gallon unit runs at 45–120°F ambient; lower COPsys in unconditioned spaces in cold climates; basement vs garage difference.</li>
+          <li><strong>Electricity prices:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — September 2026 data, released November 24, 2026. U.S. residential average 18.17 ¢/kWh.</li>
+          <li><strong>Natural gas prices:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Natural Gas Monthly — Average Residential Price</a> — September 2026, released November 30, 2026. U.S. average $26.05/Mcf, 10.37 therms per Mcf.</li>
+          <li><strong>UEF test method:</strong> DOE, 10 CFR 430 Subpart B Appendix E (Uniform Energy Factor), referenced in our <a href="about.html">methodology</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>Does a heat pump water heater work in a cold garage?</summary>
+          <p>Yes, with a penalty. Integrated heat pump water heaters use a heat pump as long as the air around the unit stays above roughly 45°F; below that temperature most 240 V models switch to electric resistance elements, which use about three times more electricity for the same hot water. In an unconditioned garage the heat pump runs at lower efficiency than its yellow EnergyGuide UEF, and it cools the air around it by roughly 1.4–1.7°C per heating cycle (about 3% of COP in the ORNL garage study). Check your model's rated ambient operating range; many are listed for 45–120°F ambient. Modeled numbers on this page are estimates.</p>
+        </details>
+        <details>
+          <summary>How much extra does a cold garage cost?</summary>
+          <p>In the ORNL garage study, daily COP changed by about 10% for every 8°C (14.4°F) of ambient temperature around 20°C (68°F) while the heat pump was running. Relative to the 67.5°F rating room, that works out to roughly 16% lower efficiency at 45°F and about 23% lower at 35°F. At U.S. average September 2026 prices (18.17¢/kWh) and 64.3 gal/day, a UEF 3.3 unit that is rated at $211 a year would cost about $251 in a 45°F garage. Below the 45°F lockout temperature the heat pump stops and the estimate jumps to about $698 a year (3,839 kWh), which is more than a UEF 0.64 gas tank at $514.</p>
+        </details>
+        <details>
+          <summary>What temperature is too cold for a heat pump water heater?</summary>
+          <p>About 45°F (7.2°C) is the common low-temperature cutoff for integrated 240 V heat pump water heaters. NREL's laboratory evaluation found the heat pump generally cuts off at 45°F and electric resistance elements are used exclusively below that temperature; the ORNL garage unit switched to backup heat below 7.2°C entering-air temperature. Actual cutoffs vary by model, and some units resume heat-pump operation at higher or lower temperatures. Read your model's specification sheet and measure the winter air temperature where the unit will sit.</p>
+        </details>
+        <details>
+          <summary>Is an unheated basement better than a garage?</summary>
+          <p>Usually yes. NREL's regional analysis found unconditioned basements are buffered by the ground and conditioned space, stay less variable than garages, and keep a heat pump water heater above its cutout temperature more of the year. A garage swings with outdoor weather and a garage door opening on a cold day can drop the inlet air enough to trigger resistance heat. Any unheated space also needs a condensate drain or pump, and the unit will cool that space slightly.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>Related calculators</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Heat Pump Water Heater vs Gas Tank Cost</h3>
+          <p>UEF-based operating cost, savings, and simple payback — with the same state fuel prices.</p>
+          <a class="card-link" href="heat-pump-water-heater-cost.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Tankless Water Heater Sizing Calculator</h3>
+          <p>Work out the GPM, temperature rise, and BTU/h from your winter groundwater temperature.</p>
+          <a class="card-link" href="tankless-water-heater-sizing.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Data guide</span>
+          <h3>Groundwater Temperature by State</h3>
+          <p>Rinnai map ranges for every state, with the temperature rise and tankless size class for a two-shower load.</p>
+          <a class="card-link" href="groundwater-temperature-by-state-water-heater.html">Open the state table</a>
+        </article>
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Thermostat 1°F Savings Calculator</h3>
+          <p>How much a 1°F setback for 8 hours saves on a U.S. heating bill, using DOE and NYSERDA guidance.</p>
+          <a class="card-link" href="thermostat-1-degree-savings-calculator.html">Open the calculator</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="updated">Last updated: December 23, 2026. Estimates only — not a quote or professional advice. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">HomeHeatCalc</span>
+        <p>Free, independent US calculators for home heating and water-heating costs, built on public EIA and DOE data. No sign-up, no email wall.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
+          <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
+          <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="index.html">All calculators</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>© 2026 HomeHeatCalc. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/calculators.js" defer></script>
+</body>
+</html>

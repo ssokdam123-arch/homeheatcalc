@@ -14,6 +14,11 @@
 <meta property="og:title" content="Tankless Water Heater Sizing Calculator for California">
 <meta property="og:description" content="California 47°F groundwater preset: required BTU/h, kW, unit class and gas-vs-electric running costs at California rates.">
 <meta property="og:url" content="https://homeheatcalc.com/tankless-water-heater-sizing-california.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tankless Water Heater Sizing Calculator for California — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,11 +47,14 @@
       ]
     },
     {
-      "@type": "WebApplication",
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
       "name": "Tankless Water Heater Sizing Calculator — California",
       "url": "https://homeheatcalc.com/tankless-water-heater-sizing-california.html",
       "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
+      "operatingSystem": "Any (browser)",
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
       "offers": {
@@ -54,7 +62,67 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Sizes a gas or electric tankless water heater for California using the 47°F winter groundwater preset, the 500 × GPM × ΔT sizing equation, typical fixture flow rates, and EIA California prices."
+      "description": "Sizes a gas or electric tankless water heater for California using the 47°F winter groundwater preset, the 500 × GPM × ΔT sizing equation, typical fixture flow rates, and EIA California prices.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/tankless-water-heater-sizing-california.html"
+      },
+      "featureList": [
+        "GPM, temperature rise, and BTU/h sizing",
+        "Gas input class and electric kW/amps",
+        "State winter groundwater presets",
+        "Shareable calculation URL"
+      ],
+      "isBasedOn": [
+        "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
+        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf",
+        "https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-23",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -91,7 +159,8 @@
             "text": "Using DOE's reference hot-water use (64.3 gallons a day, 58°F to 125°F, about 13.10 MMBtu of heat a year) and California's September 2026 residential electricity price of 30.86¢/kWh: a gas tankless unit at UEF 0.95 uses about 137.9 therms and costs about $283 a year at EIA's latest California gas price (August 2026, $21.25/Mcf = $2.05/therm; September 2026 was not published), a heat pump water heater at UEF 3.3 uses about 1,163 kWh and costs about $359 a year, and an electric resistance tankless unit at 99% efficiency uses about 3,878 kWh and costs about $1,197 a year — about 4.2 times the gas tankless bill. If your home has a natural gas line, gas tankless is the cheapest of the three to run; if not, a heat pump water heater is far cheaper to run than electric resistance."
           }
         }
-      ]
+      ],
+      "dateModified": "2026-12-23"
     }
   ]
 }
@@ -128,13 +197,18 @@
     <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a><span class="sep">/</span><span>California</span></p>
     <p class="eyebrow">State sizing calculator · California</p>
     <h1>Tankless Water Heater Sizing for California</h1>
+    <div class="answer-box" aria-label="Quick answer">
+      <p><strong>Quick answer:</strong> At the conservative 47°F statewide preset, heating to 120°F is a 73°F rise. One 2.0 GPM shower plus a 1.5 GPM kitchen faucet (3.5 GPM) needs 500 × 3.5 × 73 = 127,750 BTU/h of heat output, or about 137,366 BTU/h of gas input at 93% efficiency — a 140,000 BTU/h class unit.</p>
+      <p>Two 2.0 GPM showers (4.0 GPM) need 146,000 BTU/h of output (about 156,989 BTU/h of gas input), a 160,000 BTU/h class unit.</p>
+      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+    </div>
     <p class="lead">California's shallow groundwater ranges from 47°F to 72°F on the groundwater maps — one of the widest spreads of any state. This page loads the conservative 47°F statewide preset into the sizing calculator, walks through the gas input, electric power, and unit size class for common fixture combinations, and shows what California's electricity price does to an electric tankless.</p>
   </div>
 </section>
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). California winter groundwater preset: 47°F (Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of the state's 47–72°F range). Checked December 20, 2026.</p>
+    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). California winter groundwater preset: 47°F (Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of the state's 47–72°F range). Checked December 23, 2026.</p>
 
     <section aria-label="Tankless sizing calculator">
       <div class="calc">
@@ -244,16 +318,17 @@
                 <div class="s" id="tlTileAltSub">≈ 158 A at 240 V</div>
               </div>
             </div>
+            <p class="share-row"><button type="button" class="copy-link" data-copy-link>Copy share link</button><span class="share-hint">The URL updates as you change inputs.</span></p>
           </div>
 
           <div class="panel" style="margin-top:18px;">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Sizing details</p>
             <ul class="stat-list">
               <li><span class="k">Required heat output</span><span class="v" id="tlStatOutput">127,750 BTU/h</span></li>
-              <li><span class="k">Suggested unit size (gas input, round up)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
-              <li><span class="k">199,000 BTU/h unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.07 GPM</span></li>
+              <li><span class="k" id="tlStatUnitLabel">Suggested unit size (gas input, round up)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
+              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.07 GPM</span></li>
               <li><span class="k">All-hot 2.0 GPM showers it can run at once</span><span class="v" id="tlStatShowers">≈ 2.5 showers</span></li>
-              <li><span class="k">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">137,366 BTU/h</span></li>
+              <li><span class="k" id="tlStatGasLabel">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">137,366 BTU/h</span></li>
               <li><span class="k">Electric equivalent (99% efficient)</span><span class="v" id="tlStatElec">37.8 kW · 158 A at 240 V</span></li>
               <li><span class="k">Total fixture flow entered</span><span class="v" id="tlStatFixtures">3.5 GPM</span></li>
             </ul>
@@ -428,7 +503,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 20, 2026.</li>
+          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 23, 2026.</li>
           <li><strong>DOE tankless guidance:</strong> DOE Building America, <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (IBACOS, September 2012) — desired output temperature 120°F for most uses; size on the minimum incoming water temperature.</li>
           <li><strong>Sizing steps and groundwater:</strong> PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters" rel="noopener">Gas-Fired Tankless Water Heaters</a> — list coincident draws, use winter groundwater temperature, minimum activation flow ~0.5 GPM.</li>
           <li><strong>Groundwater temperature map:</strong> Rinnai America, <a href="https://www.rinnai.ca/download/download?filename=Condensing+Group+Water+Temperature+Guide+US+and+Canada.pdf&amp;path=%2Fs--mf1nDZGN--%2Fq9skyf0gbfxyyuvgba9h.pdf" rel="noopener">United States &amp; Canada Ground Water Temperature Map</a> (08/2022), which reproduces the U.S. EPA shallow groundwater temperature map (after Collins, 1925). California range 47–72°F; state preset uses the colder end.</li>
@@ -493,7 +568,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </section>
 
-    <p class="updated">Last updated: December 22, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
+    <p class="updated">Last updated: December 23, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
   </div>
 </main>
 
@@ -510,6 +585,9 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
           <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
           <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
           <li><a href="index.html">All calculators</a></li>
         </ul>
       </div>
@@ -524,7 +602,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 20, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

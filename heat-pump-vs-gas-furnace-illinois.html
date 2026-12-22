@@ -14,6 +14,11 @@
 <meta property="og:title" content="Heat Pump vs Gas Furnace Cost in Illinois">
 <meta property="og:description" content="Illinois EIA September 2026 prices preloaded: compare a heat pump with an 80% or 95% gas furnace, break-even COP, propane costs and the 5A/4A climate split.">
 <meta property="og:url" content="https://homeheatcalc.com/heat-pump-vs-gas-furnace-illinois.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Heat Pump vs Gas Furnace Cost in Illinois — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,11 +47,14 @@
       ]
     },
     {
-      "@type": "WebApplication",
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
       "name": "Heat Pump vs Gas Furnace Cost Calculator — Illinois",
       "url": "https://homeheatcalc.com/heat-pump-vs-gas-furnace-illinois.html",
       "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
+      "operatingSystem": "Any (browser)",
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
       "offers": {
@@ -54,7 +62,69 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Compares annual operating cost of a heat pump and a gas furnace in Illinois using EIA September 2026 state residential fuel prices, seasonal COP, and furnace AFUE."
+      "description": "Compares annual operating cost of a heat pump and a gas furnace in Illinois using EIA September 2026 state residential fuel prices, seasonal COP, and furnace AFUE.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/heat-pump-vs-gas-furnace-illinois.html"
+      },
+      "featureList": [
+        "Annual heat pump vs gas furnace operating cost",
+        "Break-even seasonal COP",
+        "50-state EIA price table",
+        "Propane and heating oil comparison",
+        "Shareable calculation URL"
+      ],
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/",
+        "https://www.eia.gov/tools/faqs/faq.php?id=45"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-23",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -91,7 +161,8 @@
             "text": "No. It compares annual operating cost only, using EIA state average fuel prices and the efficiency ratings you enter. It leaves out equipment and installation cost, maintenance, duct work, auxiliary resistance heat, thermostat behavior, utility fixed charges, and rebates or tax credits. Federal Section 25C tax credits ended on December 31, 2025, and Illinois state and utility incentives change often, so check the Illinois Department of Commerce and Economic Opportunity or your utility before buying, and get written quotes from licensed contractors."
           }
         }
-      ]
+      ],
+      "dateModified": "2026-12-23"
     }
   ]
 }
@@ -128,13 +199,18 @@
     <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace</a><span class="sep">/</span><span>Illinois</span></p>
     <p class="eyebrow">State heating cost calculator · Illinois</p>
     <h1>Heat Pump vs Gas Furnace Cost in Illinois</h1>
+    <div class="answer-box" aria-label="Quick answer">
+      <p><strong>Quick answer:</strong> At EIA's September 2026 Illinois residential averages (19.14¢/kWh and $21.58/Mcf, about $2.08/therm), a heat pump with a seasonal COP of 2.6 costs about $863 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,041 — a saving of about $178 a year.</p>
+      <p>The break-even COP is 2.16 against an 80% AFUE furnace, or 2.56 against a 95% AFUE condensing furnace ($876 a year).</p>
+      <p class="answer-note">Based on EIA September 2026 residential averages (electricity released Nov 24, 2026; natural gas released Nov 30, 2026). Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+    </div>
     <p class="lead">Illinois sits on the dividing line: electricity is about 5% above the U.S. average (19.14¢/kWh) while natural gas is 17% below it ($21.58/Mcf, about $2.08/therm). That makes a standard heat pump a clear winner against an 80% furnace — and a near tie against a 95% furnace. This page loads the September 2026 Illinois prices, shows the break-even COP, and covers the state's 5A/4A climate split and the mistakes that flip the answer.</p>
   </div>
 </section>
 
 <main id="main">
   <div class="wrap">
-    <p class="updated" id="hpUpdated">Fuel prices: EIA, September 2026 (electricity released Nov 24, 2026; natural gas released Nov 30, 2026; propane and heating oil week of Dec 14, 2026). Illinois residential averages. Last checked December 20, 2026.</p>
+    <p class="updated" id="hpUpdated">Fuel prices: EIA, September 2026 (electricity released Nov 24, 2026; natural gas released Nov 30, 2026; propane and heating oil week of Dec 14, 2026). Illinois residential averages. Last checked December 23, 2026.</p>
 
     <section aria-label="Operating cost calculator">
       <div class="calc">
@@ -221,6 +297,7 @@
                 <div class="s" id="hpPerMmbtuGas">Gas: $26 / MMBtu</div>
               </div>
             </div>
+            <p class="share-row"><button type="button" class="copy-link" data-copy-link>Copy share link</button><span class="share-hint">The URL updates as you change inputs.</span></p>
           </div>
 
           <div class="panel" style="margin-top:18px;">
@@ -262,7 +339,7 @@
       <p class="section-lead">Every number in the calculator starts from an EIA published state average. You can overwrite any price with your own utility rate.</p>
       <div class="table-wrap">
         <table>
-          <caption>Illinois vs U.S. average residential prices — EIA snapshot checked December 20, 2026</caption>
+          <caption>Illinois vs U.S. average residential prices — EIA snapshot checked December 23, 2026</caption>
           <thead>
             <tr><th scope="col">Fuel</th><th scope="col" class="num">Illinois</th><th scope="col" class="num">U.S. average</th><th scope="col">Data period</th><th scope="col">Source</th></tr>
           </thead>
@@ -370,7 +447,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <p class="section-lead">Annual operating cost for 40 MMBtu of delivered heat, EIA September 2026 prices, heat pump COP 2.6, and an 80% AFUE gas furnace.</p>
       <div class="table-wrap">
         <table>
-          <caption>Heat pump vs 80% AFUE gas furnace around Illinois (checked December 20, 2026)</caption>
+          <caption>Heat pump vs 80% AFUE gas furnace around Illinois (checked December 23, 2026)</caption>
           <thead>
             <tr><th scope="col">State</th><th scope="col" class="num">Electricity (¢/kWh)</th><th scope="col" class="num">Natural gas ($/Mcf)</th><th scope="col" class="num">Heat pump (COP 2.6)</th><th scope="col" class="num">Gas furnace (80% AFUE)</th><th scope="col">Lower-cost option</th></tr>
           </thead>
@@ -393,7 +470,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>September 2026</strong>, released <strong>November 24, 2026</strong> (next release December 23, 2026). Illinois residential average 19.14 ¢/kWh; U.S. average 18.17 ¢/kWh. Checked December 20, 2026.</li>
+          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>September 2026</strong>, released <strong>November 24, 2026</strong> (next release December 23, 2026). Illinois residential average 19.14 ¢/kWh; U.S. average 18.17 ¢/kWh. Checked December 23, 2026.</li>
           <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — data for <strong>September 2026</strong>, released <strong>November 30, 2026</strong> (next release December 31, 2026). Illinois $21.58/Mcf; U.S. average $26.05/Mcf.</li>
           <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 14, 2026</strong>, released <strong>December 16, 2026</strong> (next release December 23, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. Illinois: propane $2.039/gal, excluding taxes; no Illinois heating-oil price published.</li>
           <li><strong>Gas heat content &amp; Btu factors:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_EPG0_VGTH_BTUCF_A.htm" rel="noopener">Heat Content of Natural Gas Delivered to Consumers</a> (1,037 Btu/cf annual 2025; 1,033 Btu/cf September 2026) and <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412 Btu; 1 therm = 100,000 Btu; propane 91,452 Btu/gal; heating oil 138,500 Btu/gal).</li>
@@ -459,7 +536,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </section>
 
-    <p class="updated">Last updated: December 22, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 23, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -476,6 +553,9 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
           <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
           <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
           <li><a href="index.html">All calculators</a></li>
         </ul>
       </div>
@@ -490,7 +570,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 20, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

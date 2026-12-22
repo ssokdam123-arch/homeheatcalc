@@ -14,6 +14,11 @@
 <meta property="og:title" content="HomeHeatCalc — US Home Heating &amp; Water Heater Cost Calculators">
 <meta property="og:description" content="Compare heat pump vs gas furnace costs, size a tankless water heater, and check heat pump water heater payback — using official EIA and DOE data.">
 <meta property="og:url" content="https://homeheatcalc.com/">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HomeHeatCalc — US Home Heating &amp; Water Heater Cost Calculators">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,7 +28,13 @@
       "name": "HomeHeatCalc",
       "url": "https://homeheatcalc.com/",
       "description": "Free US home heating and water heater cost calculators built on EIA fuel prices and DOE test methods.",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "Organization",
@@ -31,6 +42,43 @@
       "url": "https://homeheatcalc.com/",
       "email": "ssokdam123@gmail.com",
       "description": "Independent publisher of home energy cost calculators and guides."
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-23",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -59,7 +107,8 @@
             "text": "No. Results are planning estimates based on average state prices and standard efficiency ratings. They do not include installation, maintenance, duct work, utility fees, or rebates. Get written quotes from licensed contractors and verify rebate or tax-credit eligibility with the IRS, your state energy office, or your utility."
           }
         }
-      ]
+      ],
+      "dateModified": "2026-12-23"
     }
   ]
 }
@@ -95,6 +144,11 @@
   <div class="wrap">
     <span class="eyebrow">Independent · Data-backed · No sign-up</span>
     <h1>What does heating your home really cost? Run the numbers in 10 seconds.</h1>
+    <div class="answer-box" aria-label="Quick answer">
+      <p><strong>Quick answer:</strong> At U.S. average September 2026 EIA prices (18.17¢/kWh, $26.05/Mcf), a seasonal-COP 2.6 heat pump costs about $819 a year against $1,256 for an 80% AFUE gas furnace for 40 MMBtu of heat, and a UEF 3.3 heat pump water heater costs about $211 against $514 for a UEF 0.64 gas tank.</p>
+      <p>Every calculator loads state-level EIA prices, shows its formula, and states when it was last checked.</p>
+      <p class="answer-note">Based on EIA September 2026 residential averages and a 40 MMBtu heating load. Last checked December 23, 2026. Every calculator shows its inputs, sources, and last-checked date.</p>
+    </div>
     <p class="lead">Three free calculators built on official U.S. EIA fuel prices and DOE test methods: compare a heat pump with a gas furnace, size a tankless water heater for winter groundwater, and see whether a heat pump water heater pays back against a gas tank.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="heat-pump-vs-gas-furnace.html">Compare heat pump vs gas furnace</a>
@@ -187,11 +241,40 @@
     </section>
 
     <section>
+      <h2>New: cold garages, thermostat setbacks, and state groundwater</h2>
+      <p class="section-lead">Three more free tools built on the same EIA prices and published DOE, NREL, ORNL, and Rinnai references.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Heat Pump Water Heater in a Cold Garage</h3>
+          <p class="card-stat">$251<small> / yr at 45°F garage air vs $211 nameplate estimate*</small></p>
+          <p>Below about 45°F most heat pump water heaters switch to resistance heat and the cost jumps. Estimate the real cost by air temperature and state.</p>
+          <a class="card-link" href="heat-pump-water-heater-cold-garage-cost.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Thermostat 1°F Savings Calculator</h3>
+          <p class="card-stat">$13<small> / yr per 1°F setback for 8 hours on a $1,256 U.S. heating bill*</small></p>
+          <p>US °F-based: about 1% of the heating bill per °F for 8 hours, per DOE and NYSERDA guidance, with a 50-state bill estimator and 7–10°F benchmark.</p>
+          <a class="card-link" href="thermostat-1-degree-savings-calculator.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Data guide</span>
+          <h3>Groundwater Temperature by State</h3>
+          <p class="card-stat">35–75°F<small> Rinnai map range across the U.S.; 4.0 GPM load needs a 120k–199k BTU/h class unit*</small></p>
+          <p>All 50 states and D.C. with the Rinnai map range, temperature rise to 120°F, required BTU/h, tankless size class, and electric kW/amps.</p>
+          <a class="card-link" href="groundwater-temperature-by-state-water-heater.html">Open the state table</a>
+        </article>
+      </div>
+      <p class="table-note">*U.S. average September 2026 prices, 64.3 gal/day and rated UEF 3.3 at 45°F garage air (estimate); 40 MMBtu, 80% AFUE gas furnace; two 2.0 GPM showers at the state's colder-end groundwater preset. Your numbers will differ.</p>
+    </section>
+
+    <section>
       <h2>Latest U.S. average fuel prices used on this site</h2>
-      <p class="section-lead">Every price below is a published EIA average with its own period and release date. We checked all four on <strong>December 20, 2026</strong> and will refresh them after the next EIA releases (December 23 for electricity and heating fuels; December 31 for natural gas).</p>
+      <p class="section-lead">Every price below is a published EIA average with its own period and release date. We checked all four on <strong>December 23, 2026</strong> and will refresh them after the next EIA releases (December 23 for electricity and heating fuels; December 31 for natural gas).</p>
       <div class="table-wrap">
         <table>
-          <caption>U.S. residential average prices — snapshot checked December 20, 2026</caption>
+          <caption>U.S. residential average prices — snapshot checked December 23, 2026</caption>
           <thead>
             <tr>
               <th scope="col">Fuel</th>
@@ -289,6 +372,9 @@
           <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
           <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
           <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
           <li><a href="index.html">All calculators</a></li>
         </ul>
       </div>
@@ -303,7 +389,7 @@
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 20, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

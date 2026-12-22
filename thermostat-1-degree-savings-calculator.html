@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thermostat 1°F Savings Calculator — What Lowering Your Thermostat 1 Degree Saves (2026)</title>
+<meta name="description" content="Find out how much setting your thermostat back 1°F for 8 hours saves on your U.S. heating bill. °F-based, built on DOE and NYSERDA guidance, with state EIA price estimates.">
+<link rel="canonical" href="https://homeheatcalc.com/thermostat-1-degree-savings-calculator.html">
+<meta name="theme-color" content="#0b5d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeHeatCalc">
+<meta property="og:title" content="Thermostat 1°F Savings Calculator (US, °F)">
+<meta property="og:description" content="About 1% of the heating bill per 1°F set back for 8 hours. Estimate your savings from your state's EIA prices.">
+<meta property="og:url" content="https://homeheatcalc.com/thermostat-1-degree-savings-calculator.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thermostat 1°F Savings Calculator (US, °F) — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://homeheatcalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Thermostat 1°F Savings",
+          "item": "https://homeheatcalc.com/thermostat-1-degree-savings-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "name": "Thermostat 1°F Savings Calculator",
+      "url": "https://homeheatcalc.com/thermostat-1-degree-savings-calculator.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Estimates how much setting a thermostat back 1 degree Fahrenheit for 8 hours saves on a U.S. heating bill, using DOE and NYSERDA guidance and state EIA fuel prices.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/thermostat-1-degree-savings-calculator.html"
+      },
+      "featureList": [
+        "1°F thermostat setback savings",
+        "Hours-per-day scaling",
+        "State bill estimator from EIA prices",
+        "DOE/NYSERDA rule-of-thumb basis"
+      ],
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-23",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "dateModified": "2026-12-23",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does lowering the thermostat 1 degree save?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For every 1°F a thermostat is set back for 8 hours, the saving is about 1% of the heating bill (NYSERDA Thermostat Savings Worksheet; DOE Building America case study). The U.S. Department of Energy's Energy Saver guidance puts the benchmark at as much as 10% a year on heating and cooling by turning the thermostat back 7–10°F for 8 hours a day. On the U.S. average heating bill used here ($1,256 a year for 40 MMBtu with an 80% AFUE gas furnace at September 2026 EIA prices), 1°F for 8 hours saves about $13 a year; a 7–10°F setback saves about $88–$126 a year."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a 1°F setback worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is small but free: about $13 a year on an average U.S. gas-heated home, and more where fuel is expensive — for example about $15 a year in Massachusetts and about $19 in Texas on the state bills estimated here. The bigger, easier win is a 7–10°F setback for 8 hours (roughly $88–$126 a year on the same bill), which DOE says can save up to 10% a year. Combining setback with insulation, air sealing, and a modern thermostat adds to it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does thermostat setback work with a heat pump?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Be careful. DOE's guidance says programmable thermostats are generally not recommended for heat pumps unless they are designed for heat-pump systems, because a large setback can trigger inefficient backup electric resistance heat during recovery and cancel out the savings. Some smart or special heat-pump thermostats limit that backup heat. With a heat pump, try a small setback (2–3°F) or a thermostat certified for heat pumps. Homes with electric resistance baseboard, radiant floor heat, steam heat, or poorly controllable hydronic systems may see little or no saving from setback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why °F? How does this compare with the °C figures used in the UK and Europe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "U.S. thermostats are set in Fahrenheit, and the 1% per degree rule of thumb is defined per 1°F of setback for 8 hours. One degree Celsius equals 1.8°F, so a 1°C setback is about a 1.8°F setback — roughly 1.8% on the same rule of thumb. Most UK and German calculators use °C, which is why their numbers look larger; this calculator stays in °F so you can read your thermostat directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the result called an estimate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 1% per °F per 8 hours rule is a rule of thumb from field studies and utility worksheets, not a formula for every house. Real savings depend on your climate (milder climates tend to show a larger percentage, colder climates a larger absolute bill), how airtight and well-insulated the house is, how fast the system recovers, and how you use the house. DOE also notes the percentage saved is generally greater during nighttime setback than daytime setback. Use the result as a planning estimate, not a promise."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9019975975881056" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QXSB87JF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QXSB87JF2');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="HomeHeatCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.3 3.6 5 6 5 9.6a5 5 0 0 1-10 0c0-2 .8-3.2 2.3-4.7.5 1.5 1.1 2.3 2.2 3 0-3 0-5.2.5-7.9z" fill="#ffd08a"/></svg></span>
+      <span>HomeHeatCalc<small>US home heating calculators</small></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><span>Thermostat 1°F Savings</span></p>
+    <p class="eyebrow">Thermostat setback savings calculator (US, °F)</p>
+    <h1>Thermostat 1°F Savings Calculator: What One Degree Saves on Your Heating Bill</h1>
+
+  <div class="answer-box" aria-label="Quick answer">
+    <p><strong>Quick answer:</strong> At U.S. average September 2026 natural gas prices ($26.05/Mcf), an 80% AFUE furnace delivering 40 MMBtu costs about $1,256 a year; setting the thermostat back 1°F for 8 hours a day saves about 1% of the heating bill — roughly $13 a year per °F.</p>
+    <p>A 7–10°F setback for 8 hours saves about $88–$126 a year, matching DOE's guidance of up to 10% a year (and more if the setback lasts longer than 8 hours).</p>
+    <p class="answer-note">Rule of thumb from NYSERDA and DOE Building America guidance (≈1% per °F for an 8-hour setback; DOE Energy Saver: up to 10% for 7–10°F for 8 hours). Last checked December 23, 2026. Estimate only — heat pumps may need a special thermostat.</p>
+  </div>
+    <p class="lead">U.S. guidance puts the savings at about 1% of your heating bill for every 1°F you set the thermostat back for 8 hours. Enter your annual heating bill, the setback in °F, and how many hours a day it runs — or let the calculator estimate your bill from your state's EIA fuel prices.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <p class="updated">Basis: NYSERDA Thermostat Savings Worksheet and DOE Building America case study (≈1% per °F for an 8-hour setback); DOE Energy Saver (up to 10% a year for 7–10°F for 8 hours). Prices: EIA, September 2026. Last checked December 23, 2026.</p>
+
+    <section aria-label="Thermostat 1 degree savings calculator">
+      <div class="calc">
+        <div class="panel">
+          <p class="panel-title"><span class="dot" aria-hidden="true"></span>Your inputs</p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="tsState">State (to estimate your bill)</label>
+              <select id="tsState"></select>
+            </div>
+            <div class="field">
+              <label for="tsSystem">Heating system</label>
+              <select id="tsSystem">
+                <option value="gas80" selected>Natural gas furnace · 80% AFUE</option>
+                <option value="gas95">Natural gas furnace · 95% AFUE</option>
+                <option value="hp">Heat pump · COP 2.6</option>
+                <option value="electric">Electric resistance · COP 1.0</option>
+                <option value="propane">Propane furnace · 80% AFUE</option>
+                <option value="oil">Heating oil furnace · 80% AFUE</option>
+              </select>
+            </div>
+          </div>
+          <p class="field-note" id="tsPriceNote">Estimated from U.S. average EIA September 2026 prices for 40 MMBtu of delivered heat (80% AFUE). Replace it with your own annual heating bill if you know it.</p>
+
+          <div class="field">
+            <label for="tsBill">Annual heating bill</label>
+            <div class="input-wrap"><input id="tsBill" type="number" inputmode="decimal" min="0" step="10" value="1256"><span class="unit">$ / yr</span></div>
+            <span class="hint">Your total fuel or electricity cost for heating for a full year. Changing the state or system reloads an estimate; type over it with your own bill from last year's bills.</span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="tsDegrees">Thermostat setback</label>
+              <div class="input-wrap"><input id="tsDegrees" type="number" inputmode="decimal" min="1" max="15" step="0.5" value="1"><span class="unit">°F</span></div>
+            </div>
+            <div class="field">
+              <label for="tsHours">Hours per day at the lower setting</label>
+              <div class="input-wrap"><input id="tsHours" type="number" inputmode="numeric" min="1" max="24" step="1" value="8"><span class="unit">hours</span></div>
+            </div>
+          </div>
+          <div class="chips" role="group" aria-label="Setback presets">
+            <button type="button" data-target="tsDegrees" data-value="1">1°F</button>
+            <button type="button" data-target="tsDegrees" data-value="2">2°F</button>
+            <button type="button" data-target="tsDegrees" data-value="5">5°F</button>
+            <button type="button" data-target="tsDegrees" data-value="7">7°F</button>
+            <button type="button" data-target="tsDegrees" data-value="10">10°F</button>
+          </div>
+          <div class="chips" role="group" aria-label="Hours presets">
+            <button type="button" data-target="tsHours" data-value="8">8 h (DOE benchmark)</button>
+            <button type="button" data-target="tsHours" data-value="10">10 h</button>
+            <button type="button" data-target="tsHours" data-value="12">12 h</button>
+            <button type="button" data-target="tsHours" data-value="16">16 h</button>
+            <button type="button" data-target="tsHours" data-value="24">24 h</button>
+          </div>
+        </div>
+
+        <div data-results aria-live="polite">
+          <div class="panel result-main">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated heating-bill savings</p>
+            <div class="big-num" id="tsHeadline">$13 / yr</div>
+            <p class="big-sub" id="tsSubline">About 1% of a $1,256 annual heating bill for a 1°F setback, 8 hours a day.</p>
+            <div class="result-grid">
+              <div class="result-tile">
+                <div class="k">Bill reduction</div>
+                <div class="v" id="tsTilePct">1%</div>
+                <div class="s" id="tsTilePctSub">≈ 1% per °F per 8 hours</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Savings per 1°F</div>
+                <div class="v" id="tsTilePerDeg">$13</div>
+                <div class="s" id="tsTilePerDegSub">per 1°F at 8 h/day</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Savings per heating month</div>
+                <div class="v" id="tsTileMonthly">$2 / mo</div>
+                <div class="s" id="tsTileMonthlySub">over a 6-month heating season</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">New annual heating bill</div>
+                <div class="v" id="tsTileNewBill">$1,243</div>
+                <div class="s" id="tsTileNewBillSub">new annual heating bill</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" style="margin-top:18px;">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Details</p>
+            <ul class="stat-list">
+              <li><span class="k">Bill reduction used</span><span class="v" id="tsPct">1%</span></li>
+              <li><span class="k">DOE benchmark: 7–10°F for 8 hours a day</span><span class="v" id="tsStat710">$88 – $126</span></li>
+              <li><span class="k">Savings per degree at your hours</span><span class="v" id="tsStatPerDeg">$13 per °F</span></li>
+              <li><span class="k">Year-round monthly average</span><span class="v" id="tsStatDaily">$1 / mo averaged over 12 months</span></li>
+            </ul>
+            <div class="note-box" id="tsNoteBox">
+              <p><strong>Rule of thumb</strong><span id="tsNote">Rule of thumb: about 1% of the heating bill for every 1°F of setback held for 8 hours (DOE Building America; NYSERDA). DOE Energy Saver puts the benchmark at up to 10% a year for a 7–10°F setback for 8 hours.</span></p>
+            </div>
+            <div class="note-box info">
+              <p><strong>Heat pumps and other systems</strong>DOE says programmable thermostats are generally not recommended for heat pumps unless designed for them, because setback can trigger backup resistance heat. Radiant floor, steam, and some hydronic systems also recover slowly. With a heat pump, use a small setback or a heat-pump-ready smart thermostat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>How the 1°F rule works</h2>
+      <p>Your heating bill is roughly proportional to the difference between indoor and outdoor temperature. Lower the indoor temperature and the house loses heat more slowly, so the furnace runs less. DOEs Building America program and NYSERDA both express the result as a simple rule of thumb for U.S. homes.</p>
+      <div class="formula" aria-label="Formulas used by the thermostat savings calculator">
+Savings %           ≈ 1% × setback (°F) × (hours per day ÷ 8)
+Annual savings ($)  = annual heating bill × Savings %
+Savings per 1°F     = annual heating bill × 1% × (hours per day ÷ 8)
+      </div>
+      <ul>
+        <li><strong>DOE Building America case study (CARB, 2014):</strong> "For an 8-hour nighttime setback period, every 1°F setback will result in ≈1% savings in energy consumption." The same fact sheet notes savings are generally greater during nighttime setback than daytime setback, and that the colder the weather, the greater the savings.</li>
+        <li><strong>NYSERDA Thermostat Savings Worksheet:</strong> "For every degree a thermostat is set back for 8 hours, you save approximately 1% of your heating bill."</li>
+        <li><strong>DOE Energy Saver guide (2022):</strong> "You can save as much as 10% per year on heating and cooling by turning your thermostat down 7°–10°F for 8 hours a day in the fall and winter." That is the same ~1% per °F rule applied to a 7–10°F setback.</li>
+        <li><strong>Why the calculator scales with hours:</strong> the rule is published for an 8-hour setback. This calculator multiplies by (hours ÷ 8) as a linear approximation — useful for comparing schedules, but an estimate rather than a measured result.</li>
+      </ul>
+    </section>
+
+    <section class="prose">
+      <h2>Worked example: 1°F, 7°F, and 10°F on a $1,256 heating bill</h2>
+      <div class="example-box">
+        <h3>Inputs</h3>
+        <ul>
+          <li>Annual heating bill: <strong>$1,256</strong> — 40 MMBtu of delivered heat with an 80% AFUE natural gas furnace at the U.S. average September 2026 price ($26.05/Mcf ÷ 10.37 = $2.51/therm).</li>
+          <li>Setback: 1°F, 7°F, or 10°F, for 8 hours a day.</li>
+        </ul>
+        <h3>Step 1 — 1°F for 8 hours</h3>
+        <p>Savings = 1% × $1,256 = <strong>$12.56 a year</strong> (about $13, or $1.05 a month averaged over the year).</p>
+        <h3>Step 2 — 7°F and 10°F for 8 hours</h3>
+        <p>7°F: 7% × $1,256 = <strong>$87.92 a year</strong>. 10°F: 10% × $1,256 = <strong>$125.60 a year</strong> — DOE's "up to 10%" benchmark.</p>
+        <h3>Step 3 — Longer schedules</h3>
+        <p>1°F held for 24 hours a day is three 8-hour blocks: 3% × $1,256 = <strong>$37.68 a year</strong>. A 10°F setback for 12 hours would model as 15% ($188), but treat anything above ~10–12% as an upper-bound estimate — recovery time and comfort start to matter, and DOE's benchmark stops at 10%.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Estimated heating bill and 1°F savings by state</h2>
+      <p class="section-lead">Annual heating bill for 40 MMBtu of delivered heat with an 80% AFUE gas furnace at EIA September 2026 state prices, and the rule-of-thumb savings from a setback for 8 hours a day.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>What 1°F saves on a state's typical gas heating bill (checked December 23, 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col">State</th>
+              <th scope="col" class="num">Est. annual heating bill</th>
+              <th scope="col" class="num">1°F × 8 h / day</th>
+              <th scope="col" class="num">7°F × 8 h / day</th>
+              <th scope="col" class="num">10°F × 8 h / day</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="state">U.S. average</td><td class="num">$1,256</td><td class="num">$13</td><td class="num">$88</td><td class="num">$126</td></tr>
+            <tr><td class="state">Massachusetts</td><td class="num">$1,529</td><td class="num">$15</td><td class="num">$107</td><td class="num">$153</td></tr>
+            <tr><td class="state">New York</td><td class="num">$1,384</td><td class="num">$14</td><td class="num">$97</td><td class="num">$138</td></tr>
+            <tr><td class="state">Minnesota</td><td class="num">$816</td><td class="num">$8</td><td class="num">$57</td><td class="num">$82</td></tr>
+            <tr><td class="state">Illinois</td><td class="num">$1,041</td><td class="num">$10</td><td class="num">$73</td><td class="num">$104</td></tr>
+            <tr><td class="state">Texas</td><td class="num">$1,882</td><td class="num">$19</td><td class="num">$132</td><td class="num">$188</td></tr>
+            <tr><td class="state">California (U.S. avg gas)</td><td class="num">$1,256</td><td class="num">$13</td><td class="num">$88</td><td class="num">$126</td></tr>
+            <tr><td class="state">Florida (U.S. avg gas)</td><td class="num">$1,256</td><td class="num">$13</td><td class="num">$88</td><td class="num">$126</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Natural gas prices are EIA September 2026 residential averages; where EIA does not publish a state price (California, Florida) the U.S. average $26.05/Mcf is used and marked. Use the calculator to switch to a heat pump, electric resistance, propane, or heating oil bill and to enter your own state.</p>
+    </section>
+
+    <section class="prose">
+      <h2>Data &amp; sources</h2>
+      <div class="panel">
+        <ul class="source-list">
+          <li><strong>Rule of thumb:</strong> New York State Energy Research and Development Authority (NYSERDA), <a href="https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/Fact-Sheets/Thermostat-Savings-Worksheet.pdf" rel="noopener">Thermostat Savings Worksheet</a> — "For every degree a thermostat is set back for 8 hours, you save approximately 1% of your heating bill."</li>
+          <li><strong>Field-study basis:</strong> U.S. Department of Energy, Building America Case Study <a href="https://www.energy.gov/sites/default/files/2014/07/f17/ba_case_study_hydronic_setback_0.pdf" rel="noopener">Hydronic Systems: Designing for Setback Operation</a> (CARB, May 2014) — "For an 8-hour nighttime setback period, every 1°F setback will result in ≈1% savings in energy consumption."</li>
+          <li><strong>DOE benchmark:</strong> U.S. Department of Energy, <a href="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf" rel="noopener">Energy Saver: Tips on Saving Money and Energy in Your Home</a> (2022) — up to 10% a year by turning the thermostat down 7–10°F for 8 hours a day.</li>
+          <li><strong>Heat-pump caveat:</strong> U.S. Department of Energy, <a href="https://web.archive.org/web/20260603001100/https://www.energy.gov/energysaver/programmable-thermostats" rel="noopener">Programmable Thermostats</a> (archived June 2026) — limitations for heat pumps, electric resistance, steam heat, and radiant floor heating.</li>
+          <li><strong>Prices:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> and <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Natural Gas Monthly — Average Residential Price</a> (September 2026 data); propane and heating oil from the <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> (week of December 14, 2026).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>How much does lowering the thermostat 1 degree save?</summary>
+          <p>For every 1°F a thermostat is set back for 8 hours, the saving is about 1% of the heating bill (NYSERDA Thermostat Savings Worksheet; DOE Building America case study). The U.S. Department of Energy's Energy Saver guidance puts the benchmark at as much as 10% a year on heating and cooling by turning the thermostat back 7–10°F for 8 hours a day. On the U.S. average heating bill used here ($1,256 a year for 40 MMBtu with an 80% AFUE gas furnace at September 2026 EIA prices), 1°F for 8 hours saves about $13 a year; a 7–10°F setback saves about $88–$126 a year.</p>
+        </details>
+        <details>
+          <summary>Is a 1°F setback worth it?</summary>
+          <p>It is small but free: about $13 a year on an average U.S. gas-heated home, and more where fuel is expensive — for example about $15 a year in Massachusetts and about $19 in Texas on the state bills estimated here. The bigger, easier win is a 7–10°F setback for 8 hours (roughly $88–$126 a year on the same bill), which DOE says can save up to 10% a year. Combining setback with insulation, air sealing, and a modern thermostat adds to it.</p>
+        </details>
+        <details>
+          <summary>Does thermostat setback work with a heat pump?</summary>
+          <p>Be careful. DOE's guidance says programmable thermostats are generally not recommended for heat pumps unless they are designed for heat-pump systems, because a large setback can trigger inefficient backup electric resistance heat during recovery and cancel out the savings. Some smart or special heat-pump thermostats limit that backup heat. With a heat pump, try a small setback (2–3°F) or a thermostat certified for heat pumps. Homes with electric resistance baseboard, radiant floor heat, steam heat, or poorly controllable hydronic systems may see little or no saving from setback.</p>
+        </details>
+        <details>
+          <summary>Why °F? How does this compare with the °C figures used in the UK and Europe?</summary>
+          <p>U.S. thermostats are set in Fahrenheit, and the 1% per degree rule of thumb is defined per 1°F of setback for 8 hours. One degree Celsius equals 1.8°F, so a 1°C setback is about a 1.8°F setback — roughly 1.8% on the same rule of thumb. Most UK and German calculators use °C, which is why their numbers look larger; this calculator stays in °F so you can read your thermostat directly.</p>
+        </details>
+        <details>
+          <summary>Why is the result called an estimate?</summary>
+          <p>The 1% per °F per 8 hours rule is a rule of thumb from field studies and utility worksheets, not a formula for every house. Real savings depend on your climate (milder climates tend to show a larger percentage, colder climates a larger absolute bill), how airtight and well-insulated the house is, how fast the system recovers, and how you use the house. DOE also notes the percentage saved is generally greater during nighttime setback than daytime setback. Use the result as a planning estimate, not a promise.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>Related calculators</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Heat Pump vs Gas Furnace Operating Cost</h3>
+          <p>Compare annual heating cost, break-even COP, and state prices — and see what a heat pump does to your bill.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Heat Pump vs Gas Furnace in Massachusetts</h3>
+          <p>The state guide with cold-climate break-even COP and propane/oil comparisons.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace-massachusetts.html">Open the Massachusetts guide</a>
+        </article>
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Heat Pump Water Heater in a Cold Garage</h3>
+          <p>How a cold garage changes a heat pump water heater's cost — and when resistance heat takes over.</p>
+          <a class="card-link" href="heat-pump-water-heater-cold-garage-cost.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Tankless Water Heater Sizing Calculator</h3>
+          <p>Size a tankless heater from your winter groundwater temperature, GPM, and fixture count.</p>
+          <a class="card-link" href="tankless-water-heater-sizing.html">Open the calculator</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="updated">Last updated: December 23, 2026. Rule-of-thumb estimates only — not a quote or professional advice. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">HomeHeatCalc</span>
+        <p>Free, independent US calculators for home heating and water-heating costs, built on public EIA and DOE data. No sign-up, no email wall.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
+          <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
+          <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="index.html">All calculators</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>© 2026 HomeHeatCalc. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/calculators.js" defer></script>
+</body>
+</html>

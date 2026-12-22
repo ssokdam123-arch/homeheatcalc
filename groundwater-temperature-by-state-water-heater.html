@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groundwater Temperature by State for Tankless Water Heaters (2026 Rinnai Map Table)</title>
+<meta name="description" content="Average groundwater temperature for all 50 states and D.C. from the Rinnai map, with the temperature rise to 120°F, required BTU/h, tankless size class, and electric kW/amps for a typical two-shower load.">
+<link rel="canonical" href="https://homeheatcalc.com/groundwater-temperature-by-state-water-heater.html">
+<meta name="theme-color" content="#0b5d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeHeatCalc">
+<meta property="og:title" content="Groundwater Temperature by State — Tankless Sizing Table">
+<meta property="og:description" content="Rinnai map ranges for every state plus the temperature rise, BTU/h, class, and amps for a two-shower tankless load.">
+<meta property="og:url" content="https://homeheatcalc.com/groundwater-temperature-by-state-water-heater.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Groundwater Temperature by State — Tankless Sizing Table — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://homeheatcalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tankless Water Heater Sizing",
+          "item": "https://homeheatcalc.com/tankless-water-heater-sizing.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Groundwater Temperature by State",
+          "item": "https://homeheatcalc.com/groundwater-temperature-by-state-water-heater.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "name": "Groundwater Temperature by State — Tankless Water Heater Sizing Calculator",
+      "url": "https://homeheatcalc.com/groundwater-temperature-by-state-water-heater.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "State-level average groundwater temperature from the Rinnai map with the temperature rise to 120°F, required BTU/h, tankless size class, and electric kW/amps for a chosen flow.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/groundwater-temperature-by-state-water-heater.html"
+      },
+      "featureList": [
+        "Groundwater temperature range by state",
+        "Temperature rise to 120°F",
+        "Gas input and unit size class",
+        "Electric kW, amps, and 199k BTU/h max GPM"
+      ],
+      "isBasedOn": [
+        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf",
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-23",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "dateModified": "2026-12-23",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the groundwater temperature in my state?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F to 75°F depending on where you live. The colder-end presets used on this site run from 35°F in Minnesota and Alaska to 75°F in Hawaii, with 37°F in North Dakota, Wisconsin, Michigan and Maine, 42°F in New York and most of the northern Plains, 47°F across much of the Northeast and Midwest, 57°F in Texas and Oklahoma, and 67°F in Florida and the Gulf states. The table on this page lists the full range for all 50 states and the District of Columbia. The map shows general zones — actual inlet temperature varies with local geology and season, so measure your own cold tap in winter if you can."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What temperature rise does a tankless water heater need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Temperature rise (ΔT) = hot-water setpoint minus incoming groundwater temperature. At the common 120°F setpoint, 50°F groundwater needs a 70°F rise, 35°F Minnesota water needs 85°F, 47°F Massachusetts water needs 73°F, 57°F Texas water needs 63°F, 67°F Florida water needs 53°F, and 75°F Hawaii water needs 45°F. Every tankless heater's capacity falls in exact proportion to the rise: required heat = 500 × GPM × ΔT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What size tankless water heater do I need for two showers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two standard 2.0 GPM showers running at once need 4.0 GPM. At a 120°F setpoint that means 500 × 4.0 × ΔT BTU/h of heat output, divided by 0.93 for gas input at 93% efficiency. In Minnesota or Alaska (35°F preset, 85°F rise) it is 170,000 BTU/h of output and about 182,800 BTU/h of gas input — a 199,000 BTU/h class unit. In Massachusetts or California (47°F, 73°F rise) it is 146,000 BTU/h of output and about 157,000 BTU/h of input — a 160,000 BTU/h class unit. In Texas (57°F, 63°F rise) it is 140,000 BTU/h class; in Florida (67°F) 120,000 BTU/h class; in Hawaii (75°F) 120,000 BTU/h class. The state table column 'Gas input at 93% (4.0 GPM)' shows every state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the map show a temperature range for each state?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Rinnai map draws temperature bands across the country, and most states cross two bands. A state that spans a colder northern band and a warmer southern band gets a range such as 47–72°F in California or 57–72°F in Texas. For sizing, this site uses the colder end of the range as a conservative winter preset — a heater sized for the cold end will cover the warmer months too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is well water the same temperature as the groundwater map?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The map represents average shallow groundwater temperature (it reproduces the EPA shallow groundwater map). A private well draws from below the frost line and tends to stay close to the local annual average, while a city supply drawn from a lake or river can run colder in winter and warmer in summer. For winter sizing, run the cold tap for a minute and measure it with a thermometer — that reading is your true inlet temperature."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9019975975881056" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QXSB87JF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QXSB87JF2');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="HomeHeatCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.3 3.6 5 6 5 9.6a5 5 0 0 1-10 0c0-2 .8-3.2 2.3-4.7.5 1.5 1.1 2.3 2.2 3 0-3 0-5.2.5-7.9z" fill="#ffd08a"/></svg></span>
+      <span>HomeHeatCalc<small>US home heating calculators</small></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><a href="tankless-water-heater-sizing.html">Tankless Sizing</a><span class="sep">/</span><span>Groundwater Temperature by State</span></p>
+    <p class="eyebrow">State groundwater temperature &amp; tankless sizing</p>
+    <h1>Groundwater Temperature by State for Tankless Water Heaters</h1>
+
+  <div class="answer-box" aria-label="Quick answer">
+    <p><strong>Quick answer:</strong> On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F in Minnesota and Alaska to 75°F in Hawaii, with most Northeast and Great Lakes states in the 42–47°F bands.</p>
+    <p>At a 120°F setpoint, a 4.0 GPM two-shower load needs 90,000 BTU/h of heat in Hawaii (45°F rise, 120,000 BTU/h class) but 170,000 BTU/h in Minnesota (85°F rise, 199,000 BTU/h class) — a 199,000 BTU/h gas unit at 93% efficiency.</p>
+    <p class="answer-note">Groundwater ranges: Rinnai North America Ground Water Temperature Map (2022), colder end used as the sizing preset. Sizing: 500 × GPM × ΔT; gas input at 93% efficiency. Last checked December 23, 2026.</p>
+  </div>
+    <p class="lead">Your winter groundwater temperature sets the temperature rise a tankless water heater must deliver — the colder the water, the larger the unit. This page lists the Rinnai map range for every state, the conservative colder-end preset used for sizing, and what that means in BTU/h, unit class, and amps for a two-shower load.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <p class="updated">Groundwater source: Rinnai North America Ground Water Temperature Map (2022), which reproduces the U.S. EPA shallow groundwater map; the colder end of each state's range is used as the winter sizing preset. Sizing equation: 500 × GPM × ΔT. Last checked December 23, 2026.</p>
+
+    <section aria-label="Groundwater temperature by state calculator">
+      <div class="calc">
+        <div class="panel">
+          <p class="panel-title"><span class="dot" aria-hidden="true"></span>Your inputs</p>
+          <div class="field">
+            <label for="gwState">State</label>
+            <select id="gwState"></select>
+            <span class="hint">Loads the Rinnai map range for the state and uses the colder end of the range as the winter groundwater preset.</span>
+          </div>
+          <div class="field">
+            <label for="gwFlow">Peak hot-water flow</label>
+            <div class="input-wrap"><input id="gwFlow" type="number" inputmode="decimal" min="0.5" max="15" step="0.1" value="4.0"><span class="unit">GPM</span></div>
+            <span class="hint">4.0 GPM is two 2.0 GPM showers running at once. One shower + a kitchen faucet is 3.5 GPM; a shower + tub filler is 6.0 GPM.</span>
+          </div>
+          <div class="chips" role="group" aria-label="Flow presets">
+            <button type="button" data-target="gwFlow" data-value="2.0">1 shower · 2.0</button>
+            <button type="button" data-target="gwFlow" data-value="3.5">Shower + faucet · 3.5</button>
+            <button type="button" data-target="gwFlow" data-value="4.0">2 showers · 4.0</button>
+            <button type="button" data-target="gwFlow" data-value="6.0">Shower + tub · 6.0</button>
+          </div>
+          <div class="field">
+            <label for="gwOutlet">Hot-water setpoint</label>
+            <div class="input-wrap"><input id="gwOutlet" type="number" inputmode="decimal" min="90" max="160" step="1" value="120"><span class="unit">°F</span></div>
+          </div>
+        </div>
+
+        <div data-results aria-live="polite">
+          <div class="panel result-main">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Required tankless capacity</p>
+            <div class="big-num" id="gwHeadline">140,000 BTU/h</div>
+            <p class="big-sub" id="gwSubline">4.0 GPM at a 70°F rise (50°F → 120°F).</p>
+            <div class="result-grid">
+              <div class="result-tile">
+                <div class="k">Rinnai map range</div>
+                <div class="v" id="gwRange">U.S. average — measure your own tap</div>
+                <div class="s">average inlet groundwater</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Winter sizing preset</div>
+                <div class="v" id="gwPreset">50°F</div>
+                <div class="s">colder end of the state range</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Temperature rise to setpoint</div>
+                <div class="v" id="gwDt">70°F</div>
+                <div class="s">120 − preset</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Gas input at 93% efficiency</div>
+                <div class="v" id="gwTileGas">150,538 BTU/h</div>
+                <div class="s" id="gwTileGasSub">at 93% efficiency · 160,000 BTU/h class</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" style="margin-top:18px;">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Gas, electric, and maximum GPM</p>
+            <ul class="stat-list">
+              <li><span class="k">Suggested gas unit size</span><span class="v" id="gwStatUnit">160,000 BTU/h class</span></li>
+              <li><span class="k">Electric tankless power</span><span class="v" id="gwTileElec">41.4 kW</span></li>
+              <li><span class="k">Electric current at 240 V</span><span class="v" id="gwTileElecSub">≈ 173 A at 240 V</span></li>
+              <li><span class="k">199,000 BTU/h gas unit delivers at this rise</span><span class="v"><span id="gwTileMax">5.29 GPM</span> <small id="gwTileMaxSub" style="font-weight:400;color:var(--muted);">from a 199,000 BTU/h gas unit at 93%</small></span></li>
+              <li><span class="k">Max simultaneous 2.0 GPM showers</span><span class="v" id="gwStatShowers">≈ 2.6 showers at 2.0 GPM</span></li>
+              <li><span class="k">Flow used</span><span class="v" id="gwStatFlow">4.0 GPM</span></li>
+            </ul>
+            <p class="field-note" id="gwStatSource" style="margin-top:8px;">U.S. average: enter your own winter cold-tap temperature or pick a state for the Rinnai map range.</p>
+            <div class="note-box">
+              <p><strong>Before you size</strong>Actual groundwater temperature varies by source and season, and city water from a lake or river can be colder in winter than a well. Measure your own cold tap after it runs for a minute, and confirm the unit against the manufacturer's flow-vs-temperature-rise table and local code.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>How groundwater temperature sets tankless size</h2>
+      <p>A tankless water heater heats water instantly from its incoming temperature to your setpoint. The colder the groundwater, the bigger the temperature rise and the more energy each gallon needs. The sizing equation used across this site is the DOE / PNNL Building America equation.</p>
+      <div class="formula" aria-label="Formulas used by the groundwater calculator">
+Temperature rise ΔT   = setpoint − groundwater temperature
+Required heat (BTU/h) = 500 × GPM × ΔT
+Gas input (BTU/h)     = Required heat ÷ (efficiency ÷ 100)   [93% condensing]
+Electric power (kW)   = Required heat ÷ 3,412.14 ÷ 0.99
+Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
+      </div>
+      <ul>
+        <li><strong>Coldest states:</strong> Minnesota and Alaska use a 35°F preset (range 35–42°F); North Dakota, Wisconsin, Michigan and Maine 37°F; New York, Vermont, New Hampshire, Iowa, South Dakota and much of the Mountain West 42°F.</li>
+        <li><strong>Warmest states:</strong> Hawaii 75°F; Florida, South Carolina, Georgia, Mississippi, Louisiana and Alabama 62–67°F; Texas 57–72°F.</li>
+        <li><strong>What it means in practice:</strong> two 2.0 GPM showers (4.0 GPM) at 120°F need a 120,000 BTU/h class unit in Hawaii and Florida, 140,000 in Texas, 160,000 in Massachusetts and California, 180,000 in New York, and 199,000 in Minnesota and Alaska — before any electric sizing, which needs roughly 26–50 kW.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Groundwater temperature and tankless sizing by state</h2>
+      <p class="section-lead">Rinnai map range for average inlet groundwater, the colder-end preset used for sizing, the rise to a 120°F setpoint, and what a two-shower load (4.0 GPM) needs. The 199,000 BTU/h column is what the largest common residential gas tankless unit delivers at 93% efficiency.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Groundwater temperature by state and tankless water heater sizing — two 2.0 GPM showers, 120°F setpoint (checked December 23, 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col">State</th>
+              <th scope="col" class="num">Rinnai map range (°F)</th>
+              <th scope="col" class="num">Sizing preset (°F)</th>
+              <th scope="col" class="num">ΔT to 120°F (°F)</th>
+              <th scope="col" class="num">Heat output at 4.0 GPM (BTU/h)</th>
+              <th scope="col" class="num">Gas input at 93% (BTU/h)</th>
+              <th scope="col">Unit class</th>
+              <th scope="col" class="num">Max GPM, 199k @ 93%</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="state">Alabama</td><td class="num">62–67</td><td class="num">62</td><td class="num">58</td><td class="num">116,000</td><td class="num">124,731</td><td>140,000 BTU/h class</td><td class="num">6.38</td></tr>
+            <tr><td class="state">Alaska</td><td class="num">35–42</td><td class="num">35</td><td class="num">85</td><td class="num">170,000</td><td class="num">182,796</td><td>199,000 BTU/h class</td><td class="num">4.35</td></tr>
+            <tr><td class="state">Arizona</td><td class="num">52–72</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">Arkansas</td><td class="num">57–62</td><td class="num">57</td><td class="num">63</td><td class="num">126,000</td><td class="num">135,484</td><td>140,000 BTU/h class</td><td class="num">5.88</td></tr>
+            <tr><td class="state">California</td><td class="num">47–72</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Colorado</td><td class="num">37–52</td><td class="num">37</td><td class="num">83</td><td class="num">166,000</td><td class="num">178,495</td><td>180,000 BTU/h class</td><td class="num">4.46</td></tr>
+            <tr><td class="state">Connecticut</td><td class="num">47</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Delaware</td><td class="num">52–57</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">District of Columbia</td><td class="num">52–57</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">Florida</td><td class="num">67–77</td><td class="num">67</td><td class="num">53</td><td class="num">106,000</td><td class="num">113,978</td><td>120,000 BTU/h class</td><td class="num">6.98</td></tr>
+            <tr><td class="state">Georgia</td><td class="num">57–67</td><td class="num">57</td><td class="num">63</td><td class="num">126,000</td><td class="num">135,484</td><td>140,000 BTU/h class</td><td class="num">5.88</td></tr>
+            <tr><td class="state">Hawaii</td><td class="num">75</td><td class="num">75</td><td class="num">45</td><td class="num">90,000</td><td class="num">96,774</td><td>120,000 BTU/h class</td><td class="num">8.23</td></tr>
+            <tr><td class="state">Idaho</td><td class="num">42–52</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">Illinois</td><td class="num">47–57</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Indiana</td><td class="num">47–52</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Iowa</td><td class="num">42–47</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">Kansas</td><td class="num">52–57</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">Kentucky</td><td class="num">52–57</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">Louisiana</td><td class="num">62–67</td><td class="num">62</td><td class="num">58</td><td class="num">116,000</td><td class="num">124,731</td><td>140,000 BTU/h class</td><td class="num">6.38</td></tr>
+            <tr><td class="state">Maine</td><td class="num">37–42</td><td class="num">37</td><td class="num">83</td><td class="num">166,000</td><td class="num">178,495</td><td>180,000 BTU/h class</td><td class="num">4.46</td></tr>
+            <tr><td class="state">Maryland</td><td class="num">52–57</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">Massachusetts</td><td class="num">47</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Michigan</td><td class="num">37–47</td><td class="num">37</td><td class="num">83</td><td class="num">166,000</td><td class="num">178,495</td><td>180,000 BTU/h class</td><td class="num">4.46</td></tr>
+            <tr><td class="state">Minnesota</td><td class="num">35–42</td><td class="num">35</td><td class="num">85</td><td class="num">170,000</td><td class="num">182,796</td><td>199,000 BTU/h class</td><td class="num">4.35</td></tr>
+            <tr><td class="state">Mississippi</td><td class="num">62–67</td><td class="num">62</td><td class="num">58</td><td class="num">116,000</td><td class="num">124,731</td><td>140,000 BTU/h class</td><td class="num">6.38</td></tr>
+            <tr><td class="state">Missouri</td><td class="num">52–57</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">Montana</td><td class="num">42–47</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">Nebraska</td><td class="num">47–52</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Nevada</td><td class="num">42–62</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">New Hampshire</td><td class="num">42</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">New Jersey</td><td class="num">47–52</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">New Mexico</td><td class="num">52–62</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">New York</td><td class="num">42–47</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">North Carolina</td><td class="num">52–62</td><td class="num">52</td><td class="num">68</td><td class="num">136,000</td><td class="num">146,237</td><td>160,000 BTU/h class</td><td class="num">5.44</td></tr>
+            <tr><td class="state">North Dakota</td><td class="num">37–42</td><td class="num">37</td><td class="num">83</td><td class="num">166,000</td><td class="num">178,495</td><td>180,000 BTU/h class</td><td class="num">4.46</td></tr>
+            <tr><td class="state">Ohio</td><td class="num">47–52</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Oklahoma</td><td class="num">57–62</td><td class="num">57</td><td class="num">63</td><td class="num">126,000</td><td class="num">135,484</td><td>140,000 BTU/h class</td><td class="num">5.88</td></tr>
+            <tr><td class="state">Oregon</td><td class="num">47–57</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Pennsylvania</td><td class="num">47–52</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Rhode Island</td><td class="num">47</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">South Carolina</td><td class="num">62–67</td><td class="num">62</td><td class="num">58</td><td class="num">116,000</td><td class="num">124,731</td><td>140,000 BTU/h class</td><td class="num">6.38</td></tr>
+            <tr><td class="state">South Dakota</td><td class="num">42–47</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">Tennessee</td><td class="num">57–62</td><td class="num">57</td><td class="num">63</td><td class="num">126,000</td><td class="num">135,484</td><td>140,000 BTU/h class</td><td class="num">5.88</td></tr>
+            <tr><td class="state">Texas</td><td class="num">57–72</td><td class="num">57</td><td class="num">63</td><td class="num">126,000</td><td class="num">135,484</td><td>140,000 BTU/h class</td><td class="num">5.88</td></tr>
+            <tr><td class="state">Utah</td><td class="num">42–57</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">Vermont</td><td class="num">42</td><td class="num">42</td><td class="num">78</td><td class="num">156,000</td><td class="num">167,742</td><td>180,000 BTU/h class</td><td class="num">4.75</td></tr>
+            <tr><td class="state">Virginia</td><td class="num">47–57</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Washington</td><td class="num">47–52</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">West Virginia</td><td class="num">47–52</td><td class="num">47</td><td class="num">73</td><td class="num">146,000</td><td class="num">156,989</td><td>160,000 BTU/h class</td><td class="num">5.07</td></tr>
+            <tr><td class="state">Wisconsin</td><td class="num">37–42</td><td class="num">37</td><td class="num">83</td><td class="num">166,000</td><td class="num">178,495</td><td>180,000 BTU/h class</td><td class="num">4.46</td></tr>
+            <tr><td class="state">Wyoming</td><td class="num">37–47</td><td class="num">37</td><td class="num">83</td><td class="num">166,000</td><td class="num">178,495</td><td>180,000 BTU/h class</td><td class="num">4.46</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Ranges are read from the Rinnai U.S. Ground Water Temperature Map (2022), which reproduces the EPA shallow groundwater map; a state that crosses two bands gets a range and the colder end is used as the sizing preset. Edit any state in the calculator above to change flow or setpoint. Max GPM = 199,000 × 0.93 ÷ (500 × ΔT). Electricity: 93% gas efficiency is the condensing reference; electric tankless units are about 99% efficient.</p>
+    </section>
+
+    <section class="prose">
+      <h2>Data &amp; sources</h2>
+      <div class="panel">
+        <ul class="source-list">
+          <li><strong>Groundwater map:</strong> Rinnai America, <a href="https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf" rel="noopener">North America Ground Water Temperature Map</a> (2022) — average inlet water temperature by zone, with Hawaii at 75°F and Alaska at 35–42°F. The same zones reproduce the U.S. EPA shallow groundwater map.</li>
+          <li><strong>Sizing equation:</strong> U.S. Department of Energy / PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a>, and DOE's <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (2012) — required heat = 500 × GPM × ΔT.</li>
+          <li><strong>Electric prices for the state calculator on the tankless page:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — September 2026 data, released November 24, 2026.</li>
+          <li><strong>Btu conversion:</strong> U.S. EIA, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412.14 Btu).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>What is the groundwater temperature in my state?</summary>
+          <p>On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F to 75°F depending on where you live. The colder-end presets used on this site run from 35°F in Minnesota and Alaska to 75°F in Hawaii, with 37°F in North Dakota, Wisconsin, Michigan and Maine, 42°F in New York and most of the northern Plains, 47°F across much of the Northeast and Midwest, 57°F in Texas and Oklahoma, and 67°F in Florida and the Gulf states. The table on this page lists the full range for all 50 states and the District of Columbia. The map shows general zones — actual inlet temperature varies with local geology and season, so measure your own cold tap in winter if you can.</p>
+        </details>
+        <details>
+          <summary>What temperature rise does a tankless water heater need?</summary>
+          <p>Temperature rise (ΔT) = hot-water setpoint minus incoming groundwater temperature. At the common 120°F setpoint, 50°F groundwater needs a 70°F rise, 35°F Minnesota water needs 85°F, 47°F Massachusetts water needs 73°F, 57°F Texas water needs 63°F, 67°F Florida water needs 53°F, and 75°F Hawaii water needs 45°F. Every tankless heater's capacity falls in exact proportion to the rise: required heat = 500 × GPM × ΔT.</p>
+        </details>
+        <details>
+          <summary>What size tankless water heater do I need for two showers?</summary>
+          <p>Two standard 2.0 GPM showers running at once need 4.0 GPM. At a 120°F setpoint that means 500 × 4.0 × ΔT BTU/h of heat output, divided by 0.93 for gas input at 93% efficiency. In Minnesota or Alaska (35°F preset, 85°F rise) it is 170,000 BTU/h of output and about 182,800 BTU/h of gas input — a 199,000 BTU/h class unit. In Massachusetts or California (47°F, 73°F rise) it is 146,000 BTU/h of output and about 157,000 BTU/h of input — a 160,000 BTU/h class unit. In Texas (57°F, 63°F rise) it is 140,000 BTU/h class; in Florida (67°F) 120,000 BTU/h class; in Hawaii (75°F) 120,000 BTU/h class. The state table column 'Gas input at 93% (4.0 GPM)' shows every state.</p>
+        </details>
+        <details>
+          <summary>Why does the map show a temperature range for each state?</summary>
+          <p>The Rinnai map draws temperature bands across the country, and most states cross two bands. A state that spans a colder northern band and a warmer southern band gets a range such as 47–72°F in California or 57–72°F in Texas. For sizing, this site uses the colder end of the range as a conservative winter preset — a heater sized for the cold end will cover the warmer months too.</p>
+        </details>
+        <details>
+          <summary>Is well water the same temperature as the groundwater map?</summary>
+          <p>The map represents average shallow groundwater temperature (it reproduces the EPA shallow groundwater map). A private well draws from below the frost line and tends to stay close to the local annual average, while a city supply drawn from a lake or river can run colder in winter and warmer in summer. For winter sizing, run the cold tap for a minute and measure it with a thermometer — that reading is your true inlet temperature.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>Related calculators</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Tankless Water Heater Sizing Calculator</h3>
+          <p>Add up fixtures, pick your winter groundwater state, and get the GPM, ΔT, BTU/h, kW, amps, and unit class.</p>
+          <a class="card-link" href="tankless-water-heater-sizing.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Texas</span>
+          <h3>Tankless Water Heater Sizing for Texas</h3>
+          <p>The 57°F Texas preset preloaded with the 63°F rise, unit class, and electric panel notes.</p>
+          <a class="card-link" href="tankless-water-heater-sizing-texas.html">Open the Texas guide</a>
+        </article>
+        <article class="card">
+          <span class="tag">California</span>
+          <h3>Tankless Water Heater Sizing for California</h3>
+          <p>The 47°F California preset, the 47–72°F statewide spread, and electric panel limits.</p>
+          <a class="card-link" href="tankless-water-heater-sizing-california.html">Open the California guide</a>
+        </article>
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Heat Pump Water Heater in a Cold Garage</h3>
+          <p>How cold air around a heat pump water heater changes its efficiency and cost.</p>
+          <a class="card-link" href="heat-pump-water-heater-cold-garage-cost.html">Open the calculator</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="updated">Last updated: December 23, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">HomeHeatCalc</span>
+        <p>Free, independent US calculators for home heating and water-heating costs, built on public EIA and DOE data. No sign-up, no email wall.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
+          <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
+          <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="index.html">All calculators</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>© 2026 HomeHeatCalc. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/calculators.js" defer></script>
+</body>
+</html>

@@ -14,6 +14,11 @@
 <meta property="og:title" content="Tankless Water Heater Sizing Calculator — GPM, ΔT &amp; BTU">
 <meta property="og:description" content="Work out the tankless water heater size you need from simultaneous fixtures and winter groundwater temperature.">
 <meta property="og:url" content="https://homeheatcalc.com/tankless-water-heater-sizing.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tankless Water Heater Sizing Calculator — GPM, ΔT &amp; BTU — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,20 +26,97 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://homeheatcalc.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Tankless Water Heater Sizing", "item": "https://homeheatcalc.com/tankless-water-heater-sizing.html"}
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://homeheatcalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tankless Water Heater Sizing",
+          "item": "https://homeheatcalc.com/tankless-water-heater-sizing.html"
+        }
       ]
     },
     {
-      "@type": "WebApplication",
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
       "name": "Tankless Water Heater Sizing Calculator",
       "url": "https://homeheatcalc.com/tankless-water-heater-sizing.html",
       "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
+      "operatingSystem": "Any (browser)",
       "browserRequirements": "Requires JavaScript",
       "isAccessibleForFree": true,
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-      "description": "Calculates temperature rise, peak flow (GPM), and required BTU/h or kW for a tankless water heater from simultaneous fixtures and winter groundwater temperature."
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculates temperature rise, peak flow (GPM), and required BTU/h or kW for a tankless water heater from simultaneous fixtures and winter groundwater temperature.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-23",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/tankless-water-heater-sizing.html"
+      },
+      "featureList": [
+        "GPM, temperature rise, and BTU/h sizing",
+        "Gas input class and electric kW/amps",
+        "State winter groundwater presets",
+        "Shareable calculation URL"
+      ],
+      "isBasedOn": [
+        "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
+        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf",
+        "https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-23",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -71,7 +153,8 @@
             "text": "Gas tankless units in the 120,000 to 199,000 BTU/h range need an adequate gas line, proper venting, and usually a dedicated electrical connection; a licensed plumber or gas fitter should confirm gas pipe size and venting. Electric tankless units are about 99% efficient but need a lot of power: the 148,750 BTU/h example in this article equals about 44 kW, roughly 183 amps at 240 volts, which typically requires a large electrical service and a licensed electrician. Electric models also have a minimum activation flow (often around 0.5 GPM) and hard water calls for periodic flushing."
           }
         }
-      ]
+      ],
+      "dateModified": "2026-12-23"
     }
   ]
 }
@@ -108,13 +191,18 @@
     <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><span>Tankless Water Heater Sizing</span></p>
     <p class="eyebrow">Water heater sizing calculator</p>
     <h1>Tankless Water Heater Sizing Calculator</h1>
+    <div class="answer-box" aria-label="Quick answer">
+      <p><strong>Quick answer:</strong> At the calculator defaults (50°F groundwater, 120°F setpoint, 3.5 GPM, 70°F rise), a tankless heater needs 122,500 BTU/h of heat output — about 131,720 BTU/h of gas input at 93% efficiency, a 140,000 BTU/h class unit (or 36.3 kW, about 152 A at 240 V electric).</p>
+      <p>Cold winter groundwater drives the size: two 2.0 GPM showers need about 157,000 BTU/h of gas input in Massachusetts (47°F) but 183,000 BTU/h in Minnesota (35°F), while 67°F Florida water needs only a 120,000 BTU/h class unit.</p>
+      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+    </div>
     <p class="lead">Add up the fixtures that can run at the same time, choose your winter groundwater temperature, and the calculator returns the temperature rise (ΔT), peak flow in GPM, the heat output you need in BTU/h (or kW and amps), and the unit size class to shop for.</p>
   </div>
 </section>
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). Groundwater presets: Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of each state's range. Checked December 20, 2026.</p>
+    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). Groundwater presets: Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of each state's range. Checked December 23, 2026.</p>
 
     <section aria-label="Tankless sizing calculator">
       <div class="calc">
@@ -215,26 +303,27 @@
               </div>
               <div class="result-tile">
                 <div class="k" id="tlTileInputLabel">Gas input needed</div>
-                <div class="v" id="tlTileInput">131,700 BTU/h</div>
+                <div class="v" id="tlTileInput">131,720 BTU/h</div>
                 <div class="s" id="tlTileInputSub">at 93% efficiency</div>
               </div>
               <div class="result-tile">
                 <div class="k" id="tlTileAltLabel">Electric equivalent</div>
-                <div class="v" id="tlTileAlt">36.2 kW</div>
-                <div class="s" id="tlTileAltSub">~151 A at 240 V</div>
+                <div class="v" id="tlTileAlt">36.3 kW</div>
+                <div class="s" id="tlTileAltSub">~152 A at 240 V</div>
               </div>
             </div>
+            <p class="share-row"><button type="button" class="copy-link" data-copy-link>Copy share link</button><span class="share-hint">The URL updates as you change inputs.</span></p>
           </div>
 
           <div class="panel" style="margin-top:18px;">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Sizing details</p>
             <ul class="stat-list">
               <li><span class="k">Required heat output</span><span class="v" id="tlStatOutput">122,500 BTU/h</span></li>
-              <li><span class="k">Suggested unit size (gas input, round up)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
-              <li><span class="k">199,000 BTU/h unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.3 GPM</span></li>
+              <li><span class="k" id="tlStatUnitLabel">Suggested unit size (gas input, round up)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
+              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.3 GPM</span></li>
               <li><span class="k">All-hot 2.0 GPM showers it can run at once</span><span class="v" id="tlStatShowers">≈ 2.6 showers</span></li>
-              <li><span class="k">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">131,700 BTU/h</span></li>
-              <li><span class="k">Electric equivalent (99% efficient)</span><span class="v" id="tlStatElec">36.2 kW · 151 A at 240 V</span></li>
+              <li><span class="k" id="tlStatGasLabel">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">131,720 BTU/h</span></li>
+              <li><span class="k">Electric equivalent (99% efficient)</span><span class="v" id="tlStatElec">36.3 kW · 152 A at 240 V</span></li>
               <li><span class="k">Total fixture flow entered</span><span class="v" id="tlStatFixtures">3.5 GPM</span></li>
             </ul>
             <div class="note-box" id="tlWarnBox">
@@ -290,7 +379,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
         <h3>Step 5 — What the largest residential unit delivers</h3>
         <p>A 199,000 BTU/h gas tankless unit at 93% efficiency supplies 185,070 BTU/h of heat. At Minnesota's 85°F rise that is 185,070 ÷ (500 × 85) = <strong>4.35 GPM</strong> — enough for two 2.0 GPM showers running all-hot. The same unit at a 73°F rise delivers 5.07 GPM (≈2.5 showers).</p>
         <h3>Step 6 — The electric alternative</h3>
-        <p>The same 148,750 BTU/h output needs 148,750 ÷ 3,412.14 ÷ 0.99 = <strong>44.0 kW</strong>, or about <strong>183 amps at 240 V</strong>. For comparison, the default U.S. 50°F groundwater case (3.5 GPM, 70°F rise, 122,500 BTU/h) needs 36.2 kW (≈151 A at 240 V). Whole-home electric tankless at this size usually means a service upgrade and a licensed electrician.</p>
+        <p>The same 148,750 BTU/h output needs 148,750 ÷ 3,412.14 ÷ 0.99 = <strong>44.0 kW</strong>, or about <strong>184 amps at 240 V</strong>. For comparison, the default U.S. 50°F groundwater case (3.5 GPM, 70°F rise, 122,500 BTU/h) needs 36.3 kW (≈152 A at 240 V). Whole-home electric tankless at this size usually means a service upgrade and a licensed electrician.</p>
       </div>
     </section>
 
@@ -410,7 +499,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 20, 2026.</li>
+          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 23, 2026.</li>
           <li><strong>DOE tankless guidance:</strong> DOE Building America, <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (IBACOS, September 2012) — desired output temperature 120°F for most uses; size on the minimum incoming water temperature.</li>
           <li><strong>Sizing steps and groundwater:</strong> PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters" rel="noopener">Gas-Fired Tankless Water Heaters</a> — list coincident draws, use winter groundwater temperature, minimum activation flow ~0.5 GPM.</li>
           <li><strong>Groundwater temperature map:</strong> Rinnai America, <a href="https://www.rinnai.ca/download/download?filename=Condensing+Group+Water+Temperature+Guide+US+and+Canada.pdf&amp;path=%2Fs--mf1nDZGN--%2Fq9skyf0gbfxyyuvgba9h.pdf" rel="noopener">United States &amp; Canada Ground Water Temperature Map</a> (08/2022), which reproduces the U.S. EPA shallow groundwater temperature map (after Collins, 1925). State presets use the colder end of each state's range.</li>
@@ -460,8 +549,9 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
       <p class="table-note">State guides with prices and presets preloaded: <a href="tankless-water-heater-sizing-texas.html">Texas tankless water heater sizing (57°F groundwater)</a> · <a href="tankless-water-heater-sizing-california.html">California tankless water heater sizing (47°F groundwater)</a> · <a href="heat-pump-vs-gas-furnace-massachusetts.html">Massachusetts heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-new-york.html">New York heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-minnesota.html">Minnesota heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-illinois.html">Illinois heat pump vs gas furnace</a>.</p>
     </section>
+      <p class="table-note">Want the full state table instead of a preset? See <a href="groundwater-temperature-by-state-water-heater.html">groundwater temperature by state for tankless heaters</a>.</p>
 
-    <p class="updated">Last updated: December 20, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
+    <p class="updated">Last updated: December 23, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
   </div>
 </main>
 
@@ -478,6 +568,9 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
           <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
           <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
           <li><a href="index.html">All calculators</a></li>
         </ul>
       </div>
@@ -492,7 +585,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 20, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>
