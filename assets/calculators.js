@@ -678,8 +678,26 @@
     var stateSel = $('cgState');
     if (!stateSel) { return; }
     fillStates(stateSel);
+    var params = readParams();
+    var ready = false;
     var RESIST_BELOW = 45;
     var COEFF = 0.10 / 14.4;
+    function htmlDefault(id) { var el = $(id); return el ? parseFloat(el.defaultValue) : NaN; }
+    function writeUrl() {
+      var code = stateSel.value;
+      var s = stateEntry(code);
+      var baseGas = (s.gas !== null && s.gas !== undefined) ? s.gas : DATA.us.gas;
+      var out = {};
+      if (code !== pageDefaultCode(stateSel)) { out.state = code; }
+      if (differ(val('cgElec'), s.elec)) { out.elec = plainNum(val('cgElec')); }
+      if (differ(val('cgGas'), baseGas)) { out.gas = plainNum(val('cgGas')); }
+      if (differ(val('cgAmbient'), htmlDefault('cgAmbient'))) { out.ambient = plainNum(val('cgAmbient')); }
+      if (differ(val('cgGallons'), htmlDefault('cgGallons'))) { out.gal = plainNum(val('cgGallons')); }
+      if (differ(val('cgUef'), htmlDefault('cgUef'))) { out.uef = plainNum(val('cgUef')); }
+      if (differ(val('cgInlet'), htmlDefault('cgInlet'))) { out.inlet = plainNum(val('cgInlet')); }
+      if (differ(val('cgOutlet'), htmlDefault('cgOutlet'))) { out.outlet = plainNum(val('cgOutlet')); }
+      replaceQuery(out);
+    }
 
     function effectiveUef(rated, ambient) {
       if (ambient < RESIST_BELOW) { return 1.0; }
@@ -743,6 +761,7 @@
       txt('cgKwh', nf0.format(adjKwh) + ' kWh/yr');
       txt('cgCostPerMmbtu', money0(adjCost / (heatBtu / 1000000)) + ' / MMBtu');
       updateChips();
+      if (ready) { scheduleUrlWrite(writeUrl); }
     }
 
     function applyState() {
@@ -764,6 +783,16 @@
       if (el) { el.addEventListener('input', compute); }
     });
     applyState();
+    var v;
+    if ((v = numParam(params, 'elec', 1, 100)) !== null) { $('cgElec').value = v; }
+    if ((v = numParam(params, 'gas', 0.1, 200)) !== null) { $('cgGas').value = v; }
+    if ((v = numParam(params, 'ambient', 20, 100)) !== null) { $('cgAmbient').value = v; }
+    if ((v = numParam(params, 'gal', 1, 500)) !== null) { $('cgGallons').value = v; }
+    if ((v = numParam(params, 'uef', 1, 5)) !== null) { $('cgUef').value = v; }
+    if ((v = numParam(params, 'inlet', 32, 90)) !== null) { $('cgInlet').value = v; }
+    if ((v = numParam(params, 'outlet', 90, 160)) !== null) { $('cgOutlet').value = v; }
+    ready = true;
+    compute();
   }
 
   /* ============================================================
@@ -777,6 +806,20 @@
     if (!stateSel) { return; }
     fillStates(stateSel);
     var sysSel = $('tsSystem');
+    var params = readParams();
+    var ready = false;
+    function htmlDefault(id) { var el = $(id); return el ? parseFloat(el.defaultValue) : NaN; }
+    function writeUrl() {
+      var code = stateSel.value;
+      var sys = sysSel ? sysSel.value : 'gas80';
+      var out = {};
+      if (code !== pageDefaultCode(stateSel)) { out.state = code; }
+      if (sys !== 'gas80') { out.system = sys; }
+      if (differ(val('tsBill'), htmlDefault('tsBill'))) { out.bill = plainNum(val('tsBill')); }
+      if (differ(val('tsDegrees'), htmlDefault('tsDegrees'))) { out.deg = plainNum(val('tsDegrees')); }
+      if (differ(val('tsHours'), htmlDefault('tsHours'))) { out.hours = plainNum(val('tsHours')); }
+      replaceQuery(out);
+    }
 
     function estimatedBill(code, sys) {
       var s = stateEntry(code);
@@ -829,6 +872,7 @@
       }
       txt('tsNote', note);
       updateChips();
+      if (ready) { scheduleUrlWrite(writeUrl); }
     }
 
     function applyState() {
@@ -847,6 +891,15 @@
       if (el) { el.addEventListener('input', compute); }
     });
     applyState();
+    var sys = selectedParam(params, 'system', ['gas80', 'gas95', 'hp', 'electric', 'propane', 'oil']);
+    if (sys && sysSel) { sysSel.value = sys; }
+    applyState();
+    var v;
+    if ((v = numParam(params, 'bill', 1, 100000)) !== null) { $('tsBill').value = v; }
+    if ((v = numParam(params, 'deg', 1, 15)) !== null) { $('tsDegrees').value = v; }
+    if ((v = numParam(params, 'hours', 1, 24)) !== null) { $('tsHours').value = v; }
+    ready = true;
+    compute();
   }
 
   /* ============================================================
@@ -856,7 +909,18 @@
     var stateSel = $('gwState');
     if (!stateSel) { return; }
     fillStates(stateSel, 'U.S. average — 50°F default');
+    var params = readParams();
+    var ready = false;
     var ranges = DATA.gwRanges || {};
+    function htmlDefault(id) { var el = $(id); return el ? parseFloat(el.defaultValue) : NaN; }
+    function writeUrl() {
+      var code = stateSel.value;
+      var out = {};
+      if (code !== pageDefaultCode(stateSel)) { out.state = code; }
+      if (differ(val('gwFlow'), htmlDefault('gwFlow'))) { out.flow = plainNum(val('gwFlow')); }
+      if (differ(val('gwOutlet'), htmlDefault('gwOutlet'))) { out.outlet = plainNum(val('gwOutlet')); }
+      replaceQuery(out);
+    }
 
     function gasClass(input) {
       var sizes = [120000, 140000, 160000, 180000, 199000];
@@ -903,6 +967,7 @@
       txt('gwStatSource', code === 'US'
         ? 'U.S. average: enter your own winter cold-tap temperature or pick a state for the Rinnai map range.'
         : s.name + ': Rinnai map range ' + rangeTxt + '; the colder end (' + nf0.format(preset) + '°F) is used as the winter sizing preset.');
+      if (ready) { scheduleUrlWrite(writeUrl); }
     }
 
     stateSel.addEventListener('change', compute);
@@ -910,6 +975,11 @@
       var el = $(id);
       if (el) { el.addEventListener('input', compute); }
     });
+    compute();
+    var v;
+    if ((v = numParam(params, 'flow', 0.5, 15)) !== null) { $('gwFlow').value = v; }
+    if ((v = numParam(params, 'outlet', 90, 160)) !== null) { $('gwOutlet').value = v; }
+    ready = true;
     compute();
   }
 
