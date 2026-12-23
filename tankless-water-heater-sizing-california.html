@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tankless Water Heater Sizing Calculator for California — 47°F Groundwater Preset</title>
-<meta name="description" content="Size a tankless water heater for California: 47°F winter groundwater preset (73°F rise to 120°F), peak GPM, required BTU/h or kW, unit size class, and gas vs electric running costs.">
+<meta name="description" content="Size a tankless water heater for California: 47°F winter groundwater preset, peak GPM, required BTU/h, unit class, and gas vs electric running costs.">
 <link rel="canonical" href="https://homeheatcalc.com/tankless-water-heater-sizing-california.html">
 <meta name="theme-color" content="#0b5d6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
@@ -83,7 +83,7 @@
       ],
       "isBasedOn": [
         "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
-        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf",
+        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf&path=%2Fs--3Vzm5qS_--%2Fe54fa7f3039734fadb199f805ee01d527e4aee37.pdf",
         "https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing"
       ]
     },
@@ -183,8 +183,8 @@
       <span>HomeHeatCalc<small>US home heating calculators</small></span>
     </a>
     <nav class="primary" aria-label="Primary">
-      <a href="heat-pump-vs-gas-furnace.html" aria-current="page">Heat Pump vs Furnace</a>
-      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html" aria-current="page">Tankless Sizing</a>
       <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
@@ -231,7 +231,7 @@
               <div class="input-wrap"><input id="tlOutlet" type="number" inputmode="decimal" min="80" max="160" step="1" value="120"><span class="unit">°F</span></div>
             </div>
           </div>
-          <p class="field-note" id="tlGwNote">California: winter-leaning groundwater preset 47°F (Rinnai/EPA shallow groundwater map, colder end of the range). Actual inlet temperature varies — measure your own cold tap in winter if you can.</p>
+          <p class="field-note" id="tlGwNote">California: winter-leaning groundwater preset 47°F (Rinnai/EPA shallow groundwater map, colder end of range). Actual inlet temperature varies — measure your own cold tap in winter if you can.</p>
 
           <h3 style="margin-top:6px;">Fixtures running at the same time</h3>
           <div class="fix-head" aria-hidden="true"><span>Fixture</span><span>Qty</span><span>GPM each</span></div>
@@ -325,8 +325,8 @@
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Sizing details</p>
             <ul class="stat-list">
               <li><span class="k">Required heat output</span><span class="v" id="tlStatOutput">127,750 BTU/h</span></li>
-              <li><span class="k" id="tlStatUnitLabel">Suggested unit size (gas input, round up)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
-              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.07 GPM</span></li>
+              <li><span class="k" id="tlStatUnitLabel">Suggested gas unit size (round up, at 93% efficiency)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
+              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h gas unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.07 GPM</span></li>
               <li><span class="k">All-hot 2.0 GPM showers it can run at once</span><span class="v" id="tlStatShowers">≈ 2.5 showers</span></li>
               <li><span class="k" id="tlStatGasLabel">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">137,366 BTU/h</span></li>
               <li><span class="k">Electric equivalent (99% efficient)</span><span class="v" id="tlStatElec">37.8 kW · 158 A at 240 V</span></li>
@@ -496,7 +496,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           </tbody>
         </table>
       </div>
-      <p class="table-note">Groundwater values are averages for shallow groundwater, not a measurement of your home. California's 47°F preset is the cold end of the state's 47–72°F range; the 67°F row shows the same 3.5 GPM load at the warm end. Measure your own cold tap after it runs for a minute and enter that number in the calculator above. Full 50-state table: <a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing Calculator</a>.</p>
+      <p class="table-note">Groundwater values are averages for shallow groundwater, not a measurement of your home. California's 47°F preset is the cold end of the state's 47–72°F range; the 67°F row shows the same 3.5 GPM load at the warm end. Measure your own cold tap after it runs for a minute and enter that number in the calculator above. Full 50-state table: <a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing Calculator</a>. More state guides: <a href="tankless-water-heater-sizing-florida.html">Florida (67°F)</a> · <a href="tankless-water-heater-sizing-new-york.html">New York (42°F)</a> · <a href="tankless-water-heater-sizing-michigan.html">Michigan (37°F)</a>.</p>
     </section>
 
     <section>

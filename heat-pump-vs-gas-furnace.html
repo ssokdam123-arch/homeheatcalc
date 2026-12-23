@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heat Pump vs Gas Furnace Operating Cost Calculator (2026 U.S. Prices)</title>
-<meta name="description" content="Compare annual heat pump and gas furnace operating costs using EIA state prices (October 2026 electricity, September 2026 natural gas), seasonal COP, and furnace AFUE. Free calculator with worked example, 50-state table, and FAQ.">
+<meta name="description" content="Compare heat pump vs gas furnace operating costs with EIA state prices (Oct 2026 electricity, Sep 2026 gas), COP and AFUE. 50-state table, worked example, FAQ.">
 <link rel="canonical" href="https://homeheatcalc.com/heat-pump-vs-gas-furnace.html">
 <meta name="theme-color" content="#0b5d6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
@@ -268,7 +268,7 @@
           <div class="panel result-main">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated annual operating cost</p>
             <div class="big-num" id="hpHeadline">$840 / yr</div>
-            <p class="big-sub" id="hpSubline">Heat pump vs gas furnace at U.S. average prices</p>
+            <p class="big-sub" id="hpSubline">Gas furnace: $1,256/yr — heat pump is cheaper by $416/yr.</p>
             <div class="result-grid">
               <div class="result-tile">
                 <div class="k">Heat pump</div>
@@ -287,8 +287,8 @@
               </div>
               <div class="result-tile">
                 <div class="k">Price per MMBtu</div>
-                <div class="v" id="hpPerMmbtu">$21.01</div>
-                <div class="s" id="hpPerMmbtuGas">Gas: $31.40 / MMBtu</div>
+                <div class="v" id="hpPerMmbtu">$21</div>
+                <div class="s" id="hpPerMmbtuGas">Gas: $31 / MMBtu</div>
               </div>
             </div>
             <p class="share-row"><button type="button" class="copy-link" data-copy-link>Copy share link</button><span class="share-hint">The URL updates as you change inputs.</span></p>
@@ -299,23 +299,24 @@
             <ul class="stat-list">
               <li><span class="k">Electricity price used</span><span class="v" id="hpStatElec">18.64 ¢/kWh</span></li>
               <li><span class="k">Natural gas price used</span><span class="v" id="hpStatGas">$26.05/Mcf = $2.51/therm</span></li>
-              <li><span class="k">Annual heat pump cost</span><span class="v" id="hpStatHp">$840</span></li>
-              <li><span class="k">Annual gas furnace cost</span><span class="v" id="hpStatGasCost">$1,256</span></li>
-              <li><span class="k">Annual difference</span><span class="v" id="hpStatDiff">Heat pump saves $416</span></li>
+              <li><span class="k">Annual heat pump cost</span><span class="v" id="hpStatHp">$840/yr (4,509 kWh)</span></li>
+              <li><span class="k">Annual gas furnace cost</span><span class="v" id="hpStatGasCost">$1,256/yr (500 therms)</span></li>
+              <li><span class="k">Annual difference</span><span class="v" id="hpStatDiff">Heat pump saves $416/yr</span></li>
               <li><span class="k">Heat pump seasonal COP</span><span class="v" id="hpStatCop">2.60</span></li>
               <li><span class="k">Gas furnace AFUE</span><span class="v" id="hpStatAfue">80%</span></li>
             </ul>
             <h3 style="margin-top:16px;">Other combustion furnaces at the same conditions</h3>
             <div class="table-wrap" style="box-shadow:none;">
               <table class="table-compact">
+          <caption class="sr-only">Other combustion furnaces at the same conditions</caption>
                 <thead>
                   <tr><th scope="col">System</th><th scope="col" class="num">Fuel used / yr</th><th scope="col" class="num">Annual cost</th></tr>
                 </thead>
                 <tbody>
                   <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$840</td></tr>
                   <tr><td>Gas furnace (<span id="hpOtherAfue1">80</span>% AFUE)</td><td class="num" id="hpOtherGasQty">500 therms</td><td class="num" id="hpOtherGasCost">$1,256</td></tr>
-                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">—</td><td class="num" id="hpOtherPropCost">—</td></tr>
-                  <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">—</td><td class="num" id="hpOtherOilCost">—</td></tr>
+                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$1,535</td></tr>
+                  <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">361 gal</td><td class="num" id="hpOtherOilCost">$1,743</td></tr>
                 </tbody>
               </table>
             </div>
@@ -459,6 +460,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <h2>Efficiency reference: what the ratings mean</h2>
       <div class="table-wrap">
         <table>
+          <caption class="sr-only">Efficiency ratings and approximate seasonal COP</caption>
           <thead>
             <tr>
               <th scope="col">System</th>

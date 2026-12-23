@@ -245,3 +245,6 @@ footer.site-footer a:hover { text-decoration: underline; }
 .copy-link { border: 1px solid rgba(255,255,255,.45); background: rgba(255,255,255,.12); color: #fff; border-radius: 9px; padding: 7px 12px; font: inherit; font-size: .82rem; font-weight: 700; cursor: pointer; }
 .copy-link:hover { background: rgba(255,255,255,.22); }
 .share-hint { font-size: .74rem; color: #c6e4ea; }
+
+/* Visually hidden text for screen readers */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }

@@ -83,7 +83,7 @@
       ],
       "isBasedOn": [
         "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
-        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf",
+        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf&path=%2Fs--3Vzm5qS_--%2Fe54fa7f3039734fadb199f805ee01d527e4aee37.pdf",
         "https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing"
       ]
     },
@@ -183,8 +183,8 @@
       <span>HomeHeatCalc<small>US home heating calculators</small></span>
     </a>
     <nav class="primary" aria-label="Primary">
-      <a href="heat-pump-vs-gas-furnace.html" aria-current="page">Heat Pump vs Furnace</a>
-      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html" aria-current="page">Tankless Sizing</a>
       <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
@@ -231,7 +231,7 @@
               <div class="input-wrap"><input id="tlOutlet" type="number" inputmode="decimal" min="80" max="160" step="1" value="120"><span class="unit">°F</span></div>
             </div>
           </div>
-          <p class="field-note" id="tlGwNote">Texas: winter-leaning groundwater preset 57°F (Rinnai/EPA shallow groundwater map, colder end of the range). Actual inlet temperature varies — measure your own cold tap in winter if you can.</p>
+          <p class="field-note" id="tlGwNote">Texas: winter-leaning groundwater preset 57°F (Rinnai/EPA shallow groundwater map, colder end of range). Actual inlet temperature varies — measure your own cold tap in winter if you can.</p>
 
           <h3 style="margin-top:6px;">Fixtures running at the same time</h3>
           <div class="fix-head" aria-hidden="true"><span>Fixture</span><span>Qty</span><span>GPM each</span></div>
@@ -325,8 +325,8 @@
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Sizing details</p>
             <ul class="stat-list">
               <li><span class="k">Required heat output</span><span class="v" id="tlStatOutput">110,250 BTU/h</span></li>
-              <li><span class="k" id="tlStatUnitLabel">Suggested unit size (gas input, round up)</span><span class="v" id="tlStatUnit">120,000 BTU/h class</span></li>
-              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.88 GPM</span></li>
+              <li><span class="k" id="tlStatUnitLabel">Suggested gas unit size (round up, at 93% efficiency)</span><span class="v" id="tlStatUnit">120,000 BTU/h class</span></li>
+              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h gas unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.88 GPM</span></li>
               <li><span class="k">All-hot 2.0 GPM showers it can run at once</span><span class="v" id="tlStatShowers">≈ 2.9 showers</span></li>
               <li><span class="k" id="tlStatGasLabel">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">118,548 BTU/h</span></li>
               <li><span class="k">Electric equivalent (99% efficient)</span><span class="v" id="tlStatElec">32.6 kW · 136 A at 240 V</span></li>
@@ -429,7 +429,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           </tbody>
         </table>
       </div>
-      <p class="table-note">Groundwater values are averages for shallow groundwater, not a measurement of your home. Texas spans several groundwater zones, and buried well water, reservoir water, and river water can run colder than the state preset in a winter cold snap. Measure your own cold tap after it runs for a minute and enter that number in the calculator above. Full 50-state table: <a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing Calculator</a>.</p>
+      <p class="table-note">Groundwater values are averages for shallow groundwater, not a measurement of your home. Texas spans several groundwater zones, and buried well water, reservoir water, and river water can run colder than the state preset in a winter cold snap. Measure your own cold tap after it runs for a minute and enter that number in the calculator above. Full 50-state table: <a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing Calculator</a>. More state guides: <a href="tankless-water-heater-sizing-florida.html">Florida (67°F)</a> · <a href="tankless-water-heater-sizing-new-york.html">New York (42°F)</a> · <a href="tankless-water-heater-sizing-michigan.html">Michigan (37°F)</a>.</p>
     </section>
 
     <section>

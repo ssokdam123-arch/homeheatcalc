@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tankless Water Heater Sizing Calculator for Michigan (37°F Groundwater)</title>
+<meta name="description" content="Size a tankless water heater for Michigan: 37°F winter groundwater preset, temperature rise, peak GPM, BTU/h or kW, unit size class, and worked example.">
+<link rel="canonical" href="https://homeheatcalc.com/tankless-water-heater-sizing-michigan.html">
+<meta name="theme-color" content="#0b5d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeHeatCalc">
+<meta property="og:title" content="Tankless Water Heater Sizing Calculator for Michigan">
+<meta property="og:description" content="Michigan 37°F winter groundwater preset: required BTU/h, kW, and unit size class for your simultaneous fixtures.">
+<meta property="og:url" content="https://homeheatcalc.com/tankless-water-heater-sizing-michigan.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tankless Water Heater Sizing Calculator for Michigan — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://homeheatcalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tankless Water Heater Sizing",
+          "item": "https://homeheatcalc.com/tankless-water-heater-sizing.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Michigan",
+          "item": "https://homeheatcalc.com/tankless-water-heater-sizing-michigan.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "name": "Tankless Water Heater Sizing Calculator — Michigan",
+      "url": "https://homeheatcalc.com/tankless-water-heater-sizing-michigan.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Sizes a gas or electric tankless water heater for Michigan using the 37°F winter groundwater preset, the 500 × GPM × ΔT sizing equation, and typical fixture flow rates.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/tankless-water-heater-sizing-michigan.html"
+      },
+      "featureList": [
+        "GPM, temperature rise, and BTU/h sizing",
+        "Gas input class and electric kW/amps",
+        "State winter groundwater presets",
+        "Shareable calculation URL"
+      ],
+      "isBasedOn": [
+        "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
+        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf&path=%2Fs--3Vzm5qS_--%2Fe54fa7f3039734fadb199f805ee01d527e4aee37.pdf",
+        "https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-24",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What size tankless water heater do I need in Michigan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how many fixtures run at once and your winter groundwater temperature. The Michigan preset is 37°F, so heating to 120°F is an 83°F rise. One 2.0 GPM shower plus a 1.5 GPM kitchen faucet (3.5 GPM) needs 500 × 3.5 × 83 = 145,250 BTU/h of heat output, or about 156,183 BTU/h of gas input at 93% efficiency — a 160,000 BTU/h class unit. Two 2.0 GPM showers (4.0 GPM) need 166,000 BTU/h of output (about 178,495 BTU/h of gas input), a 180,000 BTU/h class unit; a shower plus a 4.0 GPM bathtub filler (6.0 GPM) needs 249,000 BTU/h (about 267,742 BTU/h of input), above the largest common residential unit (199,000 BTU/h); reduce simultaneous flow or use two units / a storage buffer tank."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a 160,000 BTU/h tankless water heater enough for a Michigan home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For one shower plus a kitchen faucet at 3.5 GPM and a 37°F winter groundwater preset, a 160,000 BTU/h class gas unit covers the 156,183 BTU/h input requirement at 93% efficiency. It is not sized for two showers running at once (4.0 GPM needs about 178,495 BTU/h of input, a 180,000 BTU/h class unit) or a shower plus a 4.0 GPM bathtub filler (6.0 GPM needs about 267,742 BTU/h of input, above the largest common 199,000 BTU/h residential unit). Measure your own winter tap temperature and check the unit's flow-versus-temperature-rise chart before buying."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many GPM does a 199,000 BTU/h tankless unit deliver in Michigan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 199,000 BTU/h gas tankless unit at 93% efficiency delivers 185,070 BTU/h of heat. At the Michigan preset's 83°F rise (37°F to 120°F) that is 185,070 ÷ (500 × 83) = 4.46 GPM, about 2.2 all-hot 2.0 GPM showers. At the U.S. 50°F default (70°F rise) the same unit delivers 5.29 GPM. Headline GPM ratings on the box use a 67°F rise, so the real number at your winter water temperature is lower."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an electrical upgrade for an electric tankless water heater in Michigan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For 3.5 GPM and an 83°F rise (145,250 BTU/h of heat), an electric tankless unit at 99% efficiency needs about 43.0 kW — roughly 180 amps at 240 V or 207 amps at 208 V. That usually requires a large electrical service and a licensed electrician. Gas tankless units still need proper gas line sizing, venting, and a dedicated electrical connection, which a licensed plumber or gas fitter should confirm."
+          }
+        }
+      ],
+      "dateModified": "2026-12-24"
+    }
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9019975975881056" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QXSB87JF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QXSB87JF2');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="HomeHeatCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.3 3.6 5 6 5 9.6a5 5 0 0 1-10 0c0-2 .8-3.2 2.3-4.7.5 1.5 1.1 2.3 2.2 3 0-3 0-5.2.5-7.9z" fill="#ffd08a"/></svg></span>
+      <span>HomeHeatCalc<small>US home heating calculators</small></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html" aria-current="page">Tankless Sizing</a>
+      <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a><span class="sep">/</span><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a><span class="sep">/</span><span>Michigan</span></p>
+    <p class="eyebrow">State sizing calculator · Michigan</p>
+    <h1>Tankless Water Heater Sizing for Michigan</h1>
+    <div class="answer-box" aria-label="Quick answer">
+      <p><strong>Quick answer:</strong> The Michigan preset is 37°F, so heating to 120°F is an 83°F rise. One 2.0 GPM shower plus a 1.5 GPM kitchen faucet (3.5 GPM) needs 500 × 3.5 × 83 = 145,250 BTU/h of heat output, or about 156,183 BTU/h of gas input at 93% efficiency — a 160,000 BTU/h class unit.</p>
+      <p>Two 2.0 GPM showers (4.0 GPM) need 166,000 BTU/h of output (about 178,495 BTU/h of gas input), a 180,000 BTU/h class unit; a shower plus a 4.0 GPM bathtub filler (6.0 GPM) needs 249,000 BTU/h (about 267,742 BTU/h of input), above the largest common residential unit (<strong>199,000 BTU/h</strong>); reduce simultaneous flow or use two units / a storage buffer tank.</p>
+      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
+    </div>
+    <p class="lead">Michigan's winter groundwater is among the coldest in the U.S. — 37–47°F on the Rinnai map — so a tankless heater must lift water 73–83°F to reach 120°F. At the 37°F cold end, even the largest common residential unit (199,000 BTU/h) delivers only about 4.46 GPM, barely more than two all-hot 2.0 GPM showers. This page loads the Michigan groundwater preset (37°F) into the sizing calculator and walks through the gas input, electric power, and unit size class for common fixture combinations. Michigan's residential electricity price (22.84¢/kWh, EIA October 2026) is above the U.S. average, so electric tankless is costly to run as well as hard to power.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). Michigan winter groundwater preset: 37°F (Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of each state's range). Checked December 24, 2026.</p>
+
+    <section aria-label="Tankless sizing calculator">
+      <div class="calc">
+        <div class="panel">
+          <p class="panel-title"><span class="dot" aria-hidden="true"></span>Your inputs</p>
+
+          <div class="field">
+            <label for="tlState">State (winter groundwater preset)</label>
+            <select id="tlState" data-default-state="MI"></select>
+            <span class="hint">Loads a winter-leaning groundwater temperature for the state. Actual inlet temperature varies by season and source — surface water can run colder than well water in winter.</span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="tlInlet">Incoming water temperature</label>
+              <div class="input-wrap"><input id="tlInlet" type="number" inputmode="decimal" min="32" max="90" step="1" value="37"><span class="unit">°F</span></div>
+            </div>
+            <div class="field">
+              <label for="tlOutlet">Desired hot-water temperature</label>
+              <div class="input-wrap"><input id="tlOutlet" type="number" inputmode="decimal" min="80" max="160" step="1" value="120"><span class="unit">°F</span></div>
+            </div>
+          </div>
+          <p class="field-note" id="tlGwNote">Michigan: winter-leaning groundwater preset 37°F (Rinnai/EPA shallow groundwater map, colder end of range). Actual inlet temperature varies — measure your own cold tap in winter if you can.</p>
+
+          <h3 style="margin-top:6px;">Fixtures running at the same time</h3>
+          <div class="fix-head" aria-hidden="true"><span>Fixture</span><span>Qty</span><span>GPM each</span></div>
+          <div class="fix-row">
+            <label for="tlQty-shower">Shower <span class="sub">WaterSense 2.0 GPM; federal max 2.5</span></label>
+            <input id="tlQty-shower" type="number" inputmode="numeric" min="0" step="1" value="1" aria-label="Number of showers">
+            <input id="tlGpm-shower" type="number" inputmode="decimal" min="0" step="0.1" value="2.0" aria-label="Shower flow in GPM">
+          </div>
+          <div class="fix-row">
+            <label for="tlQty-tub">Bathtub filler <span class="sub">typical 2.0–4.0 GPM</span></label>
+            <input id="tlQty-tub" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Number of bathtubs filling">
+            <input id="tlGpm-tub" type="number" inputmode="decimal" min="0" step="0.1" value="4.0" aria-label="Bathtub flow in GPM">
+          </div>
+          <div class="fix-row">
+            <label for="tlQty-kitchen">Kitchen faucet <span class="sub">typical 1.0–2.5 GPM</span></label>
+            <input id="tlQty-kitchen" type="number" inputmode="numeric" min="0" step="1" value="1" aria-label="Number of kitchen faucets">
+            <input id="tlGpm-kitchen" type="number" inputmode="decimal" min="0" step="0.1" value="1.5" aria-label="Kitchen faucet flow in GPM">
+          </div>
+          <div class="fix-row">
+            <label for="tlQty-bath">Bathroom faucet <span class="sub">typical 0.5–1.5 GPM</span></label>
+            <input id="tlQty-bath" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Number of bathroom faucets">
+            <input id="tlGpm-bath" type="number" inputmode="decimal" min="0" step="0.1" value="1.0" aria-label="Bathroom faucet flow in GPM">
+          </div>
+          <div class="fix-row">
+            <label for="tlQty-dish">Dishwasher <span class="sub">fill cycle, typical 1.0–3.0 GPM</span></label>
+            <input id="tlQty-dish" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Number of dishwashers">
+            <input id="tlGpm-dish" type="number" inputmode="decimal" min="0" step="0.1" value="1.5" aria-label="Dishwasher flow in GPM">
+          </div>
+          <div class="fix-row">
+            <label for="tlQty-washer">Clothes washer <span class="sub">fill cycle, typical 1.0–4.0 GPM</span></label>
+            <input id="tlQty-washer" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Number of clothes washers">
+            <input id="tlGpm-washer" type="number" inputmode="decimal" min="0" step="0.1" value="2.0" aria-label="Clothes washer flow in GPM">
+          </div>
+          <p class="field-note">Only count fixtures likely to run together. Flows are all-hot estimates (conservative); mixing cold water at the fixture lowers what the heater must supply. Check the flow label on your own showerhead or faucet aerator.</p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="tlFuel">Fuel type</label>
+              <select id="tlFuel">
+                <option value="gas" selected>Natural gas / propane</option>
+                <option value="electric">Electric</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tlEff">Thermal efficiency</label>
+              <div class="input-wrap"><input id="tlEff" type="number" inputmode="decimal" min="50" max="100" step="1" value="93"><span class="unit">%</span></div>
+            </div>
+          </div>
+          <p class="field-note" id="tlEffNote">Gas: about 93% for a condensing tankless unit, 82% for non-condensing. Electric tankless units are about 99% efficient.</p>
+          <div class="field" id="tlVoltageField" hidden>
+            <label for="tlVoltage">Electric service voltage</label>
+            <select id="tlVoltage">
+              <option value="240" selected>240 V</option>
+              <option value="208">208 V</option>
+              <option value="120">120 V</option>
+            </select>
+          </div>
+        </div>
+
+        <div data-results aria-live="polite">
+          <div class="panel result-main">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Required tankless capacity</p>
+            <div class="big-num" id="tlHeadline">145,250 BTU/h</div>
+            <p class="big-sub" id="tlSubline">at 3.5 GPM and an 83°F rise (37°F → 120°F)</p>
+            <div class="result-grid">
+              <div class="result-tile">
+                <div class="k">Temperature rise</div>
+                <div class="v" id="tlTileDt">83°F</div>
+                <div class="s" id="tlTileDtSub">120 − 37</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Peak flow</div>
+                <div class="v" id="tlTileGpm">3.5 GPM</div>
+                <div class="s">simultaneous fixtures</div>
+              </div>
+              <div class="result-tile">
+                <div class="k" id="tlTileInputLabel">Gas input needed</div>
+                <div class="v" id="tlTileInput">156,183 BTU/h</div>
+                <div class="s" id="tlTileInputSub">at 93% efficiency · 160,000 BTU/h class</div>
+              </div>
+              <div class="result-tile">
+                <div class="k" id="tlTileAltLabel">Electric equivalent</div>
+                <div class="v" id="tlTileAlt">43.0 kW</div>
+                <div class="s" id="tlTileAltSub">≈ 180 A at 240 V</div>
+              </div>
+            </div>
+            <p class="share-row"><button type="button" class="copy-link" data-copy-link>Copy share link</button><span class="share-hint">The URL updates as you change inputs.</span></p>
+          </div>
+
+          <div class="panel" style="margin-top:18px;">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Sizing details</p>
+            <ul class="stat-list">
+              <li><span class="k">Required heat output</span><span class="v" id="tlStatOutput">145,250 BTU/h</span></li>
+              <li><span class="k" id="tlStatUnitLabel">Suggested gas unit size (round up, at 93% efficiency)</span><span class="v" id="tlStatUnit">160,000 BTU/h class</span></li>
+              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h gas unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">4.46 GPM</span></li>
+              <li><span class="k">All-hot 2.0 GPM showers it can run at once</span><span class="v" id="tlStatShowers">≈ 2.2 showers</span></li>
+              <li><span class="k" id="tlStatGasLabel">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">156,183 BTU/h</span></li>
+              <li><span class="k">Electric equivalent (99% efficient)</span><span class="v" id="tlStatElec">43.0 kW · 180 A at 240 V</span></li>
+              <li><span class="k">Total fixture flow entered</span><span class="v" id="tlStatFixtures">3.5 GPM</span></li>
+            </ul>
+            <div class="note-box" id="tlWarnBox">
+              <p><strong>Before you buy</strong>Check the unit's flow-vs-temperature-rise chart at your exact ΔT, confirm your gas line size, venting, and electrical needs with a licensed plumber or electrician, and note that most tankless heaters need about 0.5 GPM to activate.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>How this calculator works</h2>
+      <p>Heating water takes a known amount of energy: about 8.33 pounds per gallon times 60 minutes per hour gives roughly <strong>500 Btu per hour for every 1 GPM and every 1°F of temperature rise</strong>. That is the same relationship used in DOE and PNNL Building America sizing tools.</p>
+      <div class="formula" aria-label="Formulas used by the calculator">
+Temperature rise ΔT (°F) = Outlet temperature − Incoming temperature
+Peak flow (GPM)          = Σ (fixture quantity × fixture flow in GPM)
+Required heat (BTU/h)    = 500 × GPM × ΔT
+
+Gas input (BTU/h)        = Required heat ÷ (efficiency ÷ 100)
+Electric power (kW)      = Required heat ÷ 3,412.14 ÷ 0.99
+Current (A)              = kW × 1,000 ÷ voltage
+Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199k
+      </div>
+      <ul>
+        <li><strong>500</strong> = 8.33 lb per gallon × 60 minutes per hour × 1 Btu per lb per °F (rounded from about 500.4).</li>
+        <li><strong>3,412.14 Btu per kWh</strong> is EIA's electricity conversion factor; electric tankless heaters convert nearly all of it to heat (~99%).</li>
+        <li><strong>Why the rise matters:</strong> a unit's ability to heat water falls in exact proportion to ΔT. A 199,000 BTU/h heater delivers 4.46 GPM at the Michigan preset's 83°F rise, 5.29 GPM at the 50°F U.S. default (70°F rise), and 6.98 GPM at Florida's 67°F preset (53°F rise).</li>
+        <li><strong>Rating conventions:</strong> manufacturer and ENERGY STAR maximum GPM ratings are measured at a <strong>67°F rise</strong> (58°F in, 125°F out, per DOE test procedures). Winter groundwater is colder than the 58°F test inlet across Michigan, so the real rise is larger and delivered GPM is lower than the 67°F-rise rating.</li>
+      </ul>
+    </section>
+
+    <section class="prose">
+      <h2>Worked example: one shower plus a kitchen faucet in Michigan</h2>
+      <div class="example-box">
+        <h3>Inputs</h3>
+        <ul>
+          <li>State preset: Michigan, <strong>37°F</strong> winter groundwater; hot-water target <strong>120°F</strong>.</li>
+          <li>Fixtures running together: 1 shower × 2.0 GPM + 1 kitchen faucet × 1.5 GPM = <strong>3.5 GPM</strong>.</li>
+          <li>Gas tankless efficiency: <strong>93%</strong> (condensing).</li>
+        </ul>
+        <h3>Step 1 — Temperature rise</h3>
+        <p>120°F − 37°F = <strong>83°F rise</strong>.</p>
+        <h3>Step 2 — Required heat output</h3>
+        <p>500 × 3.5 GPM × 83°F = <strong>145,250 BTU/h</strong>.</p>
+        <h3>Step 3 — Gas input and unit size</h3>
+        <p>145,250 ÷ 0.93 = 156,183 BTU/h → round up to the <strong>160,000 BTU/h</strong> class.</p>
+        <h3>Step 4 — Compare with other scenarios and the U.S. default</h3>
+        <ul>
+          <li><strong>Two showers at once</strong> (4.0 GPM): 500 × 4.0 × 83 = 166,000 BTU/h → 178,495 BTU/h of gas input → <strong>180,000 BTU/h</strong> class.</li>
+          <li><strong>Shower + bathtub filler</strong> (6.0 GPM): 500 × 6.0 × 83 = 249,000 BTU/h → 267,742 BTU/h of gas input → above the largest common residential unit (<strong>199,000 BTU/h</strong>); reduce simultaneous flow or use two units / a storage buffer tank.</li>
+          <li><strong>U.S. 50°F default</strong> (70°F rise, 3.5 GPM): 500 × 3.5 × 70 = 122,500 BTU/h → 131,720 BTU/h of gas input → <strong>140,000 BTU/h</strong> class. Michigan's colder groundwater pushes the same fixtures up one size class (140,000 → 160,000 BTU/h).</li>
+        </ul>
+        <h3>Step 5 — What the largest residential unit delivers</h3>
+        <p>A 199,000 BTU/h gas tankless unit at 93% efficiency supplies 185,070 BTU/h of heat. At Michigan's 83°F rise that is 185,070 ÷ (500 × 83) = <strong>4.46 GPM</strong> — about 2.2 all-hot 2.0 GPM showers. At the 50°F U.S. default (70°F rise) the same unit delivers 5.29 GPM.</p>
+        <h3>Step 6 — The electric alternative</h3>
+        <p>The same 145,250 BTU/h output needs 145,250 ÷ 3,412.14 ÷ 0.99 = <strong>43.0 kW</strong>, or about <strong>180 amps at 240 V</strong> (207 A at 208 V). Whole-home electric tankless at this size usually means a service upgrade and a licensed electrician.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Common sizing scenarios in Michigan at a glance</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Michigan preset (37°F groundwater, 83°F rise to 120°F), gas input at 93% efficiency</caption>
+          <thead>
+            <tr><th scope="col">Simultaneous use</th><th scope="col" class="num">Peak GPM</th><th scope="col" class="num">Heat needed</th><th scope="col" class="num">Gas input @ 93%</th><th scope="col">Unit size class</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1 shower + kitchen faucet</td><td class="num">3.5</td><td class="num">145,250 BTU/h</td><td class="num">156,183 BTU/h</td><td>160,000 BTU/h</td></tr>
+            <tr><td>2 showers at once</td><td class="num">4.0</td><td class="num">166,000 BTU/h</td><td class="num">178,495 BTU/h</td><td>180,000 BTU/h</td></tr>
+            <tr><td>1 shower + bathtub filler</td><td class="num">6.0</td><td class="num">249,000 BTU/h</td><td class="num">267,742 BTU/h</td><td>above 199,000 BTU/h†</td></tr>
+            <tr><td>1 shower only</td><td class="num">2.0</td><td class="num">83,000 BTU/h</td><td class="num">89,247 BTU/h</td><td>120,000 BTU/h</td></tr>
+            <tr class="us-row"><td>U.S. default (50°F, 70°F rise): 1 shower + kitchen</td><td class="num">3.5</td><td class="num">122,500 BTU/h</td><td class="num">131,720 BTU/h</td><td>140,000 BTU/h</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">†Exceeds the largest common single residential gas tankless unit (199,000 BTU/h): reduce simultaneous flow, or use two units / a storage buffer. Values computed with the same 500 × GPM × ΔT equation.</p>
+    </section>
+
+    <section>
+      <h2>Michigan and nearby states — winter groundwater and unit size</h2>
+      <p class="section-lead">Each state uses the colder end of the Rinnai groundwater map range (which follows the EPA shallow groundwater map) as a conservative winter sizing default. The table shows a 3.5 GPM load (one 2.0 GPM shower plus a 1.5 GPM kitchen faucet) to a 120°F setpoint.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Winter groundwater preset, temperature rise to 120°F, and gas input for 3.5 GPM</caption>
+          <thead>
+            <tr><th scope="col">State</th><th scope="col" class="num">Winter groundwater preset (°F)</th><th scope="col" class="num">ΔT to 120°F (°F)</th><th scope="col" class="num">Heat needed (BTU/h)</th><th scope="col" class="num">Gas input @ 93% (BTU/h)</th><th scope="col">Unit size class</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="state">Michigan</td><td class="num">37</td><td class="num">83</td><td class="num">145,250</td><td class="num">156,183</td><td>160,000 BTU/h</td></tr>
+            <tr><td class="state">Wisconsin</td><td class="num">37</td><td class="num">83</td><td class="num">145,250</td><td class="num">156,183</td><td>160,000 BTU/h</td></tr>
+            <tr><td class="state">Indiana</td><td class="num">47</td><td class="num">73</td><td class="num">127,750</td><td class="num">137,366</td><td>140,000 BTU/h</td></tr>
+            <tr><td class="state">Ohio</td><td class="num">47</td><td class="num">73</td><td class="num">127,750</td><td class="num">137,366</td><td>140,000 BTU/h</td></tr>
+            <tr><td class="state">Illinois</td><td class="num">47</td><td class="num">73</td><td class="num">127,750</td><td class="num">137,366</td><td>140,000 BTU/h</td></tr>
+            <tr><td class="state">Minnesota</td><td class="num">35</td><td class="num">85</td><td class="num">148,750</td><td class="num">159,946</td><td>160,000 BTU/h</td></tr>
+            <tr class="us-row"><td class="state">U.S. default (manual entry)</td><td class="num">50</td><td class="num">70</td><td class="num">122,500</td><td class="num">131,720</td><td>140,000 BTU/h</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Groundwater values are averages for shallow groundwater, not a measurement of your home. Michigan spans two groundwater zones — the 37°F band across the north of the state (shared with Wisconsin) and the 47°F band farther south — and well water versus a municipal supply drawn from a lake or river can differ from the state preset in a winter cold snap. Measure your own cold tap after it runs for a minute and enter that number in the calculator above. Full 50-state table: <a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing Calculator</a>.</p>
+    </section>
+
+    <section>
+      <h2>Data &amp; sources</h2>
+      <div class="panel">
+        <ul class="source-list">
+          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 24, 2026.</li>
+          <li><strong>DOE tankless guidance:</strong> DOE Building America, <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (IBACOS, September 2012) — desired output temperature 120°F for most uses; size on the minimum incoming water temperature.</li>
+          <li><strong>Sizing steps and groundwater:</strong> PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters" rel="noopener">Gas-Fired Tankless Water Heaters</a> — list coincident draws, use winter groundwater temperature, minimum activation flow ~0.5 GPM.</li>
+          <li><strong>Groundwater temperature map:</strong> Rinnai America, <a href="https://www.rinnai.ca/download/download?filename=Condensing+Group+Water+Temperature+Guide+US+and+Canada.pdf&amp;path=%2Fs--mf1nDZGN--%2Fq9skyf0gbfxyyuvgba9h.pdf" rel="noopener">United States &amp; Canada Ground Water Temperature Map</a> (08/2022), which reproduces the U.S. EPA shallow groundwater temperature map (after Collins, 1925). State presets use the colder end of each state's range.</li>
+          <li><strong>Efficiency and GPM rating conventions:</strong> <a href="https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria" rel="noopener">ENERGY STAR — Water Heater Key Product Criteria</a> (Max GPM ≥ 2.8 over a 67°F rise; gas tankless UEF ≥ 0.95) and <a href="https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430/subpart-B/appendix-Appendix%20E%20to%20Subpart%20B%20of%20Part%20430" rel="noopener">10 CFR 430 Subpart B Appendix E</a> (UEF test method; nominal 67°F rise, 58°F in / 125°F out).</li>
+          <li><strong>Btu conversions:</strong> U.S. EIA, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">British thermal units (Btu)</a> — 1 kWh = 3,412 Btu; 1 therm = 100,000 Btu.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>What size tankless water heater do I need in Michigan?</summary>
+          <p>It depends on how many fixtures run at once and your winter groundwater temperature. The Michigan preset is 37°F, so heating to 120°F is an 83°F rise. One 2.0 GPM shower plus a 1.5 GPM kitchen faucet (3.5 GPM) needs 500 × 3.5 × 83 = 145,250 BTU/h of heat output, or about 156,183 BTU/h of gas input at 93% efficiency — a 160,000 BTU/h class unit. Two 2.0 GPM showers (4.0 GPM) need 166,000 BTU/h of output (about 178,495 BTU/h of gas input), a 180,000 BTU/h class unit; a shower plus a 4.0 GPM bathtub filler (6.0 GPM) needs 249,000 BTU/h (about 267,742 BTU/h of input), above the largest common residential unit (199,000 BTU/h); reduce simultaneous flow or use two units / a storage buffer tank.</p>
+        </details>
+        <details>
+          <summary>Is a 160,000 BTU/h tankless water heater enough for a Michigan home?</summary>
+          <p>For one shower plus a kitchen faucet at 3.5 GPM and a 37°F winter groundwater preset, a 160,000 BTU/h class gas unit covers the 156,183 BTU/h input requirement at 93% efficiency. It is not sized for two showers running at once (4.0 GPM needs about 178,495 BTU/h of input, a 180,000 BTU/h class unit) or a shower plus a 4.0 GPM bathtub filler (6.0 GPM needs about 267,742 BTU/h of input, above the largest common 199,000 BTU/h residential unit). Measure your own winter tap temperature and check the unit's flow-versus-temperature-rise chart before buying.</p>
+        </details>
+        <details>
+          <summary>How many GPM does a 199,000 BTU/h tankless unit deliver in Michigan?</summary>
+          <p>A 199,000 BTU/h gas tankless unit at 93% efficiency delivers 185,070 BTU/h of heat. At the Michigan preset's 83°F rise (37°F to 120°F) that is 185,070 ÷ (500 × 83) = 4.46 GPM, about 2.2 all-hot 2.0 GPM showers. At the U.S. 50°F default (70°F rise) the same unit delivers 5.29 GPM. Headline GPM ratings on the box use a 67°F rise, so the real number at your winter water temperature is lower.</p>
+        </details>
+        <details>
+          <summary>Do I need an electrical upgrade for an electric tankless water heater in Michigan?</summary>
+          <p>For 3.5 GPM and an 83°F rise (145,250 BTU/h of heat), an electric tankless unit at 99% efficiency needs about 43.0 kW — roughly 180 amps at 240 V or 207 amps at 208 V. That usually requires a large electrical service and a licensed electrician. Gas tankless units still need proper gas line sizing, venting, and a dedicated electrical connection, which a licensed plumber or gas fitter should confirm.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>Related calculators</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">All states</span>
+          <h3>Tankless Water Heater Sizing Calculator</h3>
+          <p>Change state, fixtures, fuel type, and efficiency — with the full 50-state groundwater table.</p>
+          <a class="card-link" href="tankless-water-heater-sizing.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Heat Pump vs Gas Furnace Operating Cost</h3>
+          <p>See how a heat pump compares with a gas furnace in Michigan at 22.84¢/kWh and $17.16/Mcf (EIA, October 2026 electricity; September 2026 natural gas).</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Water heating</span>
+          <h3>Heat Pump Water Heater vs Gas Tank Operating Cost</h3>
+          <p>Compare a heat pump water heater with a gas tank at Michigan's 22.84¢/kWh electricity and $17.16/Mcf natural gas prices.</p>
+          <a class="card-link" href="heat-pump-water-heater-cost.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Minnesota</span>
+          <h3>Heat Pump vs Gas Furnace Cost in Minnesota</h3>
+          <p>Minnesota EIA prices preloaded with the zone 6A/7 cold-climate checklist and backup-heat math.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace-minnesota.html">Open the Minnesota guide</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="updated">Last updated: December 24, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">HomeHeatCalc</span>
+        <p>Free, independent US calculators for home heating and water-heating costs, built on public EIA and DOE data. No sign-up, no email wall.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
+          <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
+          <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="index.html">All calculators</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>© 2026 HomeHeatCalc. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/calculators.js" defer></script>
+</body>
+</html>

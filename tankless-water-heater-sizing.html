@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tankless Water Heater Sizing Calculator — GPM, ΔT &amp; BTU (2026)</title>
-<meta name="description" content="Size a tankless water heater from the fixtures that run at once and your winter groundwater temperature. Free GPM, temperature-rise, BTU/h and kW calculator with a 50-state groundwater table, worked example, and FAQ.">
+<meta name="description" content="Size a tankless water heater from your fixtures and winter groundwater. Free GPM, temperature-rise, BTU/h and kW calculator with a 50-state groundwater table.">
 <link rel="canonical" href="https://homeheatcalc.com/tankless-water-heater-sizing.html">
 <meta name="theme-color" content="#0b5d6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
@@ -77,7 +77,7 @@
       ],
       "isBasedOn": [
         "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
-        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf",
+        "https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf&path=%2Fs--3Vzm5qS_--%2Fe54fa7f3039734fadb199f805ee01d527e4aee37.pdf",
         "https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing"
       ]
     },
@@ -225,7 +225,7 @@
               <div class="input-wrap"><input id="tlOutlet" type="number" inputmode="decimal" min="80" max="160" step="1" value="120"><span class="unit">°F</span></div>
             </div>
           </div>
-          <p class="field-note" id="tlGwNote">Measure your own cold tap in the coldest month after it runs for a minute; DOE guidance uses the minimum incoming temperature, and 120°F is the standard target for most uses.</p>
+          <p class="field-note" id="tlGwNote">No state preset selected: 50°F is a common conservative assumption. Measure your own cold tap in the coldest month after it runs for a minute; 120°F is the standard target for most uses.</p>
 
           <h3 style="margin-top:6px;">Fixtures running at the same time</h3>
           <div class="fix-head" aria-hidden="true"><span>Fixture</span><span>Qty</span><span>GPM each</span></div>
@@ -304,12 +304,12 @@
               <div class="result-tile">
                 <div class="k" id="tlTileInputLabel">Gas input needed</div>
                 <div class="v" id="tlTileInput">131,720 BTU/h</div>
-                <div class="s" id="tlTileInputSub">at 93% efficiency</div>
+                <div class="s" id="tlTileInputSub">at 93% efficiency · 140,000 BTU/h class</div>
               </div>
               <div class="result-tile">
                 <div class="k" id="tlTileAltLabel">Electric equivalent</div>
                 <div class="v" id="tlTileAlt">36.3 kW</div>
-                <div class="s" id="tlTileAltSub">~152 A at 240 V</div>
+                <div class="s" id="tlTileAltSub">≈ 152 A at 240 V</div>
               </div>
             </div>
             <p class="share-row"><button type="button" class="copy-link" data-copy-link>Copy share link</button><span class="share-hint">The URL updates as you change inputs.</span></p>
@@ -319,8 +319,8 @@
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Sizing details</p>
             <ul class="stat-list">
               <li><span class="k">Required heat output</span><span class="v" id="tlStatOutput">122,500 BTU/h</span></li>
-              <li><span class="k" id="tlStatUnitLabel">Suggested unit size (gas input, round up)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
-              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.3 GPM</span></li>
+              <li><span class="k" id="tlStatUnitLabel">Suggested gas unit size (round up, at 93% efficiency)</span><span class="v" id="tlStatUnit">140,000 BTU/h class</span></li>
+              <li><span class="k" id="tlStatMaxGpmLabel">199,000 BTU/h gas unit at 93% delivers at this rise</span><span class="v" id="tlStatMaxGpm">5.29 GPM</span></li>
               <li><span class="k">All-hot 2.0 GPM showers it can run at once</span><span class="v" id="tlStatShowers">≈ 2.6 showers</span></li>
               <li><span class="k" id="tlStatGasLabel">Gas input at 93% efficiency</span><span class="v" id="tlStatGas">131,720 BTU/h</span></li>
               <li><span class="k">Electric equivalent (99% efficient)</span><span class="v" id="tlStatElec">36.3 kW · 152 A at 240 V</span></li>
@@ -387,6 +387,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       <h2>Typical fixture flow rates</h2>
       <div class="table-wrap">
         <table>
+          <caption class="sr-only">Typical fixture flow rates in gallons per minute</caption>
           <thead>
             <tr><th scope="col">Fixture / appliance</th><th scope="col" class="num">Typical flow (GPM)</th><th scope="col">Notes</th></tr>
           </thead>
@@ -482,6 +483,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       <h2>Common sizing scenarios at a glance</h2>
       <div class="table-wrap">
         <table>
+          <caption class="sr-only">Common tankless sizing scenarios by simultaneous fixtures and groundwater temperature</caption>
           <thead>
             <tr><th scope="col">Simultaneous use</th><th scope="col" class="num">Peak GPM</th><th scope="col" class="num">Warm state (57°F, ΔT 63)</th><th scope="col" class="num">Mid state (47°F, ΔT 73)</th><th scope="col" class="num">Cold state (35°F, ΔT 85)</th></tr>
           </thead>
@@ -547,7 +549,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           <a class="card-link" href="heat-pump-vs-gas-furnace.html">Open the calculator</a>
         </article>
       </div>
-      <p class="table-note">State guides with prices and presets preloaded: <a href="tankless-water-heater-sizing-texas.html">Texas tankless water heater sizing (57°F groundwater)</a> · <a href="tankless-water-heater-sizing-california.html">California tankless water heater sizing (47°F groundwater)</a> · <a href="heat-pump-vs-gas-furnace-massachusetts.html">Massachusetts heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-new-york.html">New York heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-minnesota.html">Minnesota heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-illinois.html">Illinois heat pump vs gas furnace</a>.</p>
+      <p class="table-note">State guides with prices and presets preloaded: <a href="tankless-water-heater-sizing-texas.html">Texas tankless water heater sizing (57°F groundwater)</a> · <a href="tankless-water-heater-sizing-california.html">California tankless water heater sizing (47°F groundwater)</a> · <a href="tankless-water-heater-sizing-florida.html">Florida tankless water heater sizing (67°F groundwater)</a> · <a href="tankless-water-heater-sizing-new-york.html">New York tankless water heater sizing (42°F groundwater)</a> · <a href="tankless-water-heater-sizing-michigan.html">Michigan tankless water heater sizing (37°F groundwater)</a> · <a href="heat-pump-vs-gas-furnace-massachusetts.html">Massachusetts heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-new-york.html">New York heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-minnesota.html">Minnesota heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-illinois.html">Illinois heat pump vs gas furnace</a>.</p>
     </section>
       <p class="table-note">Want the full state table instead of a preset? See <a href="groundwater-temperature-by-state-water-heater.html">groundwater temperature by state for tankless heaters</a>.</p>
 

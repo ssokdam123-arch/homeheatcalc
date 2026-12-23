@@ -16,6 +16,7 @@
   var nf0 = new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 });
   var nf1 = new Intl.NumberFormat('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   var nf2 = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function anWord(n) { n = String(n); return (n.charAt(0) === '8' || (n.length === 2 && n.charAt(0) === '1' && '12345678'.indexOf(n.charAt(1)) >= 0)) ? 'an' : 'a'; }
 
   function $(id) { return document.getElementById(id); }
   function val(id) { var el = $(id); if (!el) { return NaN; } return parseFloat(el.value); }
@@ -388,7 +389,7 @@
       var showers = gpmMax / 2.0;
 
       txt('tlHeadline', nf0.format(q) + ' BTU/h');
-      txt('tlSubline', 'at ' + nf1.format(gpm) + ' GPM and a ' + nf0.format(dt) + '°F rise (' + nf0.format(inlet) + '°F → ' + nf0.format(outlet) + '°F)');
+      txt('tlSubline', 'at ' + nf1.format(gpm) + ' GPM and ' + anWord(nf0.format(dt)) + ' ' + nf0.format(dt) + '°F rise (' + nf0.format(inlet) + '°F → ' + nf0.format(outlet) + '°F)');
       txt('tlTileDt', nf0.format(dt) + '°F');
       txt('tlTileDtSub', nf0.format(outlet) + ' − ' + nf0.format(inlet));
       txt('tlTileGpm', nf1.format(gpm) + ' GPM');
@@ -876,7 +877,7 @@
       txt('gwPreset', nf0.format(preset) + '°F');
       txt('gwDt', nf0.format(dt) + '°F');
       txt('gwHeadline', nf0.format(q) + ' BTU/h');
-      txt('gwSubline', nf1.format(flow) + ' GPM at a ' + nf0.format(dt) + '°F rise (' + nf0.format(preset) + '°F → ' + nf0.format(outlet) + '°F).');
+      txt('gwSubline', nf1.format(flow) + ' GPM at ' + anWord(nf0.format(dt)) + ' ' + nf0.format(dt) + '°F rise (' + nf0.format(preset) + '°F → ' + nf0.format(outlet) + '°F).');
       txt('gwTileGas', nf0.format(gasIn) + ' BTU/h');
       txt('gwTileGasSub', 'at 93% efficiency · ' + cls);
       txt('gwTileElec', nf1.format(elecKw) + ' kW');
