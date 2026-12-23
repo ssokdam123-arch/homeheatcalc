@@ -60,12 +60,24 @@
     return String(Math.round(n * 100) / 100);
   }
   var urlTimer = null;
+  var pendingUrlWrite = null;
+  function runUrlWrite(write) {
+    pendingUrlWrite = null;
+    try { write(); } catch (e) { /* history API unavailable */ }
+  }
   function scheduleUrlWrite(write) {
+    pendingUrlWrite = write;
     if (urlTimer) { clearTimeout(urlTimer); }
     urlTimer = setTimeout(function () {
       urlTimer = null;
-      try { write(); } catch (e) { /* history API unavailable */ }
+      if (pendingUrlWrite) { runUrlWrite(pendingUrlWrite); }
     }, 300);
+  }
+  function flushUrlWrite() {
+    if (!pendingUrlWrite) { return; }
+    if (urlTimer) { clearTimeout(urlTimer); }
+    urlTimer = null;
+    runUrlWrite(pendingUrlWrite);
   }
   function replaceQuery(params) {
     var qs = [];
@@ -129,6 +141,7 @@
   document.addEventListener('click', function (ev) {
     var copyBtn = ev.target.closest ? ev.target.closest('[data-copy-link]') : null;
     if (copyBtn) {
+      flushUrlWrite();
       var link = window.location.href;
       var label = copyBtn.getAttribute('data-label') || copyBtn.textContent;
       copyBtn.setAttribute('data-label', label);
