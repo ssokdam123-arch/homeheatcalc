@@ -266,7 +266,7 @@
         txt('hpOtherOilQty', nf0.format(oilGal) + ' gal');
         txt('hpOtherOilCost', money0(oilGal * s.oil));
       }
-      var base = 'Propane and heating oil use the same AFUE you entered and EIA state prices for the week of December 14, 2026 where published.';
+      var base = 'Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 14, 2026 where published.';
       if (s.propane === null && s.oil === null && stateSel.value !== 'US') {
         base += ' EIA does not publish ' + missing.join(' or ') + ' prices for ' + s.name + ' — select “U.S. average” to see national figures, or enter your local price.';
       } else if (missing.length) {
@@ -282,7 +282,7 @@
       $('hpElec').value = nf2.format(s.elec);
       if (s.gas !== null && s.gas !== undefined) {
         $('hpGas').value = nf2.format(s.gas);
-        txt('hpPriceNote', s.name + ': EIA September 2026 residential averages. Natural gas converts at 10.37 therms per Mcf.');
+        txt('hpPriceNote', s.name + ': EIA October 2026 electricity and September 2026 natural gas averages. Natural gas converts at 10.37 therms per Mcf.');
       } else {
         $('hpGas').value = nf2.format(DATA.us.gas);
         txt('hpPriceNote', s.name + ': EIA did not publish a September 2026 residential gas price for this state, so the U.S. average $26.05/Mcf is loaded. Replace it with your local rate.');
@@ -624,7 +624,7 @@
       $('whElec').value = nf2.format(s.elec);
       if (s.gas !== null && s.gas !== undefined) {
         $('whGas').value = nf2.format(s.gas);
-        txt('whPriceNote', s.name + ': EIA September 2026 residential averages. $' + nf2.format(s.gas) + '/Mcf = $' + nf2.format(s.gas / THERMS_PER_MCF) + ' per therm (10.37 therms per Mcf).');
+        txt('whPriceNote', s.name + ': EIA October 2026 electricity and September 2026 natural gas averages. $' + nf2.format(s.gas) + '/Mcf = $' + nf2.format(s.gas / THERMS_PER_MCF) + ' per therm (10.37 therms per Mcf).');
       } else {
         $('whGas').value = nf2.format(DATA.us.gas);
         txt('whPriceNote', s.name + ': EIA did not publish a September 2026 residential gas price for this state, so the U.S. average $26.05/Mcf is loaded. Replace it with your local rate.');
@@ -736,7 +736,7 @@
       $('cgElec').value = nf2.format(s.elec);
       if (s.gas !== null && s.gas !== undefined) {
         $('cgGas').value = nf2.format(s.gas);
-        txt('cgPriceNote', s.name + ': EIA September 2026 residential averages. Natural gas converts at 10.37 therms per Mcf.');
+        txt('cgPriceNote', s.name + ': EIA October 2026 electricity and September 2026 natural gas averages. Natural gas converts at 10.37 therms per Mcf.');
       } else {
         $('cgGas').value = nf2.format(DATA.us.gas);
         txt('cgPriceNote', s.name + ': EIA did not publish a September 2026 residential gas price for this state, so the U.S. average $26.05/Mcf is loaded. Replace it with your local rate.');
@@ -822,7 +822,7 @@
       var bill = estimatedBill(stateSel.value, sys);
       $('tsBill').value = Math.round(bill);
       var s = stateEntry(stateSel.value);
-      txt('tsPriceNote', 'Estimated from ' + s.name + ' EIA September 2026 prices for 40 MMBtu of delivered heat (' + (sys === 'hp' ? 'seasonal COP 2.6' : sys === 'electric' ? 'resistance COP 1.0' : sys === 'gas95' ? '95% AFUE' : sys === 'propane' ? 'propane, 80% AFUE' : sys === 'oil' ? 'heating oil, 80% AFUE' : '80% AFUE') + '). Replace it with your own annual heating bill if you know it.');
+      txt('tsPriceNote', 'Estimated from ' + s.name + ' EIA prices (October 2026 electricity; September 2026 natural gas) for 40 MMBtu of delivered heat (' + (sys === 'hp' ? 'seasonal COP 2.6' : sys === 'electric' ? 'resistance COP 1.0' : sys === 'gas95' ? '95% AFUE' : sys === 'propane' ? 'propane, 80% AFUE' : sys === 'oil' ? 'heating oil, 80% AFUE' : '80% AFUE') + '). Replace it with your own annual heating bill if you know it.');
       compute();
     }
 

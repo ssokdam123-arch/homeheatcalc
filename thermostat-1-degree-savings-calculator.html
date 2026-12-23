@@ -59,7 +59,7 @@
       "description": "Estimates how much setting a thermostat back 1 degree Fahrenheit for 8 hours saves on a U.S. heating bill, using DOE and NYSERDA guidance and state EIA fuel prices.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-23",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -82,9 +82,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -101,7 +101,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -113,13 +113,13 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "mainEntity": [
         {
           "@type": "Question",
@@ -202,7 +202,7 @@
   <div class="answer-box" aria-label="Quick answer">
     <p><strong>Quick answer:</strong> At U.S. average September 2026 natural gas prices ($26.05/Mcf), an 80% AFUE furnace delivering 40 MMBtu costs about $1,256 a year; setting the thermostat back 1°F for 8 hours a day saves about 1% of the heating bill — roughly $13 a year per °F.</p>
     <p>A 7–10°F setback for 8 hours saves about $88–$126 a year, matching DOE's guidance of up to 10% a year (and more if the setback lasts longer than 8 hours).</p>
-    <p class="answer-note">Rule of thumb from NYSERDA and DOE Building America guidance (≈1% per °F for an 8-hour setback; DOE Energy Saver: up to 10% for 7–10°F for 8 hours). Last checked December 23, 2026. Estimate only — heat pumps may need a special thermostat.</p>
+    <p class="answer-note">Rule of thumb from NYSERDA and DOE Building America guidance (≈1% per °F for an 8-hour setback; DOE Energy Saver: up to 10% for 7–10°F for 8 hours). Last checked December 24, 2026. Estimate only — heat pumps may need a special thermostat.</p>
   </div>
     <p class="lead">U.S. guidance puts the savings at about 1% of your heating bill for every 1°F you set the thermostat back for 8 hours. Enter your annual heating bill, the setback in °F, and how many hours a day it runs — or let the calculator estimate your bill from your state's EIA fuel prices.</p>
   </div>
@@ -210,7 +210,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Basis: NYSERDA Thermostat Savings Worksheet and DOE Building America case study (≈1% per °F for an 8-hour setback); DOE Energy Saver (up to 10% a year for 7–10°F for 8 hours). Prices: EIA, September 2026. Last checked December 23, 2026.</p>
+    <p class="updated">Basis: NYSERDA Thermostat Savings Worksheet and DOE Building America case study (≈1% per °F for an 8-hour setback); DOE Energy Saver (up to 10% a year for 7–10°F for 8 hours). Prices: EIA, electricity October 2026; natural gas September 2026. Last checked December 24, 2026.</p>
 
     <section aria-label="Thermostat 1 degree savings calculator">
       <div class="calc">
@@ -234,7 +234,7 @@
               </select>
             </div>
           </div>
-          <p class="field-note" id="tsPriceNote">Estimated from U.S. average EIA September 2026 prices for 40 MMBtu of delivered heat (80% AFUE). Replace it with your own annual heating bill if you know it.</p>
+          <p class="field-note" id="tsPriceNote">Estimated from U.S. average EIA prices (October 2026 electricity; September 2026 natural gas) for 40 MMBtu of delivered heat (80% AFUE). Replace it with your own annual heating bill if you know it.</p>
 
           <div class="field">
             <label for="tsBill">Annual heating bill</label>
@@ -354,7 +354,7 @@ Savings per 1°F     = annual heating bill × 1% × (hours per day ÷ 8)
       <p class="section-lead">Annual heating bill for 40 MMBtu of delivered heat with an 80% AFUE gas furnace at EIA September 2026 state prices, and the rule-of-thumb savings from a setback for 8 hours a day.</p>
       <div class="table-wrap">
         <table>
-          <caption>What 1°F saves on a state's typical gas heating bill (checked December 23, 2026)</caption>
+          <caption>What 1°F saves on a state's typical gas heating bill (checked December 24, 2026)</caption>
           <thead>
             <tr>
               <th scope="col">State</th>
@@ -387,7 +387,7 @@ Savings per 1°F     = annual heating bill × 1% × (hours per day ÷ 8)
           <li><strong>Field-study basis:</strong> U.S. Department of Energy, Building America Case Study <a href="https://www.energy.gov/sites/default/files/2014/07/f17/ba_case_study_hydronic_setback_0.pdf" rel="noopener">Hydronic Systems: Designing for Setback Operation</a> (CARB, May 2014) — "For an 8-hour nighttime setback period, every 1°F setback will result in ≈1% savings in energy consumption."</li>
           <li><strong>DOE benchmark:</strong> U.S. Department of Energy, <a href="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf" rel="noopener">Energy Saver: Tips on Saving Money and Energy in Your Home</a> (2022) — up to 10% a year by turning the thermostat down 7–10°F for 8 hours a day.</li>
           <li><strong>Heat-pump caveat:</strong> U.S. Department of Energy, <a href="https://web.archive.org/web/20260603001100/https://www.energy.gov/energysaver/programmable-thermostats" rel="noopener">Programmable Thermostats</a> (archived June 2026) — limitations for heat pumps, electric resistance, steam heat, and radiant floor heating.</li>
-          <li><strong>Prices:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> and <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Natural Gas Monthly — Average Residential Price</a> (September 2026 data); propane and heating oil from the <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> (week of December 14, 2026).</li>
+          <li><strong>Prices:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> and <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Natural Gas Monthly — Average Residential Price</a> (electricity October 2026; natural gas September 2026 data); propane and heating oil from the <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> (week of December 14, 2026).</li>
         </ul>
       </div>
     </section>
@@ -448,7 +448,7 @@ Savings per 1°F     = annual heating bill × 1% × (hours per day ÷ 8)
       </div>
     </section>
 
-    <p class="updated">Last updated: December 23, 2026. Rule-of-thumb estimates only — not a quote or professional advice. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Rule-of-thumb estimates only — not a quote or professional advice. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -482,7 +482,7 @@ Savings per 1°F     = annual heating bill × 1% × (hours per day ÷ 8)
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heat Pump vs Gas Furnace Operating Cost Calculator (2026 U.S. Prices)</title>
-<meta name="description" content="Compare annual heat pump and gas furnace operating costs using September 2026 EIA state prices, seasonal COP, and furnace AFUE. Free calculator with worked example, 50-state table, and FAQ.">
+<meta name="description" content="Compare annual heat pump and gas furnace operating costs using EIA state prices (October 2026 electricity, September 2026 natural gas), seasonal COP, and furnace AFUE. Free calculator with worked example, 50-state table, and FAQ.">
 <link rel="canonical" href="https://homeheatcalc.com/heat-pump-vs-gas-furnace.html">
 <meta name="theme-color" content="#0b5d6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HomeHeatCalc">
 <meta property="og:title" content="Heat Pump vs Gas Furnace Operating Cost Calculator">
-<meta property="og:description" content="Compare heat pump and gas furnace operating costs with September 2026 EIA state prices, COP, and AFUE.">
+<meta property="og:description" content="Compare heat pump and gas furnace operating costs with EIA state prices (October 2026 electricity, September 2026 natural gas), COP, and AFUE.">
 <meta property="og:url" content="https://homeheatcalc.com/heat-pump-vs-gas-furnace.html">
 <meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
 <meta property="og:image:width" content="1200">
@@ -59,7 +59,7 @@
       "description": "Compares annual operating cost of a heat pump and a gas furnace using EIA state residential fuel prices, seasonal COP, and furnace AFUE.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -85,9 +85,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -104,7 +104,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -116,7 +116,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
@@ -128,7 +128,7 @@
           "name": "Is a heat pump cheaper to run than a gas furnace?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on your electricity price, gas price, and the efficiency of both units. At U.S. average September 2026 prices (18.17 cents/kWh and $26.05/Mcf, about $2.51/therm), a heat pump with a seasonal COP of 2.6 costs about $819 a year for 40 MMBtu of delivered heat, while an 80% AFUE gas furnace costs about $1,256, a saving of about $437 a year. At those prices the heat pump stays cheaper whenever its seasonal COP is above 1.70. With a 95% AFUE condensing furnace the break-even COP rises to 2.01 and savings narrow to about $238 a year."
+            "text": "It depends on your electricity price, gas price, and the efficiency of both units. At U.S. average EIA prices (18.64 cents/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026, about $2.51/therm), a heat pump with a seasonal COP of 2.6 costs about $840 a year for 40 MMBtu of delivered heat, while an 80% AFUE gas furnace costs about $1,256, a saving of about $416 a year. At those prices the heat pump stays cheaper whenever its seasonal COP is above 1.74. With a 95% AFUE condensing furnace the break-even COP rises to 2.07 and savings narrow to about $217 a year."
           }
         },
         {
@@ -144,7 +144,7 @@
           "name": "What AFUE does a gas furnace need to have?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 23, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90 to 98% AFUE."
+            "text": "Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 24, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90 to 98% AFUE."
           }
         },
         {
@@ -156,7 +156,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     }
   ]
 }
@@ -194,17 +194,17 @@
     <p class="eyebrow">Heating cost calculator</p>
     <h1>Heat Pump vs Gas Furnace Operating Cost Calculator</h1>
     <div class="answer-box" aria-label="Quick answer">
-      <p><strong>Quick answer:</strong> At U.S. average September 2026 prices (18.17 cents/kWh and $26.05/Mcf, about $2.51/therm), a heat pump with a seasonal COP of 2.6 costs about $819 a year for 40 MMBtu of delivered heat, while an 80% AFUE gas furnace costs about $1,256, a saving of about $437 a year.</p>
-      <p>At those prices the heat pump stays cheaper whenever its seasonal COP is above 1.70 (with a 95% AFUE furnace, above 2.01), and the answer flips if your electricity price rises well above the U.S. average.</p>
-      <p class="answer-note">Based on EIA September 2026 residential averages (electricity released Nov 24, 2026; natural gas released Nov 30, 2026). Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+      <p><strong>Quick answer:</strong> At U.S. average EIA prices (18.64 cents/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026, about $2.51/therm), a heat pump with a seasonal COP of 2.6 costs about $840 a year for 40 MMBtu of delivered heat, while an 80% AFUE gas furnace costs about $1,256, a saving of about $416 a year.</p>
+      <p>At those prices the heat pump stays cheaper whenever its seasonal COP is above 1.74 (with a 95% AFUE furnace, above 2.07), and the answer flips if your electricity price rises well above the U.S. average.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
     </div>
-    <p class="lead">Enter your state, your annual heating load, and the efficiency of each system. The calculator converts both options to dollars per year using EIA residential prices for electricity and natural gas (September 2026) and shows the break-even COP where the two tie.</p>
+    <p class="lead">Enter your state, your annual heating load, and the efficiency of each system. The calculator converts both options to dollars per year using EIA residential prices for electricity (October 2026) and natural gas (September 2026) and shows the break-even COP where the two tie.</p>
   </div>
 </section>
 
 <main id="main">
   <div class="wrap">
-    <p class="updated" id="hpUpdated">Fuel prices: EIA, September 2026 (electricity released Nov 24, 2026; natural gas released Nov 30, 2026). Last checked December 23, 2026.</p>
+    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026) and natural gas September 2026 (released Nov 30, 2026). Last checked December 24, 2026.</p>
 
     <section aria-label="Operating cost calculator">
       <div class="calc">
@@ -213,19 +213,19 @@
           <div class="field">
             <label for="hpState">State</label>
             <select id="hpState"></select>
-            <span class="hint">Sets the electricity and natural gas prices from the EIA September 2026 state averages. You can edit them below.</span>
+            <span class="hint">Sets the electricity and natural gas prices from EIA state averages (October 2026 electricity; September 2026 natural gas). You can edit them below.</span>
           </div>
           <div class="field-row">
             <div class="field">
               <label for="hpElec">Electricity price</label>
-              <div class="input-wrap"><input id="hpElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.17"><span class="unit">¢/kWh</span></div>
+              <div class="input-wrap"><input id="hpElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.64"><span class="unit">¢/kWh</span></div>
             </div>
             <div class="field">
               <label for="hpGas">Natural gas price</label>
               <div class="input-wrap"><input id="hpGas" type="number" inputmode="decimal" min="0" step="0.01" value="26.05"><span class="unit">$/Mcf</span></div>
             </div>
           </div>
-          <p class="field-note" id="hpPriceNote">U.S. average, September 2026. Natural gas converts at 10.37 therms per Mcf.</p>
+          <p class="field-note" id="hpPriceNote">U.S. average: EIA October 2026 electricity and September 2026 natural gas averages. Natural gas converts at 10.37 therms per Mcf.</p>
 
           <div class="field">
             <label for="hpDemand">Annual heat delivered to the home</label>
@@ -267,12 +267,12 @@
         <div data-results aria-live="polite">
           <div class="panel result-main">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated annual operating cost</p>
-            <div class="big-num" id="hpHeadline">$819 / yr</div>
+            <div class="big-num" id="hpHeadline">$840 / yr</div>
             <p class="big-sub" id="hpSubline">Heat pump vs gas furnace at U.S. average prices</p>
             <div class="result-grid">
               <div class="result-tile">
                 <div class="k">Heat pump</div>
-                <div class="v" id="hpTileCost">$819</div>
+                <div class="v" id="hpTileCost">$840</div>
                 <div class="s" id="hpTileKwh">4,509 kWh/yr</div>
               </div>
               <div class="result-tile">
@@ -282,12 +282,12 @@
               </div>
               <div class="result-tile">
                 <div class="k">Break-even COP</div>
-                <div class="v" id="hpBreakeven">1.70</div>
+                <div class="v" id="hpBreakeven">1.74</div>
                 <div class="s">Heat pump wins above this COP</div>
               </div>
               <div class="result-tile">
                 <div class="k">Price per MMBtu</div>
-                <div class="v" id="hpPerMmbtu">$20.48</div>
+                <div class="v" id="hpPerMmbtu">$21.01</div>
                 <div class="s" id="hpPerMmbtuGas">Gas: $31.40 / MMBtu</div>
               </div>
             </div>
@@ -297,11 +297,11 @@
           <div class="panel" style="margin-top:18px;">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Comparison at a glance</p>
             <ul class="stat-list">
-              <li><span class="k">Electricity price used</span><span class="v" id="hpStatElec">18.17 ¢/kWh</span></li>
+              <li><span class="k">Electricity price used</span><span class="v" id="hpStatElec">18.64 ¢/kWh</span></li>
               <li><span class="k">Natural gas price used</span><span class="v" id="hpStatGas">$26.05/Mcf = $2.51/therm</span></li>
-              <li><span class="k">Annual heat pump cost</span><span class="v" id="hpStatHp">$819</span></li>
+              <li><span class="k">Annual heat pump cost</span><span class="v" id="hpStatHp">$840</span></li>
               <li><span class="k">Annual gas furnace cost</span><span class="v" id="hpStatGasCost">$1,256</span></li>
-              <li><span class="k">Annual difference</span><span class="v" id="hpStatDiff">Heat pump saves $437</span></li>
+              <li><span class="k">Annual difference</span><span class="v" id="hpStatDiff">Heat pump saves $416</span></li>
               <li><span class="k">Heat pump seasonal COP</span><span class="v" id="hpStatCop">2.60</span></li>
               <li><span class="k">Gas furnace AFUE</span><span class="v" id="hpStatAfue">80%</span></li>
             </ul>
@@ -312,7 +312,7 @@
                   <tr><th scope="col">System</th><th scope="col" class="num">Fuel used / yr</th><th scope="col" class="num">Annual cost</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$819</td></tr>
+                  <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$840</td></tr>
                   <tr><td>Gas furnace (<span id="hpOtherAfue1">80</span>% AFUE)</td><td class="num" id="hpOtherGasQty">500 therms</td><td class="num" id="hpOtherGasCost">$1,256</td></tr>
                   <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">—</td><td class="num" id="hpOtherPropCost">—</td></tr>
                   <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">—</td><td class="num" id="hpOtherOilCost">—</td></tr>
@@ -358,32 +358,32 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <div class="example-box">
         <h3>Inputs</h3>
         <ul>
-          <li>Electricity: <strong>18.17 ¢/kWh</strong> ($0.1817/kWh) — EIA U.S. residential average, September 2026.</li>
+          <li>Electricity: <strong>18.64 ¢/kWh</strong> ($0.1864/kWh) — EIA U.S. residential average, October 2026.</li>
           <li>Natural gas: <strong>$26.05/Mcf</strong> ÷ 10.37 = <strong>$2.51/therm</strong> — EIA U.S. residential average, September 2026.</li>
           <li>Heat pump seasonal COP <strong>2.6</strong> (≈ 8.9 HSPF2); gas furnace <strong>80% AFUE</strong>; annual heat <strong>40 MMBtu</strong>.</li>
         </ul>
         <h3>Step 1 — Heat pump</h3>
-        <p>40 MMBtu × 293.07 kWh/MMBtu = 11,722.8 kWh of heat needed. Divide by COP 2.6 → <strong>4,509 kWh</strong> of electricity. At $0.1817/kWh: 4,509 × $0.1817 = <strong>$819 per year</strong> ($20.48 per MMBtu delivered).</p>
+        <p>40 MMBtu × 293.07 kWh/MMBtu = 11,722.8 kWh of heat needed. Divide by COP 2.6 → <strong>4,509 kWh</strong> of electricity. At $0.1864/kWh: 4,509 × $0.1864 = <strong>$840 per year</strong> ($21.01 per MMBtu delivered).</p>
         <h3>Step 2 — Gas furnace</h3>
         <p>40 MMBtu × 10 therms/MMBtu = 400 therms delivered. At 80% AFUE the furnace burns 400 ÷ 0.80 = <strong>500 therms</strong>. At $2.512/therm: 500 × $2.512 = <strong>$1,256 per year</strong> ($31.40 per MMBtu delivered).</p>
         <h3>Step 3 — Savings and break-even</h3>
-        <p>The heat pump saves 1,256 − 819 = <strong>$437 per year</strong>. Break-even COP = (40 × 293.07 × $0.1817) ÷ $1,256 = 2,130 ÷ 1,256 = <strong>1.70</strong>. At these prices, any heat pump with a seasonal COP above 1.70 costs less to run than an 80% AFUE gas furnace.</p>
+        <p>The heat pump saves 1,256 − 840 = <strong>$416 per year</strong>. Break-even COP = (40 × 293.07 × $0.1864) ÷ $1,256 = 2,185 ÷ 1,256 = <strong>1.74</strong>. At these prices, any heat pump with a seasonal COP above 1.74 costs less to run than an 80% AFUE gas furnace.</p>
         <h3>Step 4 — What changes the answer</h3>
         <ul>
-          <li><strong>Condensing furnace (95% AFUE):</strong> 421 therms × $2.512 = $1,058/yr → savings shrink to $238/yr and break-even COP rises to <strong>2.01</strong>.</li>
-          <li><strong>Massachusetts</strong> (30.97¢/kWh; $31.72/Mcf = $3.06/therm): heat pump $1,396 vs 80% furnace $1,529 → heat pump wins by $133 (break-even COP 2.37); against a 95% furnace ($1,288) the furnace is cheaper.</li>
-          <li><strong>Minnesota</strong> (17.37¢/kWh; $16.93/Mcf = $1.63/therm): heat pump $783 vs 80% furnace $816 → only $33/yr apart (break-even COP 2.49); vs a 95% furnace ($687) the furnace wins by $96.</li>
-          <li><strong>Texas</strong> (15.91¢/kWh; $39.03/Mcf = $3.76/therm): heat pump $717 vs 80% furnace $1,882 → heat pump saves $1,165/yr (break-even COP 0.99).</li>
+          <li><strong>Condensing furnace (95% AFUE):</strong> 421 therms × $2.512 = $1,058/yr → savings shrink to $217/yr and break-even COP rises to <strong>2.07</strong>.</li>
+          <li><strong>Massachusetts</strong> (30.94¢/kWh; $31.72/Mcf = $3.06/therm): heat pump $1,395 vs 80% furnace $1,529 → heat pump wins by $134 (break-even COP 2.37); against a 95% furnace ($1,288) the furnace is cheaper.</li>
+          <li><strong>Minnesota</strong> (15.80¢/kWh; $16.93/Mcf = $1.63/therm): heat pump $712 vs 80% furnace $816 → heat pump saves $104/yr (break-even COP 2.27); against a 95% furnace ($687) the furnace wins by $25.</li>
+          <li><strong>Texas</strong> (16.17¢/kWh; $39.03/Mcf = $3.76/therm): heat pump $729 vs 80% furnace $1,882 → heat pump saves $1,153/yr (break-even COP 1.01).</li>
         </ul>
       </div>
     </section>
 
     <section>
       <h2>Heat pump vs 80% AFUE gas furnace — state-by-state snapshot</h2>
-      <p class="section-lead">Annual operating cost for <strong>40 MMBtu of delivered heat</strong> using EIA September 2026 residential prices, a heat pump seasonal COP of 2.6, and an 80% AFUE gas furnace. Use the calculator above to change demand, COP, AFUE, or prices.</p>
+      <p class="section-lead">Annual operating cost for <strong>40 MMBtu of delivered heat</strong> using EIA October 2026 residential electricity prices and September 2026 natural gas prices, a heat pump seasonal COP of 2.6, and an 80% AFUE gas furnace. Use the calculator above to change demand, COP, AFUE, or prices.</p>
       <div class="table-wrap">
         <table>
-          <caption>Estimated annual operating cost by state (checked December 23, 2026)</caption>
+          <caption>Estimated annual operating cost by state (checked December 24, 2026)</caption>
           <thead>
             <tr>
               <th scope="col">State</th>
@@ -396,58 +396,58 @@ Cost per MMBtu  = Annual cost ÷ Demand
           </thead>
           <tbody>
 <!-- STATE_TABLE_HP_START -->
-<tr class="us-row"><td class="state">U.S. average</td><td class="num">18.17</td><td class="num">26.05</td><td class="num">$819</td><td class="num">$1,256</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Alabama</td><td class="num">16.64</td><td class="num">26.27</td><td class="num">$750</td><td class="num">$1,267</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Alaska</td><td class="num">28.00</td><td class="num">16.15</td><td class="num">$1,262</td><td class="num">$779</td><td>Gas furnace</td></tr>
-<tr><td class="state">Arizona</td><td class="num">14.92</td><td class="num">26.96</td><td class="num">$673</td><td class="num">$1,300</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Arkansas</td><td class="num">14.54</td><td class="num">33.33</td><td class="num">$656</td><td class="num">$1,607</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">California</td><td class="num">30.86</td><td class="num">—</td><td class="num">$1,391</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Colorado</td><td class="num">17.88</td><td class="num">16.55</td><td class="num">$806</td><td class="num">$798</td><td>Gas furnace</td></tr>
-<tr><td class="state">Connecticut</td><td class="num">27.09</td><td class="num">27.94</td><td class="num">$1,221</td><td class="num">$1,347</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Delaware</td><td class="num">18.89</td><td class="num">36.42</td><td class="num">$852</td><td class="num">$1,756</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">District of Columbia</td><td class="num">25.82</td><td class="num">—</td><td class="num">$1,164</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Florida</td><td class="num">14.74</td><td class="num">—</td><td class="num">$665</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Georgia</td><td class="num">16.27</td><td class="num">44.56</td><td class="num">$734</td><td class="num">$2,149</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Hawaii</td><td class="num">48.31</td><td class="num">75.90</td><td class="num">$2,178</td><td class="num">$3,660</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Idaho</td><td class="num">14.39</td><td class="num">11.77</td><td class="num">$649</td><td class="num">$568</td><td>Gas furnace</td></tr>
-<tr><td class="state">Illinois</td><td class="num">19.14</td><td class="num">21.58</td><td class="num">$863</td><td class="num">$1,041</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Indiana</td><td class="num">17.05</td><td class="num">21.47</td><td class="num">$769</td><td class="num">$1,035</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Iowa</td><td class="num">14.99</td><td class="num">21.51</td><td class="num">$676</td><td class="num">$1,037</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Kansas</td><td class="num">15.83</td><td class="num">—</td><td class="num">$714</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Kentucky</td><td class="num">13.54</td><td class="num">35.12</td><td class="num">$610</td><td class="num">$1,693</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Louisiana</td><td class="num">13.33</td><td class="num">—</td><td class="num">$601</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Maine</td><td class="num">31.29</td><td class="num">—</td><td class="num">$1,411</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Maryland</td><td class="num">21.54</td><td class="num">—</td><td class="num">$971</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Massachusetts</td><td class="num">30.97</td><td class="num">31.72</td><td class="num">$1,396</td><td class="num">$1,529</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Michigan</td><td class="num">23.17</td><td class="num">17.16</td><td class="num">$1,045</td><td class="num">$827</td><td>Gas furnace</td></tr>
-<tr><td class="state">Minnesota</td><td class="num">17.37</td><td class="num">16.93</td><td class="num">$783</td><td class="num">$816</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Mississippi</td><td class="num">14.47</td><td class="num">35.40</td><td class="num">$652</td><td class="num">$1,707</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Missouri</td><td class="num">16.01</td><td class="num">34.14</td><td class="num">$722</td><td class="num">$1,646</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Montana</td><td class="num">15.69</td><td class="num">13.88</td><td class="num">$707</td><td class="num">$669</td><td>Gas furnace</td></tr>
-<tr><td class="state">Nebraska</td><td class="num">13.87</td><td class="num">25.54</td><td class="num">$625</td><td class="num">$1,231</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Nevada</td><td class="num">13.25</td><td class="num">15.73</td><td class="num">$597</td><td class="num">$758</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">New Hampshire</td><td class="num">29.17</td><td class="num">—</td><td class="num">$1,315</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">New Jersey</td><td class="num">24.64</td><td class="num">19.26</td><td class="num">$1,111</td><td class="num">$929</td><td>Gas furnace</td></tr>
-<tr><td class="state">New Mexico</td><td class="num">16.96</td><td class="num">—</td><td class="num">$765</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">New York</td><td class="num">28.42</td><td class="num">28.70</td><td class="num">$1,281</td><td class="num">$1,384</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">North Carolina</td><td class="num">15.41</td><td class="num">—</td><td class="num">$695</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">North Dakota</td><td class="num">14.29</td><td class="num">27.02</td><td class="num">$644</td><td class="num">$1,303</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Ohio</td><td class="num">19.09</td><td class="num">—</td><td class="num">$861</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Oklahoma</td><td class="num">15.22</td><td class="num">44.30</td><td class="num">$686</td><td class="num">$2,136</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Oregon</td><td class="num">15.73</td><td class="num">20.54</td><td class="num">$709</td><td class="num">$990</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Pennsylvania</td><td class="num">22.20</td><td class="num">26.42</td><td class="num">$1,001</td><td class="num">$1,274</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Rhode Island</td><td class="num">29.93</td><td class="num">30.65</td><td class="num">$1,349</td><td class="num">$1,478</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">South Carolina</td><td class="num">16.50</td><td class="num">28.88</td><td class="num">$744</td><td class="num">$1,392</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">South Dakota</td><td class="num">16.31</td><td class="num">17.00</td><td class="num">$735</td><td class="num">$820</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Tennessee</td><td class="num">13.29</td><td class="num">22.17</td><td class="num">$599</td><td class="num">$1,069</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Texas</td><td class="num">15.91</td><td class="num">39.03</td><td class="num">$717</td><td class="num">$1,882</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Utah</td><td class="num">13.41</td><td class="num">12.63</td><td class="num">$605</td><td class="num">$609</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Vermont</td><td class="num">24.83</td><td class="num">32.37</td><td class="num">$1,120</td><td class="num">$1,561</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Virginia</td><td class="num">17.74</td><td class="num">—</td><td class="num">$800</td><td class="num">—</td><td>—</td></tr>
-<tr><td class="state">Washington</td><td class="num">15.00</td><td class="num">20.95</td><td class="num">$676</td><td class="num">$1,010</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">West Virginia</td><td class="num">16.23</td><td class="num">35.00</td><td class="num">$732</td><td class="num">$1,688</td><td><span class="win">Heat pump</span></td></tr>
-<tr><td class="state">Wisconsin</td><td class="num">19.42</td><td class="num">17.00</td><td class="num">$876</td><td class="num">$820</td><td>Gas furnace</td></tr>
-<tr><td class="state">Wyoming</td><td class="num">14.96</td><td class="num">—</td><td class="num">$675</td><td class="num">—</td><td>—</td></tr>
+<tr class="us-row"><td class="state">U.S. average</td><td class="num">18.64</td><td class="num">26.05</td><td class="num">$840</td><td class="num">$1,256</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Alabama</td><td class="num">16.80</td><td class="num">26.27</td><td class="num">$757</td><td class="num">$1,267</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Alaska</td><td class="num">28.54</td><td class="num">16.15</td><td class="num">$1,287</td><td class="num">$779</td><td>Gas furnace</td></tr>
+<tr><td class="state">Arizona</td><td class="num">15.46</td><td class="num">26.96</td><td class="num">$697</td><td class="num">$1,300</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Arkansas</td><td class="num">13.84</td><td class="num">33.33</td><td class="num">$624</td><td class="num">$1,607</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">California</td><td class="num">32.78</td><td class="num">—</td><td class="num">$1,478</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Colorado</td><td class="num">17.04</td><td class="num">16.55</td><td class="num">$768</td><td class="num">$798</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Connecticut</td><td class="num">25.26</td><td class="num">27.94</td><td class="num">$1,139</td><td class="num">$1,347</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Delaware</td><td class="num">19.90</td><td class="num">36.42</td><td class="num">$897</td><td class="num">$1,756</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">District of Columbia</td><td class="num">26.66</td><td class="num">—</td><td class="num">$1,202</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Florida</td><td class="num">15.38</td><td class="num">—</td><td class="num">$693</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Georgia</td><td class="num">15.11</td><td class="num">44.56</td><td class="num">$681</td><td class="num">$2,149</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Hawaii</td><td class="num">49.68</td><td class="num">75.90</td><td class="num">$2,240</td><td class="num">$3,660</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Idaho</td><td class="num">13.25</td><td class="num">11.77</td><td class="num">$597</td><td class="num">$568</td><td>Gas furnace</td></tr>
+<tr><td class="state">Illinois</td><td class="num">19.95</td><td class="num">21.58</td><td class="num">$900</td><td class="num">$1,041</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Indiana</td><td class="num">18.14</td><td class="num">21.47</td><td class="num">$818</td><td class="num">$1,035</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Iowa</td><td class="num">14.45</td><td class="num">21.51</td><td class="num">$652</td><td class="num">$1,037</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Kansas</td><td class="num">15.45</td><td class="num">—</td><td class="num">$697</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Kentucky</td><td class="num">14.17</td><td class="num">35.12</td><td class="num">$639</td><td class="num">$1,693</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Louisiana</td><td class="num">13.50</td><td class="num">—</td><td class="num">$609</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Maine</td><td class="num">30.44</td><td class="num">—</td><td class="num">$1,372</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Maryland</td><td class="num">22.20</td><td class="num">—</td><td class="num">$1,001</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Massachusetts</td><td class="num">30.94</td><td class="num">31.72</td><td class="num">$1,395</td><td class="num">$1,529</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Michigan</td><td class="num">22.84</td><td class="num">17.16</td><td class="num">$1,030</td><td class="num">$827</td><td>Gas furnace</td></tr>
+<tr><td class="state">Minnesota</td><td class="num">15.80</td><td class="num">16.93</td><td class="num">$712</td><td class="num">$816</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Mississippi</td><td class="num">15.34</td><td class="num">35.40</td><td class="num">$692</td><td class="num">$1,707</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Missouri</td><td class="num">13.46</td><td class="num">34.14</td><td class="num">$607</td><td class="num">$1,646</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Montana</td><td class="num">15.12</td><td class="num">13.88</td><td class="num">$682</td><td class="num">$669</td><td>Gas furnace</td></tr>
+<tr><td class="state">Nebraska</td><td class="num">13.73</td><td class="num">25.54</td><td class="num">$619</td><td class="num">$1,231</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Nevada</td><td class="num">13.77</td><td class="num">15.73</td><td class="num">$621</td><td class="num">$758</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">New Hampshire</td><td class="num">29.24</td><td class="num">—</td><td class="num">$1,318</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">New Jersey</td><td class="num">23.36</td><td class="num">19.26</td><td class="num">$1,053</td><td class="num">$929</td><td>Gas furnace</td></tr>
+<tr><td class="state">New Mexico</td><td class="num">16.15</td><td class="num">—</td><td class="num">$728</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">New York</td><td class="num">28.59</td><td class="num">28.70</td><td class="num">$1,289</td><td class="num">$1,384</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">North Carolina</td><td class="num">16.77</td><td class="num">—</td><td class="num">$756</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">North Dakota</td><td class="num">13.42</td><td class="num">27.02</td><td class="num">$605</td><td class="num">$1,303</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Ohio</td><td class="num">19.77</td><td class="num">—</td><td class="num">$891</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Oklahoma</td><td class="num">14.66</td><td class="num">44.30</td><td class="num">$661</td><td class="num">$2,136</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Oregon</td><td class="num">16.37</td><td class="num">20.54</td><td class="num">$738</td><td class="num">$990</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Pennsylvania</td><td class="num">22.14</td><td class="num">26.42</td><td class="num">$998</td><td class="num">$1,274</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Rhode Island</td><td class="num">34.22</td><td class="num">30.65</td><td class="num">$1,543</td><td class="num">$1,478</td><td><span class="">Gas furnace</span></td></tr>
+<tr><td class="state">South Carolina</td><td class="num">16.95</td><td class="num">28.88</td><td class="num">$764</td><td class="num">$1,392</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">South Dakota</td><td class="num">15.75</td><td class="num">17.00</td><td class="num">$710</td><td class="num">$820</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Tennessee</td><td class="num">13.21</td><td class="num">22.17</td><td class="num">$596</td><td class="num">$1,069</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Texas</td><td class="num">16.17</td><td class="num">39.03</td><td class="num">$729</td><td class="num">$1,882</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Utah</td><td class="num">12.78</td><td class="num">12.63</td><td class="num">$576</td><td class="num">$609</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Vermont</td><td class="num">25.77</td><td class="num">32.37</td><td class="num">$1,162</td><td class="num">$1,561</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Virginia</td><td class="num">17.89</td><td class="num">—</td><td class="num">$807</td><td class="num">—</td><td>—</td></tr>
+<tr><td class="state">Washington</td><td class="num">15.04</td><td class="num">20.95</td><td class="num">$678</td><td class="num">$1,010</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">West Virginia</td><td class="num">16.76</td><td class="num">35.00</td><td class="num">$756</td><td class="num">$1,688</td><td><span class="win">Heat pump</span></td></tr>
+<tr><td class="state">Wisconsin</td><td class="num">18.94</td><td class="num">17.00</td><td class="num">$854</td><td class="num">$820</td><td>Gas furnace</td></tr>
+<tr><td class="state">Wyoming</td><td class="num">15.75</td><td class="num">—</td><td class="num">$710</td><td class="num">—</td><td>—</td></tr>
 <!-- STATE_TABLE_HP_END -->
           </tbody>
         </table>
@@ -479,14 +479,14 @@ Cost per MMBtu  = Annual cost ÷ Demand
           </tbody>
         </table>
       </div>
-      <p class="table-note">HSPF2 is measured in a Region IV climate under DOE Appendix M1. Convert to seasonal COP by dividing by 3.412. AFUE is the ratio of useful heat output to fuel energy input over a heating season (DOE 10 CFR 430 Appendix N). The 95% furnace standard comes from DOE's December 18, 2023 final rule (88 FR 87502); DOE opened a reconsideration in 2026 after a petition to delay the compliance date (91 FR 22477) and a Supreme Court remand to the D.C. Circuit (June 8, 2026), but as of December 23, 2026 the 95% level remained in 10 CFR 430.32(e).</p>
+      <p class="table-note">HSPF2 is measured in a Region IV climate under DOE Appendix M1. Convert to seasonal COP by dividing by 3.412. AFUE is the ratio of useful heat output to fuel energy input over a heating season (DOE 10 CFR 430 Appendix N). The 95% furnace standard comes from DOE's December 18, 2023 final rule (88 FR 87502); DOE opened a reconsideration in 2026 after a petition to delay the compliance date (91 FR 22477) and a Supreme Court remand to the D.C. Circuit (June 8, 2026), but as of December 24, 2026 the 95% level remained in 10 CFR 430.32(e).</p>
     </section>
 
     <section>
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>September 2026</strong>, released <strong>November 24, 2026</strong> (next release December 23, 2026). U.S. residential average 18.17 ¢/kWh. Checked December 23, 2026.</li>
+          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). U.S. residential average 18.64 ¢/kWh. Checked December 24, 2026.</li>
           <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — data for <strong>September 2026</strong>, released <strong>November 30, 2026</strong> (next release December 31, 2026). U.S. average $26.05/Mcf. State values where published; “—” where EIA reports NA.</li>
           <li><strong>Gas heat content:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_epg0_vgth_btucf_a.htm" rel="noopener">Heat Content of Natural Gas Delivered to Consumers</a> — 1,037 Btu/cf annual 2025; 1,033 Btu/cf September 2026; <a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a> gives 1 Mcf = 10.37 therms.</li>
           <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 14, 2026</strong>, released <strong>December 16, 2026</strong> (next release December 23, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. U.S. averages: propane $2.808/gal, heating oil $4.828/gal, excluding taxes.</li>
@@ -503,7 +503,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <div class="faq">
         <details open>
           <summary>Is a heat pump cheaper to run than a gas furnace?</summary>
-          <p>It depends on your electricity price, gas price, and the efficiency of both units. At U.S. average September 2026 prices (18.17¢/kWh and $26.05/Mcf, about $2.51/therm), a heat pump with a seasonal COP of 2.6 costs about $819 a year for 40 MMBtu of delivered heat, while an 80% AFUE gas furnace costs about $1,256 — a saving of about $437 a year. At those prices the heat pump stays cheaper whenever its seasonal COP is above 1.70. With a 95% AFUE condensing furnace, the break-even COP rises to 2.01 and the savings narrow to about $238 a year. Enter your own state prices above to see your break-even COP.</p>
+          <p>It depends on your electricity price, gas price, and the efficiency of both units. At U.S. average EIA prices (18.64¢/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026, about $2.51/therm), a heat pump with a seasonal COP of 2.6 costs about $840 a year for 40 MMBtu of delivered heat, while an 80% AFUE gas furnace costs about $1,256 — a saving of about $416 a year. At those prices the heat pump stays cheaper whenever its seasonal COP is above 1.74. With a 95% AFUE condensing furnace, the break-even COP rises to 2.07 and the savings narrow to about $217 a year. Enter your own state prices above to see your break-even COP.</p>
         </details>
         <details>
           <summary>What COP should I use for a heat pump?</summary>
@@ -511,7 +511,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
         </details>
         <details>
           <summary>What AFUE does a gas furnace need to have?</summary>
-          <p>Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 23, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90–98% AFUE.</p>
+          <p>Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 24, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90–98% AFUE.</p>
         </details>
         <details>
           <summary>Does this calculator include installation, maintenance, or rebates?</summary>
@@ -540,7 +540,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
     </section>
       <p class="table-note">After you size the system, see <a href="thermostat-1-degree-savings-calculator.html">how much a 1°F thermostat setback saves</a> on the bill.</p>
 
-    <p class="updated">Last updated: December 23, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -574,7 +574,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

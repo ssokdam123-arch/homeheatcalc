@@ -65,7 +65,7 @@
       "description": "Estimates how a cold garage, basement, or other unconditioned space changes heat pump water heater efficiency and annual operating cost using ORNL and NREL placement research and EIA state electricity prices.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-23",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -88,9 +88,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -107,7 +107,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -119,13 +119,13 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "mainEntity": [
         {
           "@type": "Question",
@@ -140,7 +140,7 @@
           "name": "How much extra does a cold garage cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In the ORNL garage study, daily COP changed by about 10% for every 8°C (14.4°F) of ambient temperature around 20°C (68°F) while the heat pump was running. Relative to the 67.5°F rating room, that works out to roughly 16% lower efficiency at 45°F and about 23% lower at 35°F. At U.S. average September 2026 prices (18.17¢/kWh) and 64.3 gal/day, a UEF 3.3 unit that is rated at $211 a year would cost about $251 in a 45°F garage. Below the 45°F lockout temperature the heat pump stops and the estimate jumps to about $698 a year (3,839 kWh), which is more than a UEF 0.64 gas tank at $514."
+            "text": "In the ORNL garage study, daily COP changed by about 10% for every 8°C (14.4°F) of ambient temperature around 20°C (68°F) while the heat pump was running. Relative to the 67.5°F rating room, that works out to roughly 16% lower efficiency at 45°F and about 23% lower at 35°F. At U.S. average October 2026 electricity prices (18.64¢/kWh) and 64.3 gal/day, a UEF 3.3 unit that is rated at $217 a year would cost about $257 in a 45°F garage. Below the 45°F lockout temperature the heat pump stops and the estimate jumps to about $716 a year (3,839 kWh), which is more than a UEF 0.64 gas tank at $514."
           }
         },
         {
@@ -198,9 +198,9 @@
     <h1>Heat Pump Water Heater in a Cold Garage: Operating Cost Calculator</h1>
 
   <div class="answer-box" aria-label="Quick answer">
-    <p><strong>Quick answer:</strong> At U.S. average September 2026 prices (18.17¢/kWh) and 64.3 gal/day, a UEF 3.3 heat pump water heater rated at $211 a year costs about $251 in a 45°F garage (effective UEF ≈ 2.78, estimate) — still about $264 a year less than a UEF 0.64 gas tank at $514.</p>
-    <p>Below about 45°F ambient the heat pump locks out and resistance heat takes over: at 40°F the same unit uses about 3,839 kWh and costs about $698 a year, so the gas tank becomes about $183 a year cheaper.</p>
-    <p class="answer-note">Estimate based on ORNL HPWH placement research (10% COP per 8°C / 14.4°F around 68°F) and NREL lab testing (≈45°F heat-pump cutoff) plus EIA September 2026 prices. Last checked December 23, 2026. Not a manufacturer rating — check your model's spec sheet.</p>
+    <p><strong>Quick answer:</strong> At U.S. average October 2026 electricity prices (18.64¢/kWh) and 64.3 gal/day, a UEF 3.3 heat pump water heater rated at $217 a year costs about $257 in a 45°F garage (effective UEF ≈ 2.78, estimate) — still about $257 a year less than a UEF 0.64 gas tank at $514.</p>
+    <p>Below about 45°F ambient the heat pump locks out and resistance heat takes over: at 40°F the same unit uses about 3,839 kWh and costs about $716 a year, so the gas tank becomes about $201 a year cheaper.</p>
+    <p class="answer-note">Estimate based on ORNL HPWH placement research (10% COP per 8°C / 14.4°F around 68°F) and NREL lab testing (≈45°F heat-pump cutoff) plus EIA October 2026 electricity and September 2026 natural gas prices. Last checked December 24, 2026. Not a manufacturer rating — check your model's spec sheet.</p>
   </div>
     <p class="lead">A heat pump water heater's yellow EnergyGuide UEF is measured in a ~67.5°F test room. In a cold garage it works harder, and below roughly 45°F the heat pump shuts off and electric resistance heat does the job. Pick your state, daily hot-water use, rated UEF, and the air temperature around the unit to estimate the real annual cost and how it compares with a gas tank.</p>
   </div>
@@ -208,7 +208,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Estimate method: ORNL HPWH placement study (Munk et al., 2014) and NREL laboratory evaluation (Sparn et al., 2014); prices: EIA, September 2026. Last checked December 23, 2026.</p>
+    <p class="updated">Estimate method: ORNL HPWH placement study (Munk et al., 2014) and NREL laboratory evaluation (Sparn et al., 2014); prices: EIA, electricity October 2026 and natural gas September 2026. Last checked December 24, 2026.</p>
 
     <section aria-label="Cold garage heat pump water heater calculator">
       <div class="calc">
@@ -218,19 +218,19 @@
           <div class="field">
             <label for="cgState">State</label>
             <select id="cgState"></select>
-            <span class="hint">Sets the EIA September 2026 residential electricity and natural gas prices. Both stay editable.</span>
+            <span class="hint">Sets the EIA residential electricity (October 2026) and natural gas (September 2026) prices. Both stay editable.</span>
           </div>
           <div class="field-row">
             <div class="field">
               <label for="cgElec">Electricity price</label>
-              <div class="input-wrap"><input id="cgElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.17"><span class="unit">¢/kWh</span></div>
+              <div class="input-wrap"><input id="cgElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.64"><span class="unit">¢/kWh</span></div>
             </div>
             <div class="field">
               <label for="cgGas">Natural gas price</label>
               <div class="input-wrap"><input id="cgGas" type="number" inputmode="decimal" min="0" step="0.01" value="26.05"><span class="unit">$/Mcf</span></div>
             </div>
           </div>
-          <p class="field-note" id="cgPriceNote">U.S. average, September 2026. Natural gas converts at 10.37 therms per Mcf.</p>
+          <p class="field-note" id="cgPriceNote">U.S. average: EIA October 2026 electricity and September 2026 natural gas averages. Natural gas converts at 10.37 therms per Mcf.</p>
 
           <div class="field">
             <label for="cgAmbient">Air temperature around the water heater</label>
@@ -279,7 +279,7 @@
         <div data-results aria-live="polite">
           <div class="panel result-main">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated annual operating cost in this space</p>
-            <div class="big-num" id="cgHeadline">$251 / yr</div>
+            <div class="big-num" id="cgHeadline">$257 / yr</div>
             <p class="big-sub" id="cgSubline">Heat pump running at 45°F ambient: effective UEF about 2.78 (estimate).</p>
             <div class="result-grid">
               <div class="result-tile">
@@ -289,17 +289,17 @@
               </div>
               <div class="result-tile">
                 <div class="k">Annual cost in this space</div>
-                <div class="v" id="cgCost">$251</div>
+                <div class="v" id="cgCost">$257</div>
                 <div class="s" id="cgCostSub">1,379 kWh/yr</div>
               </div>
               <div class="result-tile">
                 <div class="k">Extra vs nameplate</div>
-                <div class="v" id="cgExtraCost">+$39</div>
+                <div class="v" id="cgExtraCost">+$40</div>
                 <div class="s" id="cgExtraSub">above the nameplate estimate</div>
               </div>
               <div class="result-tile">
                 <div class="k">vs gas tank (UEF 0.64)</div>
-                <div class="v" id="cgDelta">HPWH saves $264/yr</div>
+                <div class="v" id="cgDelta">HPWH saves $257/yr</div>
                 <div class="s" id="cgDeltaSub">at 45°F ambient</div>
               </div>
             </div>
@@ -311,9 +311,9 @@
               <li><span class="k">Heat-pump status at this temperature</span><span class="v" id="cgMode">Heat pump + backup</span></li>
               <li><span class="k">Heat delivered to water each year</span><span class="v" id="cgHeat">13.10 MMBtu/yr</span></li>
               <li><span class="k">Electricity used in this space</span><span class="v" id="cgKwh">1,379 kWh/yr</span></li>
-              <li><span class="k">Cost at nameplate UEF (67.5°F test room)</span><span class="v" id="cgRatedCost">$211</span></li>
+              <li><span class="k">Cost at nameplate UEF (67.5°F test room)</span><span class="v" id="cgRatedCost">$217</span></li>
               <li><span class="k">Rated-ambient basis</span><span class="v" id="cgRatedSub">1,163 kWh/yr at nameplate UEF 3.3</span></li>
-              <li><span class="k">Cost per MMBtu delivered</span><span class="v" id="cgCostPerMmbtu">$19 / MMBtu</span></li>
+              <li><span class="k">Cost per MMBtu delivered</span><span class="v" id="cgCostPerMmbtu">$20 / MMBtu</span></li>
               <li><span class="k">Gas tank at UEF 0.64 (reference)</span><span class="v" id="cgGasCost">$514 / yr</span></li>
               <li><span class="k">Gas tank basis</span><span class="v" id="cgGasSub">gas tank at UEF 0.64 (reference)</span></li>
             </ul>
@@ -349,10 +349,10 @@ kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
 
     <section>
       <h2>Ambient temperature vs heat pump water heater cost (U.S. average prices)</h2>
-      <p class="section-lead">64.3 gal/day, 58°F inlet → 125°F setpoint, rated UEF 3.3, electricity 18.17¢/kWh (EIA, September 2026). Estimates from the model above.</p>
+      <p class="section-lead">64.3 gal/day, 58°F inlet → 125°F setpoint, rated UEF 3.3, electricity 18.64¢/kWh (EIA, October 2026). Estimates from the model above.</p>
       <div class="table-wrap">
         <table>
-          <caption>Estimated heat pump water heater cost by air temperature around the unit (checked December 23, 2026)</caption>
+          <caption>Estimated heat pump water heater cost by air temperature around the unit (checked December 24, 2026)</caption>
           <thead>
             <tr>
               <th scope="col">Air temperature</th>
@@ -360,18 +360,18 @@ kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
               <th scope="col" class="num">Effective UEF (est.)</th>
               <th scope="col" class="num">kWh / yr</th>
               <th scope="col" class="num">Cost / yr</th>
-              <th scope="col" class="num">vs nameplate ($211)</th>
+              <th scope="col" class="num">vs nameplate ($217)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td class="state">68°F</td><td>Heat pump derated</td><td class="num">3.31</td><td class="num">1,159</td><td class="num">$211</td><td class="num">$0</td></tr>
-            <tr><td class="state">60°F</td><td>Heat pump derated</td><td class="num">3.13</td><td class="num">1,227</td><td class="num">$223</td><td class="num">+$12</td></tr>
-            <tr><td class="state">55°F</td><td>Heat pump derated</td><td class="num">3.01</td><td class="num">1,274</td><td class="num">$231</td><td class="num">+$20</td></tr>
-            <tr><td class="state">50°F</td><td>Heat pump derated</td><td class="num">2.90</td><td class="num">1,324</td><td class="num">$241</td><td class="num">+$29</td></tr>
-            <tr><td class="state">45°F</td><td>Heat pump derated</td><td class="num">2.78</td><td class="num">1,379</td><td class="num">$251</td><td class="num">+$39</td></tr>
-            <tr><td class="state">44°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$698</td><td class="num">+$486</td></tr>
-            <tr><td class="state">40°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$698</td><td class="num">+$486</td></tr>
-            <tr><td class="state">32°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$698</td><td class="num">+$486</td></tr>
+            <tr><td class="state">68°F</td><td>Heat pump derated</td><td class="num">3.31</td><td class="num">1,159</td><td class="num">$216</td><td class="num">$0</td></tr>
+            <tr><td class="state">60°F</td><td>Heat pump derated</td><td class="num">3.13</td><td class="num">1,227</td><td class="num">$229</td><td class="num">+$12</td></tr>
+            <tr><td class="state">55°F</td><td>Heat pump derated</td><td class="num">3.01</td><td class="num">1,274</td><td class="num">$237</td><td class="num">+$21</td></tr>
+            <tr><td class="state">50°F</td><td>Heat pump derated</td><td class="num">2.90</td><td class="num">1,324</td><td class="num">$247</td><td class="num">+$30</td></tr>
+            <tr><td class="state">45°F</td><td>Heat pump derated</td><td class="num">2.78</td><td class="num">1,379</td><td class="num">$257</td><td class="num">+$40</td></tr>
+            <tr><td class="state">44°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$716</td><td class="num">+$499</td></tr>
+            <tr><td class="state">40°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$716</td><td class="num">+$499</td></tr>
+            <tr><td class="state">32°F</td><td>Heat pump locked out → resistance</td><td class="num">1.00</td><td class="num">3,839</td><td class="num">$716</td><td class="num">+$499</td></tr>
           </tbody>
         </table>
       </div>
@@ -384,16 +384,16 @@ kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
         <h3>Inputs</h3>
         <ul>
           <li>Hot water use: <strong>64.3 gal/day</strong>; 58°F inlet, 125°F setpoint → ΔT = <strong>67°F</strong>.</li>
-          <li>Rated UEF <strong>3.3</strong>; garage air <strong>45°F</strong>; electricity <strong>18.17¢/kWh</strong>; gas <strong>$26.05/Mcf</strong>.</li>
+          <li>Rated UEF <strong>3.3</strong>; garage air <strong>45°F</strong>; electricity <strong>18.64¢/kWh</strong>; gas <strong>$26.05/Mcf</strong>.</li>
         </ul>
         <h3>Step 1 — Heat delivered to the water</h3>
         <p>64.3 × 8.33 × 67 × 365 = 13,098,563 Btu/yr = <strong>13.10 MMBtu per year</strong>.</p>
         <h3>Step 2 — Cold-space derate</h3>
         <p>Factor = 1 + 0.10 × (45 − 67.5) ÷ 14.4 = 1 − 0.156 = <strong>0.844</strong>. Effective UEF = 3.3 × 0.844 ≈ <strong>2.78</strong> (estimate).</p>
         <h3>Step 3 — Electricity and cost</h3>
-        <p>13.10 MMBtu ÷ 2.78 = 4.71 MMBtu of electricity → <strong>1,379 kWh</strong> × $0.1817 = <strong>$251 per year</strong>, about $39 more than the nameplate-room estimate of $211.</p>
+        <p>13.10 MMBtu ÷ 2.78 = 4.71 MMBtu of electricity → <strong>1,379 kWh</strong> × $0.1864 = <strong>$257 per year</strong>, about $40 more than the nameplate-room estimate of $217.</p>
         <h3>Step 4 — What happens at 40°F</h3>
-        <p>Below the ~45°F cutoff the heat pump stops: 13.10 MMBtu ÷ 1.00 = 3,839 kWh × $0.1817 = <strong>$698 per year</strong>. That is $183 a year more than the $514 gas tank — the opposite of the answer at 45°F. If your garage regularly falls below 45°F, a condensing gas tank, an insulated/conditioned location, or a larger tank with a mixing valve to cut resistance use deserve a look.</p>
+        <p>Below the ~45°F cutoff the heat pump stops: 13.10 MMBtu ÷ 1.00 = 3,839 kWh × $0.1864 = <strong>$716 per year</strong>. That is $201 a year more than the $514 gas tank — the opposite of the answer at 45°F. If your garage regularly falls below 45°F, a condensing gas tank, an insulated/conditioned location, or a larger tank with a mixing valve to cut resistance use deserve a look.</p>
       </div>
     </section>
 
@@ -415,7 +415,7 @@ kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
           <li><strong>Placement study:</strong> Munk, J., Ally, M., Gehl, A., Baxter, V. (Oak Ridge National Laboratory), <a href="https://www.osti.gov/biblio/1132349" rel="noopener">Impact of HPWH Placement on Water Heating Performance and Effect on Air Temperature in its Immediate Environment</a>, 11th IEA Heat Pump Conference (2014), OSTI 1132349. Two 50-gallon HPWHs (conditioned space vs garage); ~10% daily COP per 8°C ambient; resistance below 7.2°C entering air; garage cooled 1.4–1.7°C per cycle.</li>
           <li><strong>Low-temperature cutoff:</strong> Sparn, B., Hudon, K., Christensen, D. (NREL), <a href="https://www.osti.gov/servlets/purl/1221043" rel="noopener">Laboratory Performance Evaluation of Residential Integrated Heat Pump Water Heaters</a> (2014), OSTI 1221043. Performance mapping from 8°C to 40.5°C; heat pump cutoff generally 45°F.</li>
           <li><strong>Unconditioned spaces:</strong> Maguire, J., Burch, J., Merrigan, T., Ong, S. (NREL), <a href="https://www.osti.gov/servlets/purl/1220279" rel="noopener">Regional Variation in Residential Heat Pump Water Heater Performance in the U.S.</a> (2014), OSTI 1220279. 50-gallon unit runs at 45–120°F ambient; lower COPsys in unconditioned spaces in cold climates; basement vs garage difference.</li>
-          <li><strong>Electricity prices:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — September 2026 data, released November 24, 2026. U.S. residential average 18.17 ¢/kWh.</li>
+          <li><strong>Electricity prices:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — October 2026 data, released December 22, 2026. U.S. residential average 18.64 ¢/kWh.</li>
           <li><strong>Natural gas prices:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Natural Gas Monthly — Average Residential Price</a> — September 2026, released November 30, 2026. U.S. average $26.05/Mcf, 10.37 therms per Mcf.</li>
           <li><strong>UEF test method:</strong> DOE, 10 CFR 430 Subpart B Appendix E (Uniform Energy Factor), referenced in our <a href="about.html">methodology</a>.</li>
         </ul>
@@ -431,7 +431,7 @@ kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
         </details>
         <details>
           <summary>How much extra does a cold garage cost?</summary>
-          <p>In the ORNL garage study, daily COP changed by about 10% for every 8°C (14.4°F) of ambient temperature around 20°C (68°F) while the heat pump was running. Relative to the 67.5°F rating room, that works out to roughly 16% lower efficiency at 45°F and about 23% lower at 35°F. At U.S. average September 2026 prices (18.17¢/kWh) and 64.3 gal/day, a UEF 3.3 unit that is rated at $211 a year would cost about $251 in a 45°F garage. Below the 45°F lockout temperature the heat pump stops and the estimate jumps to about $698 a year (3,839 kWh), which is more than a UEF 0.64 gas tank at $514.</p>
+          <p>In the ORNL garage study, daily COP changed by about 10% for every 8°C (14.4°F) of ambient temperature around 20°C (68°F) while the heat pump was running. Relative to the 67.5°F rating room, that works out to roughly 16% lower efficiency at 45°F and about 23% lower at 35°F. At U.S. average October 2026 electricity prices (18.64¢/kWh) and 64.3 gal/day, a UEF 3.3 unit that is rated at $217 a year would cost about $257 in a 45°F garage. Below the 45°F lockout temperature the heat pump stops and the estimate jumps to about $716 a year (3,839 kWh), which is more than a UEF 0.64 gas tank at $514.</p>
         </details>
         <details>
           <summary>What temperature is too cold for a heat pump water heater?</summary>
@@ -474,7 +474,7 @@ kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
       </div>
     </section>
 
-    <p class="updated">Last updated: December 23, 2026. Estimates only — not a quote or professional advice. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Estimates only — not a quote or professional advice. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -508,7 +508,7 @@ kWh/yr                   = Heat to water ÷ 3,412.14 ÷ 1.00
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

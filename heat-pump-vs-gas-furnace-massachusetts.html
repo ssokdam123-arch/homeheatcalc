@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heat Pump vs Gas Furnace in Massachusetts — Operating Cost Calculator</title>
-<meta name="description" content="Massachusetts heat pump vs gas furnace operating cost with EIA September 2026 prices (30.97¢/kWh, $31.72/Mcf), break-even COP, and propane/oil comparisons.">
+<meta name="description" content="Massachusetts heat pump vs gas furnace operating cost with EIA prices (October 2026 electricity 30.94¢/kWh, September 2026 natural gas $31.72/Mcf), break-even COP, and propane/oil comparisons.">
 <link rel="canonical" href="https://homeheatcalc.com/heat-pump-vs-gas-furnace-massachusetts.html">
 <meta name="theme-color" content="#0b5d6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="HomeHeatCalc">
 <meta property="og:title" content="Heat Pump vs Gas Furnace Cost in Massachusetts">
-<meta property="og:description" content="Massachusetts EIA September 2026 prices preloaded: compare heat pump vs gas furnace, break-even COP, and propane/oil furnaces.">
+<meta property="og:description" content="Massachusetts EIA prices preloaded (October 2026 electricity, September 2026 natural gas): compare heat pump vs gas furnace, break-even COP, and propane/oil furnaces.">
 <meta property="og:url" content="https://homeheatcalc.com/heat-pump-vs-gas-furnace-massachusetts.html">
 <meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
 <meta property="og:image:width" content="1200">
@@ -62,10 +62,10 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Compares annual operating cost of a heat pump and a gas furnace in Massachusetts using EIA September 2026 state residential fuel prices, seasonal COP, and furnace AFUE.",
+      "description": "Compares annual operating cost of a heat pump and a gas furnace in Massachusetts using EIA state residential fuel prices (October 2026 electricity, September 2026 natural gas), seasonal COP, and furnace AFUE.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -91,9 +91,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -110,7 +110,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -122,7 +122,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
@@ -134,7 +134,7 @@
           "name": "Is a heat pump cheaper to run than a gas furnace in Massachusetts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At EIA's September 2026 Massachusetts residential averages (30.97¢/kWh and $31.72/Mcf, about $3.06/therm), a heat pump with a seasonal COP of 2.6 costs about $1,396 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,529 — a saving of about $133 a year. The break-even COP is 2.37. Against a 95% AFUE condensing furnace ($1,288 a year), the gas furnace is cheaper by about $108 unless the heat pump's seasonal COP is above 2.82."
+            "text": "At EIA's October 2026 Massachusetts residential electricity price (30.94¢/kWh) and September 2026 natural gas price ($31.72/Mcf, about $3.06/therm), a heat pump with a seasonal COP of 2.6 costs about $1,395 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,529 — a saving of about $134 a year. The break-even COP is 2.37. Against a 95% AFUE condensing furnace ($1,288 a year), the gas furnace is cheaper by about $107 unless the heat pump's seasonal COP is above 2.82."
           }
         },
         {
@@ -142,7 +142,7 @@
           "name": "What seasonal COP does a heat pump need in Massachusetts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Convert HSPF2 to seasonal COP by dividing by 3.412. At September 2026 Massachusetts prices the break-even COP is 2.37 against an 80% AFUE gas furnace and 2.82 against a 95% AFUE furnace. An 8.1 HSPF2 cold-climate ducted heat pump (COP 2.37) roughly ties an 80% furnace at about $1,532 a year; an 8.5 HSPF2 unit (2.49) runs about $1,458; a 10 HSPF2 unit (2.93) runs about $1,239 — $290 less than an 80% furnace and $49 less than a 95% furnace. ENERGY STAR cold-climate ratings also require a COP of at least 1.75 at 5°F."
+            "text": "Convert HSPF2 to seasonal COP by dividing by 3.412. At October 2026 Massachusetts electricity prices the break-even COP is 2.37 against an 80% AFUE gas furnace and 2.82 against a 95% AFUE furnace. An 8.1 HSPF2 cold-climate ducted heat pump (COP 2.37) roughly ties an 80% furnace at about $1,530 a year; an 8.5 HSPF2 unit (2.49) runs about $1,457; a 10 HSPF2 unit (2.93) runs about $1,238 — $292 less than an 80% furnace and $50 less than a 95% furnace. ENERGY STAR cold-climate ratings also require a COP of at least 1.75 at 5°F."
           }
         },
         {
@@ -150,7 +150,7 @@
           "name": "What about propane and heating oil furnaces in Massachusetts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 prices give a propane furnace about $2,047 a year (547 gallons at $3.744/gal) and a heating oil furnace about $1,748 a year (361 gallons at $4.843/gal), compared with $1,396 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $1,724 and $1,472."
+            "text": "At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 prices give a propane furnace about $2,047 a year (547 gallons at $3.744/gal) and a heating oil furnace about $1,748 a year (361 gallons at $4.843/gal), compared with $1,395 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $1,724 and $1,472."
           }
         },
         {
@@ -162,7 +162,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     }
   ]
 }
@@ -200,17 +200,17 @@
     <p class="eyebrow">State heating cost calculator · Massachusetts</p>
     <h1>Heat Pump vs Gas Furnace Cost in Massachusetts</h1>
     <div class="answer-box" aria-label="Quick answer">
-      <p><strong>Quick answer:</strong> At EIA's September 2026 Massachusetts residential averages (30.97¢/kWh and $31.72/Mcf, about $3.06/therm), a heat pump with a seasonal COP of 2.6 costs about $1,396 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,529 — a saving of about $133 a year.</p>
+      <p><strong>Quick answer:</strong> At EIA's October 2026 Massachusetts residential electricity price (30.94¢/kWh) and September 2026 natural gas price ($31.72/Mcf, about $3.06/therm), a heat pump with a seasonal COP of 2.6 costs about $1,395 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,529 — a saving of about $134 a year.</p>
       <p>The break-even COP is 2.37 against an 80% AFUE furnace, or 2.82 against a 95% AFUE condensing furnace ($1,288 a year).</p>
-      <p class="answer-note">Based on EIA September 2026 residential averages (electricity released Nov 24, 2026; natural gas released Nov 30, 2026). Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
     </div>
-    <p class="lead">Massachusetts has some of the highest residential electricity and natural gas prices in the lower 48. This page loads EIA's September 2026 Massachusetts prices into the heat pump vs gas furnace calculator, shows the break-even COP, and compares propane and heating oil furnaces at the same heating load.</p>
+    <p class="lead">Massachusetts has some of the highest residential electricity and natural gas prices in the lower 48. This page loads EIA's October 2026 Massachusetts electricity price and September 2026 natural gas price into the heat pump vs gas furnace calculator, shows the break-even COP, and compares propane and heating oil furnaces at the same heating load.</p>
   </div>
 </section>
 
 <main id="main">
   <div class="wrap">
-    <p class="updated" id="hpUpdated">Fuel prices: EIA, September 2026 (electricity released Nov 24, 2026; natural gas released Nov 30, 2026; propane and heating oil week of Dec 14, 2026). Massachusetts residential averages. Last checked December 23, 2026.</p>
+    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026), natural gas September 2026 (released Nov 30, 2026), propane and heating oil week of Dec 14, 2026. Massachusetts residential averages. Last checked December 24, 2026.</p>
 
     <section aria-label="Operating cost calculator">
       <div class="calc">
@@ -219,19 +219,19 @@
           <div class="field">
             <label for="hpState">State</label>
             <select id="hpState" data-default-state="MA"></select>
-            <span class="hint">Sets the electricity and natural gas prices from the EIA September 2026 state averages. You can edit them below.</span>
+            <span class="hint">Sets the electricity and natural gas prices from EIA state averages (October 2026 electricity; September 2026 natural gas). You can edit them below.</span>
           </div>
           <div class="field-row">
             <div class="field">
               <label for="hpElec">Electricity price</label>
-              <div class="input-wrap"><input id="hpElec" type="number" inputmode="decimal" min="0" step="0.01" value="30.97"><span class="unit">¢/kWh</span></div>
+              <div class="input-wrap"><input id="hpElec" type="number" inputmode="decimal" min="0" step="0.01" value="30.94"><span class="unit">¢/kWh</span></div>
             </div>
             <div class="field">
               <label for="hpGas">Natural gas price</label>
               <div class="input-wrap"><input id="hpGas" type="number" inputmode="decimal" min="0" step="0.01" value="31.72"><span class="unit">$/Mcf</span></div>
             </div>
           </div>
-          <p class="field-note" id="hpPriceNote">Massachusetts: EIA September 2026 residential averages. Natural gas converts at 10.37 therms per Mcf.</p>
+          <p class="field-note" id="hpPriceNote">Massachusetts: EIA October 2026 electricity and September 2026 natural gas averages. Natural gas converts at 10.37 therms per Mcf.</p>
 
           <div class="field">
             <label for="hpDemand">Annual heat delivered to the home</label>
@@ -273,12 +273,12 @@
         <div data-results aria-live="polite">
           <div class="panel result-main">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated annual operating cost</p>
-            <div class="big-num" id="hpHeadline">$1,396 / yr</div>
-            <p class="big-sub" id="hpSubline">Gas furnace: $1,529/yr — heat pump is cheaper by $133/yr.</p>
+            <div class="big-num" id="hpHeadline">$1,395 / yr</div>
+            <p class="big-sub" id="hpSubline">Gas furnace: $1,529/yr — heat pump is cheaper by $134/yr.</p>
             <div class="result-grid">
               <div class="result-tile">
                 <div class="k">Heat pump</div>
-                <div class="v" id="hpTileCost">$1,396</div>
+                <div class="v" id="hpTileCost">$1,395</div>
                 <div class="s" id="hpTileKwh">4,509 kWh/yr</div>
               </div>
               <div class="result-tile">
@@ -303,11 +303,11 @@
           <div class="panel" style="margin-top:18px;">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Comparison at a glance</p>
             <ul class="stat-list">
-              <li><span class="k">Electricity price used</span><span class="v" id="hpStatElec">30.97 ¢/kWh</span></li>
+              <li><span class="k">Electricity price used</span><span class="v" id="hpStatElec">30.94 ¢/kWh</span></li>
               <li><span class="k">Natural gas price used</span><span class="v" id="hpStatGas">$31.72/Mcf = $3.06/therm</span></li>
-              <li><span class="k">Annual heat pump cost</span><span class="v" id="hpStatHp">$1,396/yr (4,509 kWh)</span></li>
+              <li><span class="k">Annual heat pump cost</span><span class="v" id="hpStatHp">$1,395/yr (4,509 kWh)</span></li>
               <li><span class="k">Annual gas furnace cost</span><span class="v" id="hpStatGasCost">$1,529/yr (500 therms)</span></li>
-              <li><span class="k">Annual difference</span><span class="v" id="hpStatDiff">Heat pump saves $133/yr</span></li>
+              <li><span class="k">Annual difference</span><span class="v" id="hpStatDiff">Heat pump saves $134/yr</span></li>
               <li><span class="k">Heat pump seasonal COP</span><span class="v" id="hpStatCop">2.60</span></li>
               <li><span class="k">Gas furnace AFUE</span><span class="v" id="hpStatAfue">80%</span></li>
             </ul>
@@ -318,7 +318,7 @@
                   <tr><th scope="col">System</th><th scope="col" class="num">Fuel used / yr</th><th scope="col" class="num">Annual cost</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$1,396</td></tr>
+                  <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$1,395</td></tr>
                   <tr><td>Gas furnace (<span id="hpOtherAfue1">80</span>% AFUE)</td><td class="num" id="hpOtherGasQty">500 therms</td><td class="num" id="hpOtherGasCost">$1,529</td></tr>
                   <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$2,047</td></tr>
                   <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">361 gal</td><td class="num" id="hpOtherOilCost">$1,748</td></tr>
@@ -339,12 +339,12 @@
       <p class="section-lead">Every number in the calculator starts from an EIA published state average. You can overwrite any price with your own utility rate.</p>
       <div class="table-wrap">
         <table>
-          <caption>Massachusetts vs U.S. average residential prices — EIA snapshot checked December 23, 2026</caption>
+          <caption>Massachusetts vs U.S. average residential prices — EIA snapshot checked December 24, 2026</caption>
           <thead>
             <tr><th scope="col">Fuel</th><th scope="col" class="num">Massachusetts</th><th scope="col" class="num">U.S. average</th><th scope="col">Data period</th><th scope="col">Source</th></tr>
           </thead>
           <tbody>
-            <tr><td>Electricity</td><td class="num">30.97 ¢/kWh</td><td class="num">18.17 ¢/kWh</td><td>September 2026</td><td><a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">EIA Electric Power Monthly, Table 5.6.A</a></td></tr>
+            <tr><td>Electricity</td><td class="num">30.94 ¢/kWh</td><td class="num">18.64 ¢/kWh</td><td>October 2026</td><td><a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">EIA Electric Power Monthly, Table 5.6.A</a></td></tr>
             <tr><td>Natural gas</td><td class="num">$31.72 / Mcf<br>($3.06 / therm)</td><td class="num">$26.05 / Mcf<br>($2.51 / therm)</td><td>September 2026</td><td><a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">EIA Natural Gas Monthly, Average Residential Price</a></td></tr>
             <tr><td>Propane (excl. taxes)</td><td class="num">$3.744 / gal</td><td class="num">$2.808 / gal</td><td>Week of Dec 14, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
             <tr><td>Heating oil, No. 2 (excl. taxes)</td><td class="num">$4.843 / gal</td><td class="num">$4.828 / gal</td><td>Week of Dec 14, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
@@ -384,21 +384,21 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <div class="example-box">
         <h3>Inputs</h3>
         <ul>
-          <li>Electricity: <strong>30.97 ¢/kWh</strong> ($0.3097/kWh) — EIA Massachusetts residential average, September 2026.</li>
+          <li>Electricity: <strong>30.94 ¢/kWh</strong> ($0.3094/kWh) — EIA Massachusetts residential average, October 2026.</li>
           <li>Natural gas: <strong>$31.72/Mcf</strong> ÷ 10.37 = <strong>$3.06/therm</strong> — EIA Massachusetts residential average, September 2026.</li>
           <li>Heat pump seasonal COP <strong>2.6</strong> (≈ 8.9 HSPF2); gas furnace <strong>80% AFUE</strong>; annual heat <strong>40 MMBtu</strong>.</li>
         </ul>
         <h3>Step 1 — Heat pump</h3>
-        <p>40 MMBtu × 293.07 kWh/MMBtu = 11,722.8 kWh of heat needed. Divide by COP 2.6 → <strong>4,509 kWh</strong> of electricity. At $0.3097/kWh: 4,509 × $0.3097 = <strong>$1,396 per year</strong> ($34.91 per MMBtu delivered).</p>
+        <p>40 MMBtu × 293.07 kWh/MMBtu = 11,722.8 kWh of heat needed. Divide by COP 2.6 → <strong>4,509 kWh</strong> of electricity. At $0.3094/kWh: 4,509 × $0.3094 = <strong>$1,395 per year</strong> ($34.88 per MMBtu delivered).</p>
         <h3>Step 2 — Gas furnace</h3>
         <p>40 MMBtu × 10 therms/MMBtu = 400 therms delivered. At 80% AFUE the furnace burns 400 ÷ 0.80 = <strong>500 therms</strong>. At $3.059/therm: 500 × $3.059 = <strong>$1,529 per year</strong> ($38.24 per MMBtu delivered).</p>
         <h3>Step 3 — Savings and break-even</h3>
-        <p>The heat pump saves 1,529 − 1,396 = <strong>$133 per year</strong>. Break-even COP = (40 × 293.07 × $0.3097) ÷ $1,529 = 3,631 ÷ 1,529 = <strong>2.37</strong>. At these prices, a heat pump with a seasonal COP above 2.37 costs less to run than an 80% AFUE gas furnace.</p>
+        <p>The heat pump saves 1,529 − 1,395 = <strong>$134 per year</strong>. Break-even COP = (40 × 293.07 × $0.3094) ÷ $1,529 = 3,627 ÷ 1,529 = <strong>2.37</strong>. At these prices, a heat pump with a seasonal COP above 2.37 costs less to run than an 80% AFUE gas furnace.</p>
         <h3>Step 4 — What changes the answer in Massachusetts</h3>
         <ul>
-          <li><strong>Condensing furnace (95% AFUE):</strong> 421 therms × $3.059 = $1,288/yr → the gas furnace is cheaper by about $108/yr and the break-even COP rises to <strong>2.82</strong>.</li>
-          <li><strong>Cold-climate heat pump at 10 HSPF2 (COP 2.93):</strong> 4,001 kWh × $0.3097 = $1,239/yr → saves about $290/yr vs an 80% furnace and $49/yr vs a 95% furnace.</li>
-          <li><strong>Energy Star cold-climate thresholds:</strong> ducted 8.1 HSPF2 (COP 2.37) ≈ $1,532/yr, essentially a tie with an 80% furnace; non-ducted 8.5 HSPF2 (COP 2.49) ≈ $1,458/yr.</li>
+          <li><strong>Condensing furnace (95% AFUE):</strong> 421 therms × $3.059 = $1,288/yr → the gas furnace is cheaper by about $107/yr and the break-even COP rises to <strong>2.82</strong>.</li>
+          <li><strong>Cold-climate heat pump at 10 HSPF2 (COP 2.93):</strong> 4,001 kWh × $0.3094 = $1,238/yr → saves about $292/yr vs an 80% furnace and $50/yr vs a 95% furnace.</li>
+          <li><strong>Energy Star cold-climate thresholds:</strong> ducted 8.1 HSPF2 (COP 2.37) ≈ $1,530/yr, essentially a tie with an 80% furnace; non-ducted 8.5 HSPF2 (COP 2.49) ≈ $1,457/yr.</li>
           <li><strong>Propane furnace (80% AFUE):</strong> 547 gallons × $3.744 = $2,047/yr. <strong>Heating oil furnace (80%):</strong> 361 gallons × $4.843 = $1,748/yr. At 95% AFUE those fall to about $1,724 and $1,472.</li>
         </ul>
       </div>
@@ -406,22 +406,22 @@ Cost per MMBtu  = Annual cost ÷ Demand
 
     <section>
       <h2>Massachusetts and nearby states — same 40 MMBtu comparison</h2>
-      <p class="section-lead">Annual operating cost for 40 MMBtu of delivered heat, EIA September 2026 prices, heat pump COP 2.6, and an 80% AFUE gas furnace.</p>
+      <p class="section-lead">Annual operating cost for 40 MMBtu of delivered heat, EIA October 2026 electricity and September 2026 natural gas prices, heat pump COP 2.6, and an 80% AFUE gas furnace.</p>
       <div class="table-wrap">
         <table>
-          <caption>Heat pump vs 80% AFUE gas furnace around Massachusetts (checked December 23, 2026)</caption>
+          <caption>Heat pump vs 80% AFUE gas furnace around Massachusetts (checked December 24, 2026)</caption>
           <thead>
             <tr><th scope="col">State</th><th scope="col" class="num">Electricity (¢/kWh)</th><th scope="col" class="num">Natural gas ($/Mcf)</th><th scope="col" class="num">Heat pump (COP 2.6)</th><th scope="col" class="num">Gas furnace (80% AFUE)</th><th scope="col">Lower-cost option</th></tr>
           </thead>
           <tbody>
-            <tr class="us-row"><td class="state">U.S. average</td><td class="num">18.17</td><td class="num">26.05</td><td class="num">$819</td><td class="num">$1,256</td><td><span class="win">Heat pump</span></td></tr>
-            <tr><td class="state">Massachusetts</td><td class="num">30.97</td><td class="num">31.72</td><td class="num">$1,396</td><td class="num">$1,529</td><td><span class="win">Heat pump</span></td></tr>
-            <tr><td class="state">Connecticut</td><td class="num">27.09</td><td class="num">27.94</td><td class="num">$1,221</td><td class="num">$1,347</td><td><span class="win">Heat pump</span></td></tr>
-            <tr><td class="state">Rhode Island</td><td class="num">29.93</td><td class="num">30.65</td><td class="num">$1,349</td><td class="num">$1,478</td><td><span class="win">Heat pump</span></td></tr>
-            <tr><td class="state">Vermont</td><td class="num">24.83</td><td class="num">32.37</td><td class="num">$1,120</td><td class="num">$1,561</td><td><span class="win">Heat pump</span></td></tr>
-            <tr><td class="state">New York</td><td class="num">28.42</td><td class="num">28.70</td><td class="num">$1,281</td><td class="num">$1,384</td><td><span class="win">Heat pump</span></td></tr>
-            <tr><td class="state">New Hampshire</td><td class="num">29.17</td><td class="num">—</td><td class="num">$1,315</td><td class="num">—</td><td>—</td></tr>
-            <tr><td class="state">Maine</td><td class="num">31.29</td><td class="num">—</td><td class="num">$1,411</td><td class="num">—</td><td>—</td></tr>
+            <tr class="us-row"><td class="state">U.S. average</td><td class="num">18.64</td><td class="num">26.05</td><td class="num">$840</td><td class="num">$1,256</td><td><span class="win">Heat pump</span></td></tr>
+            <tr><td class="state">Massachusetts</td><td class="num">30.94</td><td class="num">31.72</td><td class="num">$1,395</td><td class="num">$1,529</td><td><span class="win">Heat pump</span></td></tr>
+            <tr><td class="state">Connecticut</td><td class="num">25.26</td><td class="num">27.94</td><td class="num">$1,139</td><td class="num">$1,347</td><td><span class="win">Heat pump</span></td></tr>
+            <tr><td class="state">Rhode Island</td><td class="num">34.22</td><td class="num">30.65</td><td class="num">$1,543</td><td class="num">$1,478</td><td><span class="">Gas furnace</span></td></tr>
+            <tr><td class="state">Vermont</td><td class="num">25.77</td><td class="num">32.37</td><td class="num">$1,162</td><td class="num">$1,561</td><td><span class="win">Heat pump</span></td></tr>
+            <tr><td class="state">New York</td><td class="num">28.59</td><td class="num">28.70</td><td class="num">$1,289</td><td class="num">$1,384</td><td><span class="win">Heat pump</span></td></tr>
+            <tr><td class="state">New Hampshire</td><td class="num">29.24</td><td class="num">—</td><td class="num">$1,318</td><td class="num">—</td><td>—</td></tr>
+            <tr><td class="state">Maine</td><td class="num">30.44</td><td class="num">—</td><td class="num">$1,372</td><td class="num">—</td><td>—</td></tr>
           </tbody>
         </table>
       </div>
@@ -442,7 +442,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>September 2026</strong>, released <strong>November 24, 2026</strong> (next release December 23, 2026). Massachusetts residential average 30.97 ¢/kWh; U.S. average 18.17 ¢/kWh. Checked December 23, 2026.</li>
+          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). Massachusetts residential average 30.94 ¢/kWh; U.S. average 18.64 ¢/kWh. Checked December 24, 2026.</li>
           <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — data for <strong>September 2026</strong>, released <strong>November 30, 2026</strong> (next release December 31, 2026). Massachusetts $31.72/Mcf; U.S. average $26.05/Mcf.</li>
           <li><strong>Gas heat content:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_EPG0_VGTH_BTUCF_A.htm" rel="noopener">Heat Content of Natural Gas Delivered to Consumers</a> — 1,037 Btu/cf annual 2025; 1,033 Btu/cf September 2026; <a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a> gives 1 Mcf = 10.37 therms.</li>
           <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 14, 2026</strong>, released <strong>December 16, 2026</strong> (next release December 23, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. Massachusetts: propane $3.744/gal, heating oil $4.843/gal, excluding taxes.</li>
@@ -459,15 +459,15 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <div class="faq">
         <details open>
           <summary>Is a heat pump cheaper to run than a gas furnace in Massachusetts?</summary>
-          <p>At EIA's September 2026 Massachusetts residential averages (30.97¢/kWh and $31.72/Mcf, about $3.06/therm), a heat pump with a seasonal COP of 2.6 costs about $1,396 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,529 — a saving of about $133 a year. The break-even COP is 2.37. Against a 95% AFUE condensing furnace ($1,288 a year), the gas furnace is cheaper by about $108 unless the heat pump's seasonal COP is above 2.82.</p>
+          <p>At EIA's October 2026 Massachusetts residential electricity price (30.94¢/kWh) and September 2026 natural gas price ($31.72/Mcf, about $3.06/therm), a heat pump with a seasonal COP of 2.6 costs about $1,395 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,529 — a saving of about $134 a year. The break-even COP is 2.37. Against a 95% AFUE condensing furnace ($1,288 a year), the gas furnace is cheaper by about $107 unless the heat pump's seasonal COP is above 2.82.</p>
         </details>
         <details>
           <summary>What seasonal COP does a heat pump need in Massachusetts?</summary>
-          <p>Convert HSPF2 to seasonal COP by dividing by 3.412. At September 2026 Massachusetts prices the break-even COP is 2.37 against an 80% AFUE gas furnace and 2.82 against a 95% AFUE furnace. An 8.1 HSPF2 cold-climate ducted heat pump (COP 2.37) roughly ties an 80% furnace at about $1,532 a year; an 8.5 HSPF2 unit (2.49) runs about $1,458; a 10 HSPF2 unit (2.93) runs about $1,239 — $290 less than an 80% furnace and $49 less than a 95% furnace. ENERGY STAR cold-climate ratings also require a COP of at least 1.75 at 5°F.</p>
+          <p>Convert HSPF2 to seasonal COP by dividing by 3.412. At October 2026 Massachusetts electricity prices the break-even COP is 2.37 against an 80% AFUE gas furnace and 2.82 against a 95% AFUE furnace. An 8.1 HSPF2 cold-climate ducted heat pump (COP 2.37) roughly ties an 80% furnace at about $1,530 a year; an 8.5 HSPF2 unit (2.49) runs about $1,457; a 10 HSPF2 unit (2.93) runs about $1,238 — $292 less than an 80% furnace and $50 less than a 95% furnace. ENERGY STAR cold-climate ratings also require a COP of at least 1.75 at 5°F.</p>
         </details>
         <details>
           <summary>What about propane and heating oil furnaces in Massachusetts?</summary>
-          <p>At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 prices give a propane furnace about $2,047 a year (547 gallons at $3.744/gal) and a heating oil furnace about $1,748 a year (361 gallons at $4.843/gal), compared with $1,396 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $1,724 and $1,472.</p>
+          <p>At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 prices give a propane furnace about $2,047 a year (547 gallons at $3.744/gal) and a heating oil furnace about $1,748 a year (361 gallons at $4.843/gal), compared with $1,395 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $1,724 and $1,472.</p>
         </details>
         <details>
           <summary>Does the calculator include Massachusetts rebates or installation costs?</summary>
@@ -488,7 +488,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
         <article class="card">
           <span class="tag">New York</span>
           <h3>Heat Pump vs Gas Furnace Cost in New York</h3>
-          <p>New York EIA prices preloaded: $1,281/yr heat pump vs $1,384/yr 80% gas furnace.</p>
+          <p>New York EIA prices preloaded: $1,289/yr heat pump vs $1,384/yr 80% gas furnace.</p>
           <a class="card-link" href="heat-pump-vs-gas-furnace-new-york.html">Open the New York guide</a>
         </article>
         <article class="card">
@@ -506,7 +506,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </section>
 
-    <p class="updated">Last updated: December 23, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -540,7 +540,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

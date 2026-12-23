@@ -65,7 +65,7 @@
       "description": "Sizes a gas or electric tankless water heater for California using the 47°F winter groundwater preset, the 500 × GPM × ΔT sizing equation, typical fixture flow rates, and EIA California prices.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -89,9 +89,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -108,7 +108,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -120,7 +120,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
@@ -156,11 +156,11 @@
           "name": "Which is cheaper to run in California: gas tankless, electric tankless, or a heat pump water heater?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Using DOE's reference hot-water use (64.3 gallons a day, 58°F to 125°F, about 13.10 MMBtu of heat a year) and California's September 2026 residential electricity price of 30.86¢/kWh: a gas tankless unit at UEF 0.95 uses about 137.9 therms and costs about $283 a year at EIA's latest California gas price (August 2026, $21.25/Mcf = $2.05/therm; September 2026 was not published), a heat pump water heater at UEF 3.3 uses about 1,163 kWh and costs about $359 a year, and an electric resistance tankless unit at 99% efficiency uses about 3,878 kWh and costs about $1,197 a year — about 4.2 times the gas tankless bill. If your home has a natural gas line, gas tankless is the cheapest of the three to run; if not, a heat pump water heater is far cheaper to run than electric resistance."
+            "text": "Using DOE's reference hot-water use (64.3 gallons a day, 58°F to 125°F, about 13.10 MMBtu of heat a year) and California's October 2026 residential electricity price of 32.78¢/kWh: a gas tankless unit at UEF 0.95 uses about 137.9 therms and costs about $283 a year at EIA's latest California gas price (August 2026, $21.25/Mcf = $2.05/therm; September 2026 was not published), a heat pump water heater at UEF 3.3 uses about 1,163 kWh and costs about $381 a year, and an electric resistance tankless unit at 99% efficiency uses about 3,878 kWh and costs about $1,271 a year — about 4.5 times the gas tankless bill. If your home has a natural gas line, gas tankless is the cheapest of the three to run; if not, a heat pump water heater is far cheaper to run than electric resistance."
           }
         }
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     }
   ]
 }
@@ -200,7 +200,7 @@
     <div class="answer-box" aria-label="Quick answer">
       <p><strong>Quick answer:</strong> At the conservative 47°F statewide preset, heating to 120°F is a 73°F rise. One 2.0 GPM shower plus a 1.5 GPM kitchen faucet (3.5 GPM) needs 500 × 3.5 × 73 = 127,750 BTU/h of heat output, or about 137,366 BTU/h of gas input at 93% efficiency — a 140,000 BTU/h class unit.</p>
       <p>Two 2.0 GPM showers (4.0 GPM) need 146,000 BTU/h of output (about 156,989 BTU/h of gas input), a 160,000 BTU/h class unit.</p>
-      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
     </div>
     <p class="lead">California's shallow groundwater ranges from 47°F to 72°F on the groundwater maps — one of the widest spreads of any state. This page loads the conservative 47°F statewide preset into the sizing calculator, walks through the gas input, electric power, and unit size class for common fixture combinations, and shows what California's electricity price does to an electric tankless.</p>
   </div>
@@ -208,7 +208,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). California winter groundwater preset: 47°F (Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of the state's 47–72°F range). Checked December 23, 2026.</p>
+    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). California winter groundwater preset: 47°F (Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of the state's 47–72°F range). Checked December 24, 2026.</p>
 
     <section aria-label="Tankless sizing calculator">
       <div class="calc">
@@ -438,7 +438,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
 
     <section>
       <h2>Gas vs electric tankless in California — what the state's rates do to the bill</h2>
-      <p class="section-lead">California's residential electricity price (30.86¢/kWh, EIA September 2026) is 70% above the U.S. average and the highest among the 10 most populous states. At that price, electric resistance water heating is expensive — the same reason heat pump water heaters sell well in California.</p>
+      <p class="section-lead">California's residential electricity price (32.78¢/kWh, EIA October 2026) is 76% above the U.S. average and the highest among the 10 most populous states. At that price, electric resistance water heating is expensive — the same reason heat pump water heaters sell well in California.</p>
       <div class="table-wrap">
         <table>
           <caption>Annual water-heating cost in California — DOE reference hot-water use (64.3 gal/day, 58°F → 125°F, 13.10 MMBtu/yr)</caption>
@@ -447,16 +447,16 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           </thead>
           <tbody>
             <tr><td>Gas tankless</td><td class="num">UEF 0.95</td><td class="num">137.9 therms</td><td class="num">$283</td></tr>
-            <tr><td>Heat pump water heater</td><td class="num">UEF 3.3</td><td class="num">1,163 kWh</td><td class="num">$359</td></tr>
-            <tr><td>Electric resistance tank</td><td class="num">UEF 0.93</td><td class="num">4,128 kWh</td><td class="num">$1,274</td></tr>
-            <tr><td>Electric tankless</td><td class="num">~99%</td><td class="num">3,878 kWh</td><td class="num">$1,197</td></tr>
+            <tr><td>Heat pump water heater</td><td class="num">UEF 3.3</td><td class="num">1,163 kWh</td><td class="num">$381</td></tr>
+            <tr><td>Electric resistance tank</td><td class="num">UEF 0.93</td><td class="num">4,128 kWh</td><td class="num">$1,353</td></tr>
+            <tr><td>Electric tankless</td><td class="num">~99%</td><td class="num">3,878 kWh</td><td class="num">$1,271</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="table-note">Electricity: EIA September 2026 California residential average, 30.86 ¢/kWh. Gas: EIA's latest published California residential price is <strong>August 2026, $21.25/Mcf</strong> (= $2.05/therm at 10.37 therms/Mcf); the September 2026 value was not published (NA). At the U.S. September 2026 gas price ($26.05/Mcf) the gas tankless line would be about $346. Propane and heating-oil unit prices are not published for California in EIA's weekly update.</p>
+      <p class="table-note">Electricity: EIA October 2026 California residential average, 32.78 ¢/kWh. Gas: EIA's latest published California residential price is <strong>August 2026, $21.25/Mcf</strong> (= $2.05/therm at 10.37 therms/Mcf); the September 2026 value was not published (NA). At the U.S. September 2026 gas price ($26.05/Mcf) the gas tankless line would be about $346. Propane and heating-oil unit prices are not published for California in EIA's weekly update.</p>
       <ul>
-        <li><strong>Gas tankless vs electric tankless:</strong> $283 vs $1,197 a year — electric resistance tankless costs about 4.2 times as much to run where a gas line exists.</li>
-        <li><strong>Heat pump water heater:</strong> at UEF 3.3 it costs about $359 a year — more than gas tankless at today's California gas price, but about $838 a year less than electric tankless, with no gas line needed.</li>
+        <li><strong>Gas tankless vs electric tankless:</strong> $283 vs $1,271 a year — electric resistance tankless costs about 4.5 times as much to run where a gas line exists.</li>
+        <li><strong>Heat pump water heater:</strong> at UEF 3.3 it costs about $381 a year — more than gas tankless at today's California gas price, but about $890 a year less than electric tankless, with no gas line needed.</li>
         <li><strong>Calculator note:</strong> EIA did not publish a September 2026 California residential gas price, so the heat-pump-water-heater calculator's California preset leaves gas blank and shows “—”. Type the rate from your gas bill (or EIA's August value, $21.25/Mcf) to compare.</li>
       </ul>
     </section>
@@ -468,7 +468,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           <li><strong>1. Sizing with a national 50°F default (or the warmest local guess).</strong> California spans 47–72°F on the Rinnai groundwater map. Our statewide preset uses the cold end (47°F, 73°F rise); the warm example in this page uses 67°F (53°F rise). Measure your winter tap, enter that number, and size at the winter value — not the summer one.</li>
           <li><strong>2. Buying the 199,000 BTU/h flagship without checking the gas line.</strong> Gas tankless units need the manufacturer's minimum gas line size and pressure, correct venting, and a dedicated electrical connection. Confirm the line size, meter capacity and vent path with a licensed plumber or gas fitter before ordering.</li>
           <li><strong>3. Planning a whole-home electric tankless on an existing panel.</strong> One shower plus a kitchen faucet at 47°F groundwater (127,750 BTU/h) needs about 37.8 kW — 158 A at 240 V (182 A at 208 V). Even the warm 67°F case needs about 27.5 kW (115 A at 240 V). Have a licensed electrician check your service size first.</li>
-          <li><strong>4. Comparing electric tankless to gas with the wrong gas price.</strong> EIA's September 2026 California gas price is not published; the latest monthly figure is August 2026, $21.25/Mcf ($2.05/therm). At that price and California's 30.86¢/kWh electricity, gas tankless runs about $283/yr against $1,197/yr for electric tankless.</li>
+          <li><strong>4. Comparing electric tankless to gas with the wrong gas price.</strong> EIA's September 2026 California gas price is not published; the latest monthly figure is August 2026, $21.25/Mcf ($2.05/therm). At that price and California's 32.78¢/kWh electricity, gas tankless runs about $283/yr against $1,271/yr for electric tankless.</li>
           <li><strong>5. Reading the box GPM rating at California groundwater.</strong> Maximum GPM ratings are measured at a 67°F rise (58°F in, 125°F out). At the 47°F preset (73°F rise), a 199,000 BTU/h unit delivers only 5.07 GPM, about 2.5 all-hot 2.0 GPM showers — not the 6+ GPM sometimes quoted.</li>
           <li><strong>6. Counting "showers" instead of summing fixture GPM.</strong> A shower (2.0) + kitchen faucet (1.5) = 3.5 GPM is one size class below two showers (4.0 GPM → 160,000 BTU/h class) and two classes below shower + tub filler (6.0 GPM → above 199,000 BTU/h). Add every fixture that can run at the same moment — including a dishwasher or clothes washer fill cycle if it overlaps.</li>
         </ul>
@@ -503,12 +503,12 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 23, 2026.</li>
+          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 24, 2026.</li>
           <li><strong>DOE tankless guidance:</strong> DOE Building America, <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (IBACOS, September 2012) — desired output temperature 120°F for most uses; size on the minimum incoming water temperature.</li>
           <li><strong>Sizing steps and groundwater:</strong> PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters" rel="noopener">Gas-Fired Tankless Water Heaters</a> — list coincident draws, use winter groundwater temperature, minimum activation flow ~0.5 GPM.</li>
           <li><strong>Groundwater temperature map:</strong> Rinnai America, <a href="https://www.rinnai.ca/download/download?filename=Condensing+Group+Water+Temperature+Guide+US+and+Canada.pdf&amp;path=%2Fs--mf1nDZGN--%2Fq9skyf0gbfxyyuvgba9h.pdf" rel="noopener">United States &amp; Canada Ground Water Temperature Map</a> (08/2022), which reproduces the U.S. EPA shallow groundwater temperature map (after Collins, 1925). California range 47–72°F; state preset uses the colder end.</li>
           <li><strong>Climate zones:</strong> International Code Council, <a href="https://codes.iccsafe.org/content/IECC2021P2/chapter-3-ce-general-requirements" rel="noopener">2021 IECC Chapter 3</a>, Table C301.1 (county climate zones) and Table C301.3 (thermal zone definitions); Pacific Northwest National Laboratory, <a href="https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-33270.pdf" rel="noopener">PNNL-33270</a> (2022).</li>
-          <li><strong>Electricity price:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — September 2026, released November 24, 2026. California residential average 30.86 ¢/kWh; U.S. average 18.17 ¢/kWh.</li>
+          <li><strong>Electricity price:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — October 2026, released December 22, 2026. California residential average 32.78 ¢/kWh; U.S. average 18.64 ¢/kWh.</li>
           <li><strong>Natural gas price (California):</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_dcu_SCA_m.htm" rel="noopener">California Natural Gas Prices — Residential Price</a>. September 2026 was not published (NA); the latest monthly value is August 2026, $21.25/Mcf. Released November 30, 2026.</li>
           <li><strong>Water-heater efficiency and reference use:</strong> <a href="https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria" rel="noopener">ENERGY STAR — Water Heater Key Product Criteria</a> (Max GPM ≥ 2.8 over a 67°F rise; gas tankless UEF ≥ 0.95) and <a href="https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430/subpart-B/appendix-Appendix%20E%20to%20Subpart%20B%20of%20Part%20430" rel="noopener">10 CFR 430 Subpart B Appendix E</a> (UEF test method: nominal 67°F rise, 58°F in / 125°F out; 64.3 gal/day reference draw pattern).</li>
           <li><strong>Btu conversions:</strong> U.S. EIA, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">British thermal units (Btu)</a> — 1 kWh = 3,412 Btu; 1 therm = 100,000 Btu; 1 Mcf = 10.37 therms at 1,037 Btu/cf.</li>
@@ -533,7 +533,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
         </details>
         <details>
           <summary>Which is cheaper to run in California: gas tankless, electric tankless, or a heat pump water heater?</summary>
-          <p>Using DOE's reference hot-water use (64.3 gallons a day, 58°F to 125°F, about 13.10 MMBtu of heat a year) and California's September 2026 residential electricity price of 30.86¢/kWh: a gas tankless unit at UEF 0.95 uses about 137.9 therms and costs about $283 a year at EIA's latest California gas price (August 2026, $21.25/Mcf = $2.05/therm; September 2026 was not published), a heat pump water heater at UEF 3.3 uses about 1,163 kWh and costs about $359 a year, and an electric resistance tankless unit at 99% efficiency uses about 3,878 kWh and costs about $1,197 a year — about 4.2 times the gas tankless bill. If your home has a natural gas line, gas tankless is the cheapest of the three to run; if not, a heat pump water heater is far cheaper to run than electric resistance.</p>
+          <p>Using DOE's reference hot-water use (64.3 gallons a day, 58°F to 125°F, about 13.10 MMBtu of heat a year) and California's October 2026 residential electricity price of 32.78¢/kWh: a gas tankless unit at UEF 0.95 uses about 137.9 therms and costs about $283 a year at EIA's latest California gas price (August 2026, $21.25/Mcf = $2.05/therm; September 2026 was not published), a heat pump water heater at UEF 3.3 uses about 1,163 kWh and costs about $381 a year, and an electric resistance tankless unit at 99% efficiency uses about 3,878 kWh and costs about $1,271 a year — about 4.5 times the gas tankless bill. If your home has a natural gas line, gas tankless is the cheapest of the three to run; if not, a heat pump water heater is far cheaper to run than electric resistance.</p>
         </details>
       </div>
     </section>
@@ -568,7 +568,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </section>
 
-    <p class="updated">Last updated: December 23, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
   </div>
 </main>
 
@@ -602,7 +602,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

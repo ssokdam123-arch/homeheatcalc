@@ -65,7 +65,7 @@
       "description": "State-level average groundwater temperature from the Rinnai map with the temperature rise to 120°F, required BTU/h, tankless size class, and electric kW/amps for a chosen flow.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-23",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -88,9 +88,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -107,7 +107,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -119,13 +119,13 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "mainEntity": [
         {
           "@type": "Question",
@@ -208,7 +208,7 @@
   <div class="answer-box" aria-label="Quick answer">
     <p><strong>Quick answer:</strong> On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F in Minnesota and Alaska to 75°F in Hawaii, with most Northeast and Great Lakes states in the 42–47°F bands.</p>
     <p>At a 120°F setpoint, a 4.0 GPM two-shower load needs 90,000 BTU/h of heat in Hawaii (45°F rise, 120,000 BTU/h class) but 170,000 BTU/h in Minnesota (85°F rise, 199,000 BTU/h class) — a 199,000 BTU/h gas unit at 93% efficiency.</p>
-    <p class="answer-note">Groundwater ranges: Rinnai North America Ground Water Temperature Map (2022), colder end used as the sizing preset. Sizing: 500 × GPM × ΔT; gas input at 93% efficiency. Last checked December 23, 2026.</p>
+    <p class="answer-note">Groundwater ranges: Rinnai North America Ground Water Temperature Map (2022), colder end used as the sizing preset. Sizing: 500 × GPM × ΔT; gas input at 93% efficiency. Last checked December 24, 2026.</p>
   </div>
     <p class="lead">Your winter groundwater temperature sets the temperature rise a tankless water heater must deliver — the colder the water, the larger the unit. This page lists the Rinnai map range for every state, the conservative colder-end preset used for sizing, and what that means in BTU/h, unit class, and amps for a two-shower load.</p>
   </div>
@@ -216,7 +216,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Groundwater source: Rinnai North America Ground Water Temperature Map (2022), which reproduces the U.S. EPA shallow groundwater map; the colder end of each state's range is used as the winter sizing preset. Sizing equation: 500 × GPM × ΔT. Last checked December 23, 2026.</p>
+    <p class="updated">Groundwater source: Rinnai North America Ground Water Temperature Map (2022), which reproduces the U.S. EPA shallow groundwater map; the colder end of each state's range is used as the winter sizing preset. Sizing equation: 500 × GPM × ΔT. Last checked December 24, 2026.</p>
 
     <section aria-label="Groundwater temperature by state calculator">
       <div class="calc">
@@ -314,7 +314,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       <p class="section-lead">Rinnai map range for average inlet groundwater, the colder-end preset used for sizing, the rise to a 120°F setpoint, and what a two-shower load (4.0 GPM) needs. The 199,000 BTU/h column is what the largest common residential gas tankless unit delivers at 93% efficiency.</p>
       <div class="table-wrap">
         <table>
-          <caption>Groundwater temperature by state and tankless water heater sizing — two 2.0 GPM showers, 120°F setpoint (checked December 23, 2026)</caption>
+          <caption>Groundwater temperature by state and tankless water heater sizing — two 2.0 GPM showers, 120°F setpoint (checked December 24, 2026)</caption>
           <thead>
             <tr>
               <th scope="col">State</th>
@@ -391,7 +391,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
         <ul class="source-list">
           <li><strong>Groundwater map:</strong> Rinnai America, <a href="https://www.rinnai.us/download/download?filename=North+America+Ground+WaterTemp+Map.pdf" rel="noopener">North America Ground Water Temperature Map</a> (2022) — average inlet water temperature by zone, with Hawaii at 75°F and Alaska at 35–42°F. The same zones reproduce the U.S. EPA shallow groundwater map.</li>
           <li><strong>Sizing equation:</strong> U.S. Department of Energy / PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a>, and DOE's <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (2012) — required heat = 500 × GPM × ΔT.</li>
-          <li><strong>Electric prices for the state calculator on the tankless page:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — September 2026 data, released November 24, 2026.</li>
+          <li><strong>Electric prices for the state calculator on the tankless page:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — October 2026 data, released December 22, 2026.</li>
           <li><strong>Btu conversion:</strong> U.S. EIA, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412.14 Btu).</li>
         </ul>
       </div>
@@ -453,7 +453,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       </div>
     </section>
 
-    <p class="updated">Last updated: December 23, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -487,7 +487,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

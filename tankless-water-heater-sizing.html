@@ -59,7 +59,7 @@
       "description": "Calculates temperature rise, peak flow (GPM), and required BTU/h or kW for a tankless water heater from simultaneous fixtures and winter groundwater temperature.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -83,9 +83,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -102,7 +102,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -114,7 +114,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
@@ -154,7 +154,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     }
   ]
 }
@@ -194,7 +194,7 @@
     <div class="answer-box" aria-label="Quick answer">
       <p><strong>Quick answer:</strong> At the calculator defaults (50°F groundwater, 120°F setpoint, 3.5 GPM, 70°F rise), a tankless heater needs 122,500 BTU/h of heat output — about 131,720 BTU/h of gas input at 93% efficiency, a 140,000 BTU/h class unit (or 36.3 kW, about 152 A at 240 V electric).</p>
       <p>Cold winter groundwater drives the size: two 2.0 GPM showers need about 157,000 BTU/h of gas input in Massachusetts (47°F) but 183,000 BTU/h in Minnesota (35°F), while 67°F Florida water needs only a 120,000 BTU/h class unit.</p>
-      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
     </div>
     <p class="lead">Add up the fixtures that can run at the same time, choose your winter groundwater temperature, and the calculator returns the temperature rise (ΔT), peak flow in GPM, the heat output you need in BTU/h (or kW and amps), and the unit size class to shop for.</p>
   </div>
@@ -202,7 +202,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). Groundwater presets: Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of each state's range. Checked December 23, 2026.</p>
+    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). Groundwater presets: Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of each state's range. Checked December 24, 2026.</p>
 
     <section aria-label="Tankless sizing calculator">
       <div class="calc">
@@ -499,7 +499,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 23, 2026.</li>
+          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 24, 2026.</li>
           <li><strong>DOE tankless guidance:</strong> DOE Building America, <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (IBACOS, September 2012) — desired output temperature 120°F for most uses; size on the minimum incoming water temperature.</li>
           <li><strong>Sizing steps and groundwater:</strong> PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters" rel="noopener">Gas-Fired Tankless Water Heaters</a> — list coincident draws, use winter groundwater temperature, minimum activation flow ~0.5 GPM.</li>
           <li><strong>Groundwater temperature map:</strong> Rinnai America, <a href="https://www.rinnai.ca/download/download?filename=Condensing+Group+Water+Temperature+Guide+US+and+Canada.pdf&amp;path=%2Fs--mf1nDZGN--%2Fq9skyf0gbfxyyuvgba9h.pdf" rel="noopener">United States &amp; Canada Ground Water Temperature Map</a> (08/2022), which reproduces the U.S. EPA shallow groundwater temperature map (after Collins, 1925). State presets use the colder end of each state's range.</li>
@@ -551,7 +551,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
     </section>
       <p class="table-note">Want the full state table instead of a preset? See <a href="groundwater-temperature-by-state-water-heater.html">groundwater temperature by state for tankless heaters</a>.</p>
 
-    <p class="updated">Last updated: December 23, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
   </div>
 </main>
 
@@ -585,7 +585,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

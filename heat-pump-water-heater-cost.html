@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heat Pump Water Heater vs Gas Tank Operating Cost Calculator (2026)</title>
-<meta name="description" content="Compare a heat pump water heater with a gas tank using UEF ratings and September 2026 EIA state prices. See annual operating cost, savings, and simple payback — with a 50-state table, worked example, and FAQ.">
+<meta name="description" content="Compare a heat pump water heater with a gas tank using UEF ratings and EIA state prices (October 2026 electricity, September 2026 natural gas). See annual operating cost, savings, and simple payback — with a 50-state table, worked example, and FAQ.">
 <link rel="canonical" href="https://homeheatcalc.com/heat-pump-water-heater-cost.html">
 <meta name="theme-color" content="#0b5d6b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
@@ -59,7 +59,7 @@
       "description": "Compares annual operating cost, savings, and simple payback of a heat pump water heater and a gas storage water heater using UEF and EIA state fuel prices.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -84,9 +84,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -103,7 +103,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -115,7 +115,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
@@ -127,7 +127,7 @@
           "name": "Does a heat pump water heater really cost less to run than a gas tank?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At U.S. average September 2026 prices (18.17 cents/kWh and $26.05/Mcf, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $211 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year, a saving of about $303 a year. A heat pump water heater usually beats a basic gas tank in most states, but the margin shrinks where natural gas is cheap and electricity is expensive, and it depends on the UEF of the specific models being compared."
+            "text": "At U.S. average EIA prices (18.64 cents/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $217 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year, a saving of about $297 a year. A heat pump water heater usually beats a basic gas tank in most states, but the margin shrinks where natural gas is cheap and electricity is expensive, and it depends on the UEF of the specific models being compared."
           }
         },
         {
@@ -143,7 +143,7 @@
           "name": "How is the payback period calculated, and what does it leave out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Simple payback = (heat pump water heater installed cost minus gas tank installed cost minus rebates or incentives) divided by annual operating savings. With the calculator defaults ($2,500 installed for the heat pump unit versus $1,300 for the gas tank, and about $303 a year saved at U.S. average prices), payback is about 4.0 years, or about 2.3 years with a $500 rebate. It leaves out maintenance, inflation in fuel prices, cold-garage performance, and any space-heating or cooling side effects. Federal Section 25C tax credits ended December 31, 2025; state and utility rebates vary, so verify them with official sources."
+            "text": "Simple payback = (heat pump water heater installed cost minus gas tank installed cost minus rebates or incentives) divided by annual operating savings. With the calculator defaults ($2,500 installed for the heat pump unit versus $1,300 for the gas tank, and about $297 a year saved at U.S. average prices), payback is about 4.0 years, or about 2.4 years with a $500 rebate. It leaves out maintenance, inflation in fuel prices, cold-garage performance, and any space-heating or cooling side effects. Federal Section 25C tax credits ended December 31, 2025; state and utility rebates vary, so verify them with official sources."
           }
         },
         {
@@ -155,7 +155,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     }
   ]
 }
@@ -193,9 +193,9 @@
     <p class="eyebrow">Water heater operating cost calculator</p>
     <h1>Heat Pump Water Heater vs Gas Tank Operating Cost Calculator</h1>
     <div class="answer-box" aria-label="Quick answer">
-      <p><strong>Quick answer:</strong> At U.S. average September 2026 prices (18.17 cents/kWh and $26.05/Mcf, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $211 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year, a saving of about $303 a year.</p>
+      <p><strong>Quick answer:</strong> At U.S. average EIA prices (18.64 cents/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $217 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year, a saving of about $297 a year.</p>
       <p>A heat pump water heater usually beats a basic gas tank in most states, but the margin shrinks where natural gas is cheap and electricity is expensive, and it depends on the UEF of the specific models being compared.</p>
-      <p class="answer-note">Based on EIA September 2026 residential averages and DOE's 64.3 gal/day reference use (UEF, 10 CFR 430 Appendix E). Last checked December 23, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages, September 2026 natural gas averages, and DOE's 64.3 gal/day reference use (UEF, 10 CFR 430 Appendix E). Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
     </div>
     <p class="lead">Both heaters deliver the same hot water; the difference is how much energy they use to do it. Enter your daily hot-water use, the UEF rating from each unit's yellow EnergyGuide label, and your state's prices to see annual cost, savings, and simple payback.</p>
   </div>
@@ -203,7 +203,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Fuel prices: EIA, September 2026 (electricity released Nov 24, 2026; natural gas released Nov 30, 2026). Method: DOE Uniform Energy Factor, 10 CFR 430 Subpart B Appendix E. Last checked December 23, 2026.</p>
+    <p class="updated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026) and natural gas September 2026 (released Nov 30, 2026). Method: DOE Uniform Energy Factor, 10 CFR 430 Subpart B Appendix E. Last checked December 24, 2026.</p>
 
     <section aria-label="Heat pump water heater cost calculator">
       <div class="calc">
@@ -213,19 +213,19 @@
           <div class="field">
             <label for="whState">State</label>
             <select id="whState"></select>
-            <span class="hint">Sets the EIA September 2026 residential electricity and natural gas prices. Both stay editable.</span>
+            <span class="hint">Sets the EIA residential electricity (October 2026) and natural gas (September 2026) prices. Both stay editable.</span>
           </div>
           <div class="field-row">
             <div class="field">
               <label for="whElec">Electricity price</label>
-              <div class="input-wrap"><input id="whElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.17"><span class="unit">¢/kWh</span></div>
+              <div class="input-wrap"><input id="whElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.64"><span class="unit">¢/kWh</span></div>
             </div>
             <div class="field">
               <label for="whGas">Natural gas price</label>
               <div class="input-wrap"><input id="whGas" type="number" inputmode="decimal" min="0" step="0.01" value="26.05"><span class="unit">$/Mcf</span></div>
             </div>
           </div>
-          <p class="field-note" id="whPriceNote">U.S. average, September 2026. $26.05/Mcf = $2.51 per therm (10.37 therms per Mcf).</p>
+          <p class="field-note" id="whPriceNote">U.S. average: EIA October 2026 electricity and September 2026 natural gas averages. $26.05/Mcf = $2.51 per therm (10.37 therms per Mcf).</p>
 
           <div class="field">
             <label for="whGallons">Daily hot water use</label>
@@ -295,12 +295,12 @@
         <div data-results aria-live="polite">
           <div class="panel result-main">
             <p class="panel-title"><span class="dot" aria-hidden="true"></span>Estimated annual operating cost</p>
-            <div class="big-num" id="whHeadline">$211 / yr</div>
+            <div class="big-num" id="whHeadline">$217 / yr</div>
             <p class="big-sub" id="whSubline">Heat pump water heater vs gas tank at U.S. average prices</p>
             <div class="result-grid">
               <div class="result-tile">
                 <div class="k">Heat pump water heater</div>
-                <div class="v" id="whTileHpCost">$211</div>
+                <div class="v" id="whTileHpCost">$217</div>
                 <div class="s" id="whTileHpKwh">1,163 kWh/yr</div>
               </div>
               <div class="result-tile">
@@ -310,7 +310,7 @@
               </div>
               <div class="result-tile">
                 <div class="k">Annual savings</div>
-                <div class="v" id="whTileSavings">$303</div>
+                <div class="v" id="whTileSavings">$297</div>
                 <div class="s" id="whTileSavingsSub">heat pump cheaper</div>
               </div>
               <div class="result-tile">
@@ -327,13 +327,13 @@
             <ul class="stat-list">
               <li><span class="k">Temperature rise</span><span class="v" id="whStatDt">67°F (58°F → 125°F)</span></li>
               <li><span class="k">Heat delivered to water each year</span><span class="v" id="whStatHeat">13.10 MMBtu</span></li>
-              <li><span class="k">Heat pump water heater (UEF <span id="whStatHpUef">3.3</span>)</span><span class="v" id="whStatHp">1,163 kWh · $211/yr</span></li>
+              <li><span class="k">Heat pump water heater (UEF <span id="whStatHpUef">3.3</span>)</span><span class="v" id="whStatHp">1,163 kWh · $217/yr</span></li>
               <li><span class="k">Gas tank (UEF <span id="whStatGasUef">0.64</span>)</span><span class="v" id="whStatGas">204.7 therms · $514/yr</span></li>
-              <li><span class="k">Electric resistance tank (UEF 0.93, reference)</span><span class="v" id="whStatResist">4,128 kWh · $750/yr</span></li>
+              <li><span class="k">Electric resistance tank (UEF 0.93, reference)</span><span class="v" id="whStatResist">4,128 kWh · $769/yr</span></li>
               <li><span class="k">Gas tankless (UEF 0.95, reference)</span><span class="v" id="whStatTankless">137.9 therms · $346/yr</span></li>
               <li><span class="k">Gas price used</span><span class="v" id="whStatTherm">$2.51 / therm</span></li>
               <li><span class="k">Installed cost premium after rebates</span><span class="v" id="whStatPremium">$1,200</span></li>
-              <li><span class="k">10-year cost (installed + 10 yrs operation)</span><span class="v" id="whStat10yr">HPWH $4,614 · Gas $6,441</span></li>
+              <li><span class="k">10-year cost (installed + 10 yrs operation)</span><span class="v" id="whStat10yr">HPWH $4,668 · Gas $6,441</span></li>
             </ul>
             <div class="note-box" id="whNoteBox">
               <p><strong>What's not included</strong>Maintenance, electricity or gas price changes, cold-garage efficiency loss, space-heating or cooling side effects, ducting, condensate pump, and any electrical panel upgrade. Estimates only — not a quote or professional advice.</p>
@@ -373,34 +373,34 @@ Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ An
         <ul>
           <li>Hot water use: <strong>64.3 gal/day</strong>; inlet <strong>58°F</strong>, setpoint <strong>125°F</strong> → ΔT = <strong>67°F</strong>.</li>
           <li>Heat pump water heater UEF <strong>3.3</strong>; gas tank UEF <strong>0.64</strong>.</li>
-          <li>Electricity <strong>18.17 ¢/kWh</strong>; natural gas <strong>$26.05/Mcf</strong> ÷ 10.37 = <strong>$2.51/therm</strong> — EIA U.S. averages, September 2026.</li>
+          <li>Electricity <strong>18.64 ¢/kWh</strong> (October 2026); natural gas <strong>$26.05/Mcf</strong> ÷ 10.37 = <strong>$2.51/therm</strong> (September 2026) — EIA U.S. averages.</li>
           <li>Installed cost: HPWH <strong>$2,500</strong>, gas tank <strong>$1,300</strong>; rebates $0.</li>
         </ul>
         <h3>Step 1 — Heat delivered to the water</h3>
         <p>64.3 gal/day × 8.33 lb/gal × 67°F = 35,886 Btu/day → × 365 = 13,098,563 Btu/yr = <strong>13.10 MMBtu per year</strong>.</p>
         <h3>Step 2 — Heat pump water heater</h3>
-        <p>13.10 MMBtu ÷ UEF 3.3 = 3.97 MMBtu = <strong>1,163 kWh</strong> per year. At $0.1817/kWh: <strong>$211 per year</strong>.</p>
+        <p>13.10 MMBtu ÷ UEF 3.3 = 3.97 MMBtu = <strong>1,163 kWh</strong> per year. At $0.1864/kWh: <strong>$217 per year</strong>.</p>
         <h3>Step 3 — Gas tank</h3>
         <p>13.10 MMBtu ÷ UEF 0.64 = 20.47 MMBtu = <strong>204.7 therms</strong> per year. At $2.512/therm: <strong>$514 per year</strong>.</p>
         <h3>Step 4 — Savings and payback</h3>
-        <p>Annual savings: 514 − 211 = <strong>$303 per year</strong>. Installed premium: 2,500 − 1,300 = $1,200. Simple payback: 1,200 ÷ 303 = <strong>3.96 years</strong> (about 2.3 years if you receive a $500 rebate).</p>
+        <p>Annual savings: 514 − 217 = <strong>$297 per year</strong>. Installed premium: 2,500 − 1,300 = $1,200. Simple payback: 1,200 ÷ 297 = <strong>4.04 years</strong> (about 2.4 years if you receive a $500 rebate).</p>
         <h3>Step 5 — Reference points</h3>
         <ul>
-          <li>An electric resistance tank (UEF 0.93) would use 4,128 kWh and cost <strong>$750 per year</strong> — the heat pump saves $539 a year against it.</li>
+          <li>An electric resistance tank (UEF 0.93) would use 4,128 kWh and cost <strong>$769 per year</strong> — the heat pump saves $553 a year against it.</li>
           <li>A gas tankless unit (UEF 0.95) would use 137.9 therms and cost <strong>$346 per year</strong>.</li>
-          <li><strong>Massachusetts</strong> (30.97¢/kWh; $31.72/Mcf = $3.06/therm): HPWH $360/yr vs gas tank $626/yr → saves $266/yr.</li>
-          <li><strong>Minnesota</strong> (17.37¢/kWh; $16.93/Mcf = $1.63/therm): HPWH $202/yr vs gas tank $334/yr → saves $132/yr.</li>
-          <li><strong>Texas</strong> (15.91¢/kWh; $39.03/Mcf = $3.76/therm): HPWH $185/yr vs gas tank $770/yr → saves $585/yr.</li>
+          <li><strong>Massachusetts</strong> (30.94¢/kWh; $31.72/Mcf = $3.06/therm): HPWH $360/yr vs gas tank $626/yr → saves $266/yr.</li>
+          <li><strong>Minnesota</strong> (15.80¢/kWh; $16.93/Mcf = $1.63/therm): HPWH $184/yr vs gas tank $334/yr → saves $150/yr.</li>
+          <li><strong>Texas</strong> (16.17¢/kWh; $39.03/Mcf = $3.76/therm): HPWH $188/yr vs gas tank $770/yr → saves $582/yr.</li>
         </ul>
       </div>
     </section>
 
     <section>
       <h2>Heat pump water heater vs gas tank — state-by-state snapshot</h2>
-      <p class="section-lead">Annual operating cost for the DOE reference use (<strong>64.3 gal/day, 67°F rise</strong>) using EIA September 2026 residential prices, a heat pump water heater at UEF 3.3, and a gas tank at UEF 0.64. Change any input in the calculator above.</p>
+      <p class="section-lead">Annual operating cost for the DOE reference use (<strong>64.3 gal/day, 67°F rise</strong>) using EIA October 2026 residential electricity prices and September 2026 natural gas prices, a heat pump water heater at UEF 3.3, and a gas tank at UEF 0.64. Change any input in the calculator above.</p>
       <div class="table-wrap">
         <table>
-          <caption>Estimated annual operating cost and savings by state (checked December 23, 2026)</caption>
+          <caption>Estimated annual operating cost and savings by state (checked December 24, 2026)</caption>
           <thead>
             <tr>
               <th scope="col">State</th>
@@ -413,58 +413,58 @@ Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ An
           </thead>
           <tbody>
 <!-- STATE_TABLE_WH_START -->
-<tr class="us-row"><td class="state">U.S. average</td><td class="num">18.17</td><td class="num">26.05</td><td class="num">$211</td><td class="num">$514</td><td class="num">$303</td></tr>
-<tr><td class="state">Alabama</td><td class="num">16.64</td><td class="num">26.27</td><td class="num">$194</td><td class="num">$518</td><td class="num">$325</td></tr>
-<tr><td class="state">Alaska</td><td class="num">28.00</td><td class="num">16.15</td><td class="num">$326</td><td class="num">$319</td><td class="num">−$7</td></tr>
-<tr><td class="state">Arizona</td><td class="num">14.92</td><td class="num">26.96</td><td class="num">$174</td><td class="num">$532</td><td class="num">$359</td></tr>
-<tr><td class="state">Arkansas</td><td class="num">14.54</td><td class="num">33.33</td><td class="num">$169</td><td class="num">$658</td><td class="num">$489</td></tr>
-<tr><td class="state">California</td><td class="num">30.86</td><td class="num">—</td><td class="num">$359</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Colorado</td><td class="num">17.88</td><td class="num">16.55</td><td class="num">$208</td><td class="num">$327</td><td class="num">$119</td></tr>
-<tr><td class="state">Connecticut</td><td class="num">27.09</td><td class="num">27.94</td><td class="num">$315</td><td class="num">$551</td><td class="num">$236</td></tr>
-<tr><td class="state">Delaware</td><td class="num">18.89</td><td class="num">36.42</td><td class="num">$220</td><td class="num">$719</td><td class="num">$499</td></tr>
-<tr><td class="state">District of Columbia</td><td class="num">25.82</td><td class="num">—</td><td class="num">$300</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Florida</td><td class="num">14.74</td><td class="num">—</td><td class="num">$171</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Georgia</td><td class="num">16.27</td><td class="num">44.56</td><td class="num">$189</td><td class="num">$879</td><td class="num">$690</td></tr>
-<tr><td class="state">Hawaii</td><td class="num">48.31</td><td class="num">75.90</td><td class="num">$562</td><td class="num">$1,498</td><td class="num">$936</td></tr>
-<tr><td class="state">Idaho</td><td class="num">14.39</td><td class="num">11.77</td><td class="num">$167</td><td class="num">$232</td><td class="num">$65</td></tr>
-<tr><td class="state">Illinois</td><td class="num">19.14</td><td class="num">21.58</td><td class="num">$223</td><td class="num">$426</td><td class="num">$203</td></tr>
-<tr><td class="state">Indiana</td><td class="num">17.05</td><td class="num">21.47</td><td class="num">$198</td><td class="num">$424</td><td class="num">$225</td></tr>
-<tr><td class="state">Iowa</td><td class="num">14.99</td><td class="num">21.51</td><td class="num">$174</td><td class="num">$425</td><td class="num">$250</td></tr>
-<tr><td class="state">Kansas</td><td class="num">15.83</td><td class="num">—</td><td class="num">$184</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Kentucky</td><td class="num">13.54</td><td class="num">35.12</td><td class="num">$158</td><td class="num">$693</td><td class="num">$536</td></tr>
-<tr><td class="state">Louisiana</td><td class="num">13.33</td><td class="num">—</td><td class="num">$155</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Maine</td><td class="num">31.29</td><td class="num">—</td><td class="num">$364</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Maryland</td><td class="num">21.54</td><td class="num">—</td><td class="num">$251</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Massachusetts</td><td class="num">30.97</td><td class="num">31.72</td><td class="num">$360</td><td class="num">$626</td><td class="num">$266</td></tr>
-<tr><td class="state">Michigan</td><td class="num">23.17</td><td class="num">17.16</td><td class="num">$270</td><td class="num">$339</td><td class="num">$69</td></tr>
-<tr><td class="state">Minnesota</td><td class="num">17.37</td><td class="num">16.93</td><td class="num">$202</td><td class="num">$334</td><td class="num">$132</td></tr>
-<tr><td class="state">Mississippi</td><td class="num">14.47</td><td class="num">35.40</td><td class="num">$168</td><td class="num">$699</td><td class="num">$530</td></tr>
-<tr><td class="state">Missouri</td><td class="num">16.01</td><td class="num">34.14</td><td class="num">$186</td><td class="num">$674</td><td class="num">$488</td></tr>
-<tr><td class="state">Montana</td><td class="num">15.69</td><td class="num">13.88</td><td class="num">$183</td><td class="num">$274</td><td class="num">$91</td></tr>
-<tr><td class="state">Nebraska</td><td class="num">13.87</td><td class="num">25.54</td><td class="num">$161</td><td class="num">$504</td><td class="num">$343</td></tr>
-<tr><td class="state">Nevada</td><td class="num">13.25</td><td class="num">15.73</td><td class="num">$154</td><td class="num">$310</td><td class="num">$156</td></tr>
-<tr><td class="state">New Hampshire</td><td class="num">29.17</td><td class="num">—</td><td class="num">$339</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">New Jersey</td><td class="num">24.64</td><td class="num">19.26</td><td class="num">$287</td><td class="num">$380</td><td class="num">$93</td></tr>
-<tr><td class="state">New Mexico</td><td class="num">16.96</td><td class="num">—</td><td class="num">$197</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">New York</td><td class="num">28.42</td><td class="num">28.70</td><td class="num">$331</td><td class="num">$566</td><td class="num">$236</td></tr>
-<tr><td class="state">North Carolina</td><td class="num">15.41</td><td class="num">—</td><td class="num">$179</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">North Dakota</td><td class="num">14.29</td><td class="num">27.02</td><td class="num">$166</td><td class="num">$533</td><td class="num">$367</td></tr>
-<tr><td class="state">Ohio</td><td class="num">19.09</td><td class="num">—</td><td class="num">$222</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Oklahoma</td><td class="num">15.22</td><td class="num">44.30</td><td class="num">$177</td><td class="num">$874</td><td class="num">$697</td></tr>
-<tr><td class="state">Oregon</td><td class="num">15.73</td><td class="num">20.54</td><td class="num">$183</td><td class="num">$405</td><td class="num">$222</td></tr>
-<tr><td class="state">Pennsylvania</td><td class="num">22.20</td><td class="num">26.42</td><td class="num">$258</td><td class="num">$521</td><td class="num">$263</td></tr>
-<tr><td class="state">Rhode Island</td><td class="num">29.93</td><td class="num">30.65</td><td class="num">$348</td><td class="num">$605</td><td class="num">$257</td></tr>
-<tr><td class="state">South Carolina</td><td class="num">16.50</td><td class="num">28.88</td><td class="num">$192</td><td class="num">$570</td><td class="num">$378</td></tr>
-<tr><td class="state">South Dakota</td><td class="num">16.31</td><td class="num">17.00</td><td class="num">$190</td><td class="num">$336</td><td class="num">$146</td></tr>
-<tr><td class="state">Tennessee</td><td class="num">13.29</td><td class="num">22.17</td><td class="num">$155</td><td class="num">$438</td><td class="num">$283</td></tr>
-<tr><td class="state">Texas</td><td class="num">15.91</td><td class="num">39.03</td><td class="num">$185</td><td class="num">$770</td><td class="num">$585</td></tr>
-<tr><td class="state">Utah</td><td class="num">13.41</td><td class="num">12.63</td><td class="num">$156</td><td class="num">$249</td><td class="num">$93</td></tr>
-<tr><td class="state">Vermont</td><td class="num">24.83</td><td class="num">32.37</td><td class="num">$289</td><td class="num">$639</td><td class="num">$350</td></tr>
-<tr><td class="state">Virginia</td><td class="num">17.74</td><td class="num">—</td><td class="num">$206</td><td class="num">—</td><td class="num">—</td></tr>
-<tr><td class="state">Washington</td><td class="num">15.00</td><td class="num">20.95</td><td class="num">$174</td><td class="num">$413</td><td class="num">$239</td></tr>
-<tr><td class="state">West Virginia</td><td class="num">16.23</td><td class="num">35.00</td><td class="num">$189</td><td class="num">$691</td><td class="num">$502</td></tr>
-<tr><td class="state">Wisconsin</td><td class="num">19.42</td><td class="num">17.00</td><td class="num">$226</td><td class="num">$336</td><td class="num">$110</td></tr>
-<tr><td class="state">Wyoming</td><td class="num">14.96</td><td class="num">—</td><td class="num">$174</td><td class="num">—</td><td class="num">—</td></tr>
+<tr class="us-row"><td class="state">U.S. average</td><td class="num">18.64</td><td class="num">26.05</td><td class="num">$217</td><td class="num">$514</td><td class="num">$297</td></tr>
+<tr><td class="state">Alabama</td><td class="num">16.80</td><td class="num">26.27</td><td class="num">$195</td><td class="num">$518</td><td class="num">$323</td></tr>
+<tr><td class="state">Alaska</td><td class="num">28.54</td><td class="num">16.15</td><td class="num">$332</td><td class="num">$319</td><td class="num">−$13</td></tr>
+<tr><td class="state">Arizona</td><td class="num">15.46</td><td class="num">26.96</td><td class="num">$180</td><td class="num">$532</td><td class="num">$352</td></tr>
+<tr><td class="state">Arkansas</td><td class="num">13.84</td><td class="num">33.33</td><td class="num">$161</td><td class="num">$658</td><td class="num">$497</td></tr>
+<tr><td class="state">California</td><td class="num">32.78</td><td class="num">—</td><td class="num">$381</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Colorado</td><td class="num">17.04</td><td class="num">16.55</td><td class="num">$198</td><td class="num">$327</td><td class="num">$128</td></tr>
+<tr><td class="state">Connecticut</td><td class="num">25.26</td><td class="num">27.94</td><td class="num">$294</td><td class="num">$551</td><td class="num">$258</td></tr>
+<tr><td class="state">Delaware</td><td class="num">19.90</td><td class="num">36.42</td><td class="num">$231</td><td class="num">$719</td><td class="num">$487</td></tr>
+<tr><td class="state">District of Columbia</td><td class="num">26.66</td><td class="num">—</td><td class="num">$310</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Florida</td><td class="num">15.38</td><td class="num">—</td><td class="num">$179</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Georgia</td><td class="num">15.11</td><td class="num">44.56</td><td class="num">$176</td><td class="num">$879</td><td class="num">$704</td></tr>
+<tr><td class="state">Hawaii</td><td class="num">49.68</td><td class="num">75.90</td><td class="num">$578</td><td class="num">$1,498</td><td class="num">$920</td></tr>
+<tr><td class="state">Idaho</td><td class="num">13.25</td><td class="num">11.77</td><td class="num">$154</td><td class="num">$232</td><td class="num">$78</td></tr>
+<tr><td class="state">Illinois</td><td class="num">19.95</td><td class="num">21.58</td><td class="num">$232</td><td class="num">$426</td><td class="num">$194</td></tr>
+<tr><td class="state">Indiana</td><td class="num">18.14</td><td class="num">21.47</td><td class="num">$211</td><td class="num">$424</td><td class="num">$213</td></tr>
+<tr><td class="state">Iowa</td><td class="num">14.45</td><td class="num">21.51</td><td class="num">$168</td><td class="num">$425</td><td class="num">$256</td></tr>
+<tr><td class="state">Kansas</td><td class="num">15.45</td><td class="num">—</td><td class="num">$180</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Kentucky</td><td class="num">14.17</td><td class="num">35.12</td><td class="num">$165</td><td class="num">$693</td><td class="num">$528</td></tr>
+<tr><td class="state">Louisiana</td><td class="num">13.50</td><td class="num">—</td><td class="num">$157</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Maine</td><td class="num">30.44</td><td class="num">—</td><td class="num">$354</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Maryland</td><td class="num">22.20</td><td class="num">—</td><td class="num">$258</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Massachusetts</td><td class="num">30.94</td><td class="num">31.72</td><td class="num">$360</td><td class="num">$626</td><td class="num">$266</td></tr>
+<tr><td class="state">Michigan</td><td class="num">22.84</td><td class="num">17.16</td><td class="num">$266</td><td class="num">$339</td><td class="num">$73</td></tr>
+<tr><td class="state">Minnesota</td><td class="num">15.80</td><td class="num">16.93</td><td class="num">$184</td><td class="num">$334</td><td class="num">$150</td></tr>
+<tr><td class="state">Mississippi</td><td class="num">15.34</td><td class="num">35.40</td><td class="num">$178</td><td class="num">$699</td><td class="num">$520</td></tr>
+<tr><td class="state">Missouri</td><td class="num">13.46</td><td class="num">34.14</td><td class="num">$157</td><td class="num">$674</td><td class="num">$517</td></tr>
+<tr><td class="state">Montana</td><td class="num">15.12</td><td class="num">13.88</td><td class="num">$176</td><td class="num">$274</td><td class="num">$98</td></tr>
+<tr><td class="state">Nebraska</td><td class="num">13.73</td><td class="num">25.54</td><td class="num">$160</td><td class="num">$504</td><td class="num">$344</td></tr>
+<tr><td class="state">Nevada</td><td class="num">13.77</td><td class="num">15.73</td><td class="num">$160</td><td class="num">$310</td><td class="num">$150</td></tr>
+<tr><td class="state">New Hampshire</td><td class="num">29.24</td><td class="num">—</td><td class="num">$340</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">New Jersey</td><td class="num">23.36</td><td class="num">19.26</td><td class="num">$272</td><td class="num">$380</td><td class="num">$108</td></tr>
+<tr><td class="state">New Mexico</td><td class="num">16.15</td><td class="num">—</td><td class="num">$188</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">New York</td><td class="num">28.59</td><td class="num">28.70</td><td class="num">$333</td><td class="num">$566</td><td class="num">$234</td></tr>
+<tr><td class="state">North Carolina</td><td class="num">16.77</td><td class="num">—</td><td class="num">$195</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">North Dakota</td><td class="num">13.42</td><td class="num">27.02</td><td class="num">$156</td><td class="num">$533</td><td class="num">$377</td></tr>
+<tr><td class="state">Ohio</td><td class="num">19.77</td><td class="num">—</td><td class="num">$230</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Oklahoma</td><td class="num">14.66</td><td class="num">44.30</td><td class="num">$171</td><td class="num">$874</td><td class="num">$704</td></tr>
+<tr><td class="state">Oregon</td><td class="num">16.37</td><td class="num">20.54</td><td class="num">$190</td><td class="num">$405</td><td class="num">$215</td></tr>
+<tr><td class="state">Pennsylvania</td><td class="num">22.14</td><td class="num">26.42</td><td class="num">$258</td><td class="num">$521</td><td class="num">$264</td></tr>
+<tr><td class="state">Rhode Island</td><td class="num">34.22</td><td class="num">30.65</td><td class="num">$398</td><td class="num">$605</td><td class="num">$207</td></tr>
+<tr><td class="state">South Carolina</td><td class="num">16.95</td><td class="num">28.88</td><td class="num">$197</td><td class="num">$570</td><td class="num">$373</td></tr>
+<tr><td class="state">South Dakota</td><td class="num">15.75</td><td class="num">17.00</td><td class="num">$183</td><td class="num">$336</td><td class="num">$152</td></tr>
+<tr><td class="state">Tennessee</td><td class="num">13.21</td><td class="num">22.17</td><td class="num">$154</td><td class="num">$438</td><td class="num">$284</td></tr>
+<tr><td class="state">Texas</td><td class="num">16.17</td><td class="num">39.03</td><td class="num">$188</td><td class="num">$770</td><td class="num">$582</td></tr>
+<tr><td class="state">Utah</td><td class="num">12.78</td><td class="num">12.63</td><td class="num">$149</td><td class="num">$249</td><td class="num">$101</td></tr>
+<tr><td class="state">Vermont</td><td class="num">25.77</td><td class="num">32.37</td><td class="num">$300</td><td class="num">$639</td><td class="num">$339</td></tr>
+<tr><td class="state">Virginia</td><td class="num">17.89</td><td class="num">—</td><td class="num">$208</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td class="state">Washington</td><td class="num">15.04</td><td class="num">20.95</td><td class="num">$175</td><td class="num">$413</td><td class="num">$239</td></tr>
+<tr><td class="state">West Virginia</td><td class="num">16.76</td><td class="num">35.00</td><td class="num">$195</td><td class="num">$691</td><td class="num">$496</td></tr>
+<tr><td class="state">Wisconsin</td><td class="num">18.94</td><td class="num">17.00</td><td class="num">$220</td><td class="num">$336</td><td class="num">$115</td></tr>
+<tr><td class="state">Wyoming</td><td class="num">15.75</td><td class="num">—</td><td class="num">$183</td><td class="num">—</td><td class="num">—</td></tr>
 <!-- STATE_TABLE_WH_END -->
           </tbody>
         </table>
@@ -501,7 +501,7 @@ Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ An
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>Electricity:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — <strong>September 2026</strong> data, released <strong>November 24, 2026</strong> (next release December 23, 2026). U.S. residential average 18.17 ¢/kWh. Checked December 23, 2026.</li>
+          <li><strong>Electricity:</strong> U.S. EIA, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — <strong>October 2026</strong> data, released <strong>December 22, 2026</strong> (next release January 25, 2027). U.S. residential average 18.64 ¢/kWh. Checked December 24, 2026.</li>
           <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — <strong>September 2026</strong> data, released <strong>November 30, 2026</strong> (next release December 31, 2026). U.S. average $26.05/Mcf. <a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a>: 1 Mcf = 10.37 therms (1,037 Btu/cf 2025 average; September 2026: 1,033 Btu/cf).</li>
           <li><strong>UEF test method:</strong> <a href="https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430/subpart-B/appendix-Appendix%20E%20to%20Subpart%20B%20of%20Part%20430" rel="noopener">10 CFR Part 430, Subpart B, Appendix E — Uniform Test Method for Measuring the Energy Consumption of Water Heaters</a> (nominal 67°F rise, 58°F inlet, 125°F outlet; draw patterns 10/38/55/84 gal/day).</li>
           <li><strong>Efficiency criteria:</strong> <a href="https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria" rel="noopener">ENERGY STAR — Water Heater Key Product Criteria</a> (integrated HPWH UEF ≥ 3.30; 120 V and split-system ≥ 2.20; gas storage ≥ 0.81/0.86; gas tankless ≥ 0.95); <a href="https://www.energystar.gov/products/ask-the-experts/what-uniform-energy-factor-and-why-does-it-matter" rel="noopener">ENERGY STAR — What is Uniform Energy Factor?</a> (HPWH UEF 3.3–4.1; traditional water heaters 0.63–0.95).</li>
@@ -517,7 +517,7 @@ Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ An
       <div class="faq">
         <details open>
           <summary>Does a heat pump water heater really cost less to run than a gas tank?</summary>
-          <p>At U.S. average September 2026 prices (18.17¢/kWh and $26.05/Mcf, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $211 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year — a saving of about $303 a year. A heat pump water heater usually beats a basic gas tank in most states, but the margin shrinks where natural gas is cheap and electricity is expensive, and it depends on the UEF of the specific models being compared.</p>
+          <p>At U.S. average EIA prices (18.64¢/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026, about $2.51/therm), a heat pump water heater with UEF 3.3 costs about $217 a year for the DOE reference use of 64.3 gallons a day, while a gas tank with UEF 0.64 costs about $514 a year — a saving of about $297 a year. A heat pump water heater usually beats a basic gas tank in most states, but the margin shrinks where natural gas is cheap and electricity is expensive, and it depends on the UEF of the specific models being compared.</p>
         </details>
         <details>
           <summary>What is UEF, and why can a heat pump water heater be over 3.0?</summary>
@@ -525,7 +525,7 @@ Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ An
         </details>
         <details>
           <summary>How is the payback period calculated, and what does it leave out?</summary>
-          <p>Simple payback = (heat pump water heater installed cost − gas tank installed cost − rebates or incentives) ÷ annual operating savings. With the calculator defaults ($2,500 installed for the heat pump unit versus $1,300 for the gas tank, and about $303 a year saved at U.S. average prices), payback is about 4.0 years, or about 2.3 years with a $500 rebate. It leaves out maintenance, inflation in fuel prices, cold-garage performance, and any space-heating or cooling side effects. Federal Section 25C tax credits ended December 31, 2025; state and utility rebates vary, so verify them with official sources.</p>
+          <p>Simple payback = (heat pump water heater installed cost − gas tank installed cost − rebates or incentives) ÷ annual operating savings. With the calculator defaults ($2,500 installed for the heat pump unit versus $1,300 for the gas tank, and about $297 a year saved at U.S. average prices), payback is about 4.0 years, or about 2.4 years with a $500 rebate. It leaves out maintenance, inflation in fuel prices, cold-garage performance, and any space-heating or cooling side effects. Federal Section 25C tax credits ended December 31, 2025; state and utility rebates vary, so verify them with official sources.</p>
         </details>
         <details>
           <summary>Will a heat pump water heater work in a cold climate or garage?</summary>
@@ -554,7 +554,7 @@ Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ An
     </section>
       <p class="table-note">Planning to put it in a garage or unheated basement? See how much a cold space changes the cost in the <a href="heat-pump-water-heater-cold-garage-cost.html">cold garage HPWH calculator</a>, or estimate <a href="thermostat-1-degree-savings-calculator.html">what a 1°F thermostat setback saves</a>.</p>
 
-    <p class="updated">Last updated: December 23, 2026. Prices are historical averages and change monthly or weekly — re-check before buying. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 24, 2026. Prices are historical averages and change monthly or weekly — re-check before buying. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -588,7 +588,7 @@ Simple payback (years)    = (HPWH installed − gas installed − rebates) ÷ An
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

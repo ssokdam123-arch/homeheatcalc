@@ -34,7 +34,7 @@
         "name": "HomeHeatCalc",
         "url": "https://homeheatcalc.com/"
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "Organization",
@@ -45,9 +45,9 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, September 2026)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
-      "url": "https://homeheatcalc.com/data/prices-2026-09.json",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -64,7 +64,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -76,7 +76,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "https://homeheatcalc.com/data/prices-2026-09.json"
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
         }
       ]
     },
@@ -88,7 +88,7 @@
           "name": "Where do the fuel prices on HomeHeatCalc come from?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A and the Natural Gas Monthly average residential price, both for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 14, 2026. Every calculator page shows the data period, release date, and source link."
+            "text": "Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A for October 2026 electricity and the Natural Gas Monthly average residential price for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 14, 2026. Every calculator page shows the data period, release date, and source link."
           }
         },
         {
@@ -108,7 +108,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     }
   ]
 }
@@ -145,9 +145,9 @@
     <span class="eyebrow">Independent · Data-backed · No sign-up</span>
     <h1>What does heating your home really cost? Run the numbers in 10 seconds.</h1>
     <div class="answer-box" aria-label="Quick answer">
-      <p><strong>Quick answer:</strong> At U.S. average September 2026 EIA prices (18.17¢/kWh, $26.05/Mcf), a seasonal-COP 2.6 heat pump costs about $819 a year against $1,256 for an 80% AFUE gas furnace for 40 MMBtu of heat, and a UEF 3.3 heat pump water heater costs about $211 against $514 for a UEF 0.64 gas tank.</p>
+      <p><strong>Quick answer:</strong> At U.S. average EIA prices (18.64¢/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026), a seasonal-COP 2.6 heat pump costs about $840 a year against $1,256 for an 80% AFUE gas furnace for 40 MMBtu of heat, and a UEF 3.3 heat pump water heater costs about $217 against $514 for a UEF 0.64 gas tank.</p>
       <p>Every calculator loads state-level EIA prices, shows its formula, and states when it was last checked.</p>
-      <p class="answer-note">Based on EIA September 2026 residential averages and a 40 MMBtu heating load. Last checked December 23, 2026. Every calculator shows its inputs, sources, and last-checked date.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages, September 2026 natural gas averages, and a 40 MMBtu heating load. Last checked December 24, 2026. Every calculator shows its inputs, sources, and last-checked date.</p>
     </div>
     <p class="lead">Three free calculators built on official U.S. EIA fuel prices and DOE test methods: compare a heat pump with a gas furnace, size a tankless water heater for winter groundwater, and see whether a heat pump water heater pays back against a gas tank.</p>
     <div class="hero-actions">
@@ -168,7 +168,7 @@
         <article class="card">
           <span class="tag">Heating</span>
           <h3>Heat Pump vs Gas Furnace Operating Cost Calculator</h3>
-          <p class="card-stat">$437<small> / yr saved at U.S. average prices*</small></p>
+          <p class="card-stat">$416<small> / yr saved at U.S. average prices*</small></p>
           <p>Enter your state, annual heating load, heat pump COP, and furnace AFUE. See annual cost for both systems, the break-even COP, and how propane and heating oil compare.</p>
           <a class="card-link" href="heat-pump-vs-gas-furnace.html">Open the calculator</a>
         </article>
@@ -182,12 +182,12 @@
         <article class="card">
           <span class="tag">Water heating</span>
           <h3>Heat Pump Water Heater vs Gas Tank Cost Calculator</h3>
-          <p class="card-stat">3.96 yrs<small> simple payback at U.S. average prices*</small></p>
+          <p class="card-stat">4.04 yrs<small> simple payback at U.S. average prices*</small></p>
           <p>Compare operating cost using the UEF rating on each yellow EnergyGuide label, then add installed costs and rebates to estimate a simple payback period.</p>
           <a class="card-link" href="heat-pump-water-heater-cost.html">Open the calculator</a>
         </article>
       </div>
-      <p class="table-note">*Illustrative example using default inputs on each calculator: 40 MMBtu delivered heat, seasonal COP 2.6 vs 80% AFUE furnace, U.S. average September 2026 prices; Minnesota groundwater preset 35°F, 3.5 GPM total; 64.3 gal/day, 67°F rise, HPWH UEF 3.3 vs gas tank UEF 0.64, installed costs $2,500 vs $1,300. Your numbers will differ.</p>
+      <p class="table-note">*Illustrative example using default inputs on each calculator: 40 MMBtu delivered heat, seasonal COP 2.6 vs 80% AFUE furnace, U.S. average prices (October 2026 electricity; September 2026 natural gas); Minnesota groundwater preset 35°F, 3.5 GPM total; 64.3 gal/day, 67°F rise, HPWH UEF 3.3 vs gas tank UEF 0.64, installed costs $2,500 vs $1,300. Your numbers will differ.</p>
     </section>
 
     <section>
@@ -197,15 +197,15 @@
         <article class="card">
           <span class="tag">Massachusetts</span>
           <h3>Heat Pump vs Gas Furnace Cost in Massachusetts</h3>
-          <p class="card-stat">$133<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
-          <p>EIA September 2026 Massachusetts prices preloaded (30.97¢/kWh, $31.72/Mcf), with the cold-climate break-even COP and propane/oil comparisons.</p>
+          <p class="card-stat">$134<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
+          <p>EIA prices preloaded (October 2026 electricity 30.94¢/kWh, September 2026 natural gas $31.72/Mcf), with the cold-climate break-even COP and propane/oil comparisons.</p>
           <a class="card-link" href="heat-pump-vs-gas-furnace-massachusetts.html">Open the Massachusetts guide</a>
         </article>
         <article class="card">
           <span class="tag">New York</span>
           <h3>Heat Pump vs Gas Furnace Cost in New York</h3>
-          <p class="card-stat">$102<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
-          <p>EIA September 2026 New York prices preloaded (28.42¢/kWh, $28.70/Mcf), with a break-even COP walkthrough and nearby-state table.</p>
+          <p class="card-stat">$95<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
+          <p>EIA prices preloaded (October 2026 electricity 28.59¢/kWh, September 2026 natural gas $28.70/Mcf), with a break-even COP walkthrough and nearby-state table.</p>
           <a class="card-link" href="heat-pump-vs-gas-furnace-new-york.html">Open the New York guide</a>
         </article>
         <article class="card">
@@ -218,15 +218,15 @@
         <article class="card">
           <span class="tag">Minnesota</span>
           <h3>Heat Pump vs Gas Furnace Cost in Minnesota</h3>
-          <p class="card-stat">$33<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
-          <p>EIA September 2026 Minnesota prices preloaded (17.37¢/kWh, $16.93/Mcf), with the zone 6A/7 cold-climate checklist and backup-heat math.</p>
+          <p class="card-stat">$104<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
+          <p>EIA prices preloaded (October 2026 electricity 15.80¢/kWh, September 2026 natural gas $16.93/Mcf), with the zone 6A/7 cold-climate checklist and backup-heat math.</p>
           <a class="card-link" href="heat-pump-vs-gas-furnace-minnesota.html">Open the Minnesota guide</a>
         </article>
         <article class="card">
           <span class="tag">Illinois</span>
           <h3>Heat Pump vs Gas Furnace Cost in Illinois</h3>
-          <p class="card-stat">$178<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
-          <p>EIA September 2026 Illinois prices preloaded (19.14¢/kWh, $21.58/Mcf), with the 5A/4A climate split and a 95% furnace comparison.</p>
+          <p class="card-stat">$141<small> / yr saved by a COP 2.6 heat pump vs an 80% AFUE furnace*</small></p>
+          <p>EIA prices preloaded (October 2026 electricity 19.95¢/kWh, September 2026 natural gas $21.58/Mcf), with the 5A/4A climate split and a 95% furnace comparison.</p>
           <a class="card-link" href="heat-pump-vs-gas-furnace-illinois.html">Open the Illinois guide</a>
         </article>
         <article class="card">
@@ -237,7 +237,7 @@
           <a class="card-link" href="tankless-water-heater-sizing-california.html">Open the California guide</a>
         </article>
       </div>
-      <p class="table-note">*State figures use 40 MMBtu delivered heat, seasonal COP 2.6, and an 80% AFUE gas furnace at EIA September 2026 prices; the Texas and California figures use 3.5 GPM (one 2.0 GPM shower + one 1.5 GPM kitchen faucet), 57°F and 47°F groundwater, and 93% gas efficiency.</p>
+      <p class="table-note">*State figures use 40 MMBtu delivered heat, seasonal COP 2.6, and an 80% AFUE gas furnace at EIA prices (October 2026 electricity; September 2026 natural gas); the Texas and California figures use 3.5 GPM (one 2.0 GPM shower + one 1.5 GPM kitchen faucet), 57°F and 47°F groundwater, and 93% gas efficiency.</p>
     </section>
 
     <section>
@@ -247,7 +247,7 @@
         <article class="card">
           <span class="tag">Water heating</span>
           <h3>Heat Pump Water Heater in a Cold Garage</h3>
-          <p class="card-stat">$251<small> / yr at 45°F garage air vs $211 nameplate estimate*</small></p>
+          <p class="card-stat">$257<small> / yr at 45°F garage air vs $217 nameplate estimate*</small></p>
           <p>Below about 45°F most heat pump water heaters switch to resistance heat and the cost jumps. Estimate the real cost by air temperature and state.</p>
           <a class="card-link" href="heat-pump-water-heater-cold-garage-cost.html">Open the calculator</a>
         </article>
@@ -266,15 +266,15 @@
           <a class="card-link" href="groundwater-temperature-by-state-water-heater.html">Open the state table</a>
         </article>
       </div>
-      <p class="table-note">*U.S. average September 2026 prices, 64.3 gal/day and rated UEF 3.3 at 45°F garage air (estimate); 40 MMBtu, 80% AFUE gas furnace; two 2.0 GPM showers at the state's colder-end groundwater preset. Your numbers will differ.</p>
+      <p class="table-note">*U.S. average October 2026 electricity prices and September 2026 natural gas prices, 64.3 gal/day and rated UEF 3.3 at 45°F garage air (estimate); 40 MMBtu, 80% AFUE gas furnace; two 2.0 GPM showers at the state's colder-end groundwater preset. Your numbers will differ.</p>
     </section>
 
     <section>
       <h2>Latest U.S. average fuel prices used on this site</h2>
-      <p class="section-lead">Every price below is a published EIA average with its own period and release date. We checked all four on <strong>December 23, 2026</strong> and will refresh them after the next EIA releases (December 23 for electricity and heating fuels; December 31 for natural gas).</p>
+      <p class="section-lead">Every price below is a published EIA average with its own period and release date. We checked all four on <strong>December 24, 2026</strong> and will refresh them after the next EIA releases (January 25, 2027 for electricity; December 23, 2026 for heating fuels; December 31, 2026 for natural gas).</p>
       <div class="table-wrap">
         <table>
-          <caption>U.S. residential average prices — snapshot checked December 23, 2026</caption>
+          <caption>U.S. residential average prices — snapshot checked December 24, 2026</caption>
           <thead>
             <tr>
               <th scope="col">Fuel</th>
@@ -287,9 +287,9 @@
           <tbody>
             <tr>
               <td>Electricity (residential)</td>
-              <td class="num">18.17 ¢/kWh</td>
-              <td>September 2026</td>
-              <td>Nov 24, 2026</td>
+              <td class="num">18.64 ¢/kWh</td>
+              <td>October 2026</td>
+              <td>Dec 22, 2026</td>
               <td><a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">EIA Electric Power Monthly, Table 5.6.A</a></td>
             </tr>
             <tr>
@@ -343,7 +343,7 @@
       <div class="faq">
         <details open>
           <summary>Where do the fuel prices on HomeHeatCalc come from?</summary>
-          <p>Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A and the Natural Gas Monthly average residential price, both for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 14, 2026. Every calculator page shows the data period, release date, and source link.</p>
+          <p>Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A for October 2026 electricity and the Natural Gas Monthly average residential price for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 14, 2026. Every calculator page shows the data period, release date, and source link.</p>
         </details>
         <details>
           <summary>Are the calculators free to use?</summary>
@@ -389,7 +389,7 @@
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 23, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>
