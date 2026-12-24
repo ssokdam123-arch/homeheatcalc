@@ -58,7 +58,7 @@ li { margin-bottom: .35em; }
 nav.primary { display: flex; gap: 2px; flex-wrap: wrap; margin-left: auto; }
 nav.primary a { padding: 8px 11px; border-radius: 9px; color: var(--ink); text-decoration: none; font-size: .9rem; font-weight: 600; white-space: nowrap; display: inline-flex; align-items: center; min-height: 40px; }
 nav.primary a:hover { background: var(--surface-2); }
-nav.primary a[aria-current="page"] { background: #e1eff2; color: var(--brand-ink); }
+nav.primary a[aria-current] { background: #e1eff2; color: var(--brand-ink); }
 
 /* Hero (home) */
 .hero { background: linear-gradient(155deg, #0a3a47 0%, #0b5d6b 55%, #0f7180 100%); color: #fff; padding: 46px 0 42px; }
