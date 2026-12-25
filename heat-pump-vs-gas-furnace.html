@@ -59,7 +59,7 @@
       "description": "Compares annual operating cost of a heat pump and a gas furnace using EIA state residential fuel prices, seasonal COP, and furnace AFUE.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -85,7 +85,7 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
       "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
@@ -104,7 +104,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -144,7 +144,7 @@
           "name": "What AFUE does a gas furnace need to have?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 24, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90–98% AFUE."
+            "text": "Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 25, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90–98% AFUE."
           }
         },
         {
@@ -156,7 +156,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     }
   ]
 }
@@ -196,7 +196,7 @@
     <div class="answer-box" aria-label="Quick answer">
       <p><strong>Quick answer:</strong> At U.S. average EIA prices (18.64 cents/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026, about $2.51/therm), a heat pump with a seasonal COP of 2.6 costs about $840 a year for 40 MMBtu of delivered heat, while an 80% AFUE gas furnace costs about $1,256, a saving of about $416 a year.</p>
       <p>At those prices the heat pump stays cheaper whenever its seasonal COP is above 1.74 (with a 95% AFUE furnace, above 2.07), and the answer flips if your electricity price rises well above the U.S. average.</p>
-      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 25, 2026. Edit the inputs in the calculator below.</p>
     </div>
     <p class="lead">Enter your state, your annual heating load, and the efficiency of each system. The calculator converts both options to dollars per year using EIA residential prices for electricity (October 2026) and natural gas (September 2026) and shows the break-even COP where the two tie.</p>
   </div>
@@ -204,7 +204,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026) and natural gas September 2026 (released Nov 30, 2026). Last checked December 24, 2026.</p>
+    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026) and natural gas September 2026 (released Nov 30, 2026). Last checked December 25, 2026.</p>
 
     <section aria-label="Operating cost calculator">
       <div class="calc">
@@ -315,12 +315,12 @@
                 <tbody>
                   <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$840</td></tr>
                   <tr><td>Gas furnace (<span id="hpOtherAfue1">80</span>% AFUE)</td><td class="num" id="hpOtherGasQty">500 therms</td><td class="num" id="hpOtherGasCost">$1,256</td></tr>
-                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$1,535</td></tr>
-                  <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">361 gal</td><td class="num" id="hpOtherOilCost">$1,743</td></tr>
+                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$1,541</td></tr>
+                  <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">361 gal</td><td class="num" id="hpOtherOilCost">$1,717</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="field-note" id="hpOtherNote" style="margin-top:8px;">Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 14, 2026 where published.</p>
+            <p class="field-note" id="hpOtherNote" style="margin-top:8px;">Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 21, 2026 where published.</p>
             <div class="note-box">
               <p><strong>What's not included</strong>Equipment and installation cost, maintenance, duct work, auxiliary/backup heat, thermostat behavior, and rebates or tax credits. Results are planning estimates, not a quote or professional advice.</p>
             </div>
@@ -384,7 +384,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <p class="section-lead">Annual operating cost for <strong>40 MMBtu of delivered heat</strong> using EIA October 2026 residential electricity prices and September 2026 natural gas prices, a heat pump seasonal COP of 2.6, and an 80% AFUE gas furnace. Use the calculator above to change demand, COP, AFUE, or prices.</p>
       <div class="table-wrap">
         <table>
-          <caption>Estimated annual operating cost by state (checked December 24, 2026)</caption>
+          <caption>Estimated annual operating cost by state (checked December 25, 2026)</caption>
           <thead>
             <tr>
               <th scope="col">State</th>
@@ -481,17 +481,17 @@ Cost per MMBtu  = Annual cost ÷ Demand
           </tbody>
         </table>
       </div>
-      <p class="table-note">HSPF2 is measured in a Region IV climate under DOE Appendix M1. Convert to seasonal COP by dividing by 3.412. AFUE is the ratio of useful heat output to fuel energy input over a heating season (DOE 10 CFR 430 Appendix N). The 95% furnace standard comes from DOE's December 18, 2023 final rule (88 FR 87502); DOE opened a reconsideration in 2026 after a petition to delay the compliance date (91 FR 22477) and a Supreme Court remand to the D.C. Circuit (June 8, 2026), but as of December 24, 2026 the 95% level remained in 10 CFR 430.32(e).</p>
+      <p class="table-note">HSPF2 is measured in a Region IV climate under DOE Appendix M1. Convert to seasonal COP by dividing by 3.412. AFUE is the ratio of useful heat output to fuel energy input over a heating season (DOE 10 CFR 430 Appendix N). The 95% furnace standard comes from DOE's December 18, 2023 final rule (88 FR 87502); DOE opened a reconsideration in 2026 after a petition to delay the compliance date (91 FR 22477) and a Supreme Court remand to the D.C. Circuit (June 8, 2026), but as of December 25, 2026 the 95% level remained in 10 CFR 430.32(e).</p>
     </section>
 
     <section>
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). U.S. residential average 18.64 ¢/kWh. Checked December 24, 2026.</li>
+          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). U.S. residential average 18.64 ¢/kWh. Checked December 25, 2026.</li>
           <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — data for <strong>September 2026</strong>, released <strong>November 30, 2026</strong> (next release December 31, 2026). U.S. average $26.05/Mcf. State values where published; “—” where EIA reports NA.</li>
           <li><strong>Gas heat content:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_epg0_vgth_btucf_a.htm" rel="noopener">Heat Content of Natural Gas Delivered to Consumers</a> — 1,037 Btu/cf annual 2025; 1,033 Btu/cf September 2026; <a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a> gives 1 Mcf = 10.37 therms.</li>
-          <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 14, 2026</strong>, released <strong>December 16, 2026</strong> (next release December 23, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. U.S. averages: propane $2.808/gal, heating oil $4.828/gal, excluding taxes.</li>
+          <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 21, 2026</strong>, released <strong>December 23, 2026</strong> (next release December 30, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. U.S. averages: propane $2.818/gal, heating oil $4.756/gal, excluding taxes.</li>
           <li><strong>Btu conversion factors:</strong> U.S. EIA, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412 Btu; 1 therm = 100,000 Btu; propane 91,452 Btu/gal; heating oil 138,500 Btu/gal).</li>
           <li><strong>Heating demand context:</strong> U.S. EIA, <a href="https://www.eia.gov/consumption/residential/data/2020/state/pdf/ce3.1.st.pdf" rel="noopener">2020 Residential Energy Consumption Survey (RECS), Table CE3.1</a> — 34.4 MMBtu average site energy for space heating per U.S. household that heats.</li>
           <li><strong>Furnace standard:</strong> DOE, <a href="https://www.energy.gov/cmei/buildings/consumer-furnaces" rel="noopener">Consumer Furnaces</a>; <a href="https://www.federalregister.gov/documents/2023/12/18/2023-25514/energy-conservation-program-energy-conservation-standards-for-consumer-furnaces" rel="noopener">88 FR 87502 (Dec 18, 2023)</a>; 10 CFR 430.32(e).</li>
@@ -513,7 +513,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
         </details>
         <details>
           <summary>What AFUE does a gas furnace need to have?</summary>
-          <p>Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 24, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90–98% AFUE.</p>
+          <p>Under federal rules (10 CFR 430.32), non-weatherized gas furnaces manufactured from November 19, 2015 through December 17, 2028 must be at least 80% AFUE. Furnaces manufactured on or after December 18, 2028 must reach 95% AFUE, which in practice means condensing technology. Gas and propane groups petitioned DOE in February 2026 to delay the rule to 2030 (notice at 91 FR 22477, April 27, 2026); the Supreme Court sent the case back to the D.C. Circuit on June 8, 2026 and DOE says it is reconsidering the standard, but as of December 25, 2026 the 95% level for 2028-and-later furnaces remained in the eCFR (10 CFR 430.32(e)). Typical condensing furnaces sold today are rated 90–98% AFUE.</p>
         </details>
         <details>
           <summary>Does this calculator include installation, maintenance, or rebates?</summary>
@@ -537,12 +537,19 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <p>Work out the GPM, temperature rise, and BTU/h you need from your winter groundwater temperature.</p>
           <a class="card-link" href="tankless-water-heater-sizing.html">Open the calculator</a>
         </article>
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Dual-Fuel Heat Pump Switchover Temperature Calculator</h3>
+          <p>Find the outdoor temperature where a heat pump and a gas, propane, or oil furnace cost the same per MMBtu — the break-even COP turned into °F.</p>
+          <a class="card-link" href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Open the calculator</a>
+        </article>
       </div>
       <p class="table-note">State guides with prices preloaded: <a href="heat-pump-vs-gas-furnace-massachusetts.html">Massachusetts heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-new-york.html">New York heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-minnesota.html">Minnesota heat pump vs gas furnace</a> · <a href="heat-pump-vs-gas-furnace-illinois.html">Illinois heat pump vs gas furnace</a> · <a href="tankless-water-heater-sizing-texas.html">Texas tankless water heater sizing</a> · <a href="tankless-water-heater-sizing-california.html">California tankless water heater sizing</a>.</p>
     </section>
       <p class="table-note">After you size the system, see <a href="thermostat-1-degree-savings-calculator.html">how much a 1°F thermostat setback saves</a> on the bill.</p>
+      <p class="table-note">Running a dual-fuel system? See <a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">the dual-fuel switchover temperature calculator</a> for the outdoor temperature where a heat pump and a gas, propane, or oil furnace cost the same per MMBtu.</p>
 
-    <p class="updated">Last updated: December 24, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 25, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -562,6 +569,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
           <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
           <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Dual-Fuel Switchover Temp</a></li>
           <li><a href="/">All calculators</a></li>
         </ul>
       </div>
@@ -576,7 +584,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 25, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

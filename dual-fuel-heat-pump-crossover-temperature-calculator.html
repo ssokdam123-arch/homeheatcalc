@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dual-Fuel Heat Pump Switchover Temperature Calculator (2026)</title>
+<meta name="description" content="Find the outdoor temperature where a heat pump costs more than a gas, propane, or oil furnace, using EIA state prices and your unit's COP curve.">
+<link rel="canonical" href="https://homeheatcalc.com/dual-fuel-heat-pump-crossover-temperature-calculator.html">
+<meta name="theme-color" content="#0b5d6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d6b'/%3E%3Cpath d='M32 11c6 9 13 15 13 24a13 13 0 0 1-26 0c0-5 2-8 6-12 1 4 3 6 6 8 0-8 0-14 1-20z' fill='%23ffd08a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeHeatCalc">
+<meta property="og:title" content="Dual-Fuel Heat Pump Switchover Temperature Calculator">
+<meta property="og:description" content="Economic switchover temperature between a heat pump and a gas, propane, or oil furnace, using EIA state prices and your heat pump's COP curve.">
+<meta property="og:url" content="https://homeheatcalc.com/dual-fuel-heat-pump-crossover-temperature-calculator.html">
+<meta property="og:image" content="https://homeheatcalc.com/assets/og-homeheatcalc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dual-Fuel Heat Pump Switchover Temperature Calculator — HomeHeatCalc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://homeheatcalc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Heat Pump vs Gas Furnace",
+          "item": "https://homeheatcalc.com/heat-pump-vs-gas-furnace.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dual-Fuel Switchover Temperature",
+          "item": "https://homeheatcalc.com/dual-fuel-heat-pump-crossover-temperature-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "name": "Dual-Fuel Heat Pump Switchover Temperature Calculator",
+      "url": "https://homeheatcalc.com/dual-fuel-heat-pump-crossover-temperature-calculator.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculates the break-even COP and outdoor switchover (crossover) temperature between a heat pump and a gas, propane, or heating oil furnace using EIA state prices, a user-editable COP-versus-temperature curve, and furnace AFUE.",
+      "softwareVersion": "2026.12",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "publisher": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://homeheatcalc.com/dual-fuel-heat-pump-crossover-temperature-calculator.html"
+      },
+      "featureList": [
+        "Break-even COP and economic switchover temperature",
+        "Natural gas, propane, or heating oil backup furnace",
+        "User-editable heat pump COP at 47°F and 5°F",
+        "Cost per MMBtu at 47, 32, 17, and 5°F",
+        "State EIA price presets and shareable calculation URL"
+      ],
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/",
+        "https://www.eia.gov/tools/faqs/faq.php?id=45",
+        "https://neep.org/heating-electrification/ccashp-specification-product-list"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
+      "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
+      "url": "https://homeheatcalc.com/data/prices-2026-10.json",
+      "creator": {
+        "@type": "Organization",
+        "name": "HomeHeatCalc",
+        "url": "https://homeheatcalc.com/"
+      },
+      "isBasedOn": [
+        "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+        "https://www.eia.gov/dnav/ng/hist/n3010us3M.htm",
+        "https://www.eia.gov/petroleum/heatingoilpropane/"
+      ],
+      "license": "https://www.eia.gov/about/copyrights_reuse.php",
+      "temporalCoverage": "2026-09/2026-12",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "United States"
+      },
+      "dateModified": "2026-12-25",
+      "variableMeasured": [
+        "Residential electricity price (cents/kWh)",
+        "Residential natural gas price ($/Mcf)",
+        "Residential propane price ($/gal)",
+        "Residential heating oil price ($/gal)",
+        "Winter-leaning groundwater temperature (degrees F)"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://homeheatcalc.com/data/prices-2026-10.json"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate the dual-fuel switchover temperature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Convert the backup fuel to dollars per MMBtu of delivered heat: for natural gas, price per Mcf ÷ 10.37 therms per Mcf × 10 therms per MMBtu ÷ (AFUE ÷ 100); for propane or heating oil, price per gallon × 1,000,000 ÷ Btu per gallon ÷ (AFUE ÷ 100). Then divide the heat pump's electricity cost per MMBtu by that number: break-even COP = electricity $/kWh × 293.07 ÷ backup $/MMBtu. At U.S. average prices (18.64¢/kWh, $26.05/Mcf, 80% AFUE) the furnace costs $31.40 per MMBtu and the break-even COP is 1.74; on the example COP curve (3.68 at 47°F, 2.00 at 5°F) the heat pump stays cheaper down to 5°F. At Massachusetts prices (30.94¢/kWh, $31.72/Mcf) the break-even COP is 2.37 and the economic switchover is about 14°F. Enter your own prices in the calculator to get your temperature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the economic switchover the same as the heat pump balance point?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The economic switchover is where the cost per MMBtu of delivered heat ties; it depends only on fuel prices and the COP curve. The thermal balance point is where the heat pump's capacity at the outdoor temperature equals your home's heat loss. A dual-fuel system should not switch over below the temperature where the heat pump can still carry the load without auxiliary resistance heat, so use the warmer of the two temperatures. Look up heating capacity at 47°F, 17°F and 5°F on the unit's AHRI certificate or the NEEP cold-climate air-source heat pump product list, and compare it with a Manual J load calculation from your contractor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I get COP at 47°F and 5°F for my heat pump?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From your model's expanded performance table in the manufacturer's engineering submittal, the AHRI certificate, or the NEEP cold-climate air-source heat pump (ccASHP) product list, which reports capacity and COP at 47°F, 17°F and 5°F. The default curve is one published example, not a recommendation: the Bosch Climate 5000 18K multi-zone submittal for model BMS500-AAM018-1CSXRC lists COP 3.68 at 47°F and 2.00 at 5°F (mixed ducted configuration). For a rough cross-check, seasonal COP is about HSPF2 ÷ 3.412: the federal minimum is 7.5 HSPF2 (COP 2.20), and ENERGY STAR cold-climate ducted units need at least 8.1 HSPF2 plus a COP of at least 1.75 at 5°F. This calculator draws a straight line between your two points — compare its 17°F and 32°F rows with the manufacturer's table to see how well that fits your unit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do many homes still switch over to gas at 40°F?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Older single-stage heat pumps lost much of their capacity and efficiency by 40°F, so a 40°F cutover was once good advice. With today's EIA prices and the example cold-climate curve, the economic switchover is about 14°F in Massachusetts, 12°F in Minnesota, 11°F in Illinois, 16°F in New York and 36°F in Michigan, and 5°F or below in 20 of the 38 states where EIA publishes a residential natural gas price. A higher switchover can still make sense for comfort, for avoiding defrost and cold-start recovery, for time-of-use electricity rates, or when the unit's capacity at 5°F is below your home's design load — but as a cost per MMBtu it usually leaves savings on the table."
+          }
+        }
+      ],
+      "dateModified": "2026-12-25"
+    }
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9019975975881056" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QXSB87JF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QXSB87JF2');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="HomeHeatCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.3 3.6 5 6 5 9.6a5 5 0 0 1-10 0c0-2 .8-3.2 2.3-4.7.5 1.5 1.1 2.3 2.2 3 0-3 0-5.2.5-7.9z" fill="#ffd08a"/></svg></span>
+      <span>HomeHeatCalc<small>US home heating calculators</small></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="heat-pump-vs-gas-furnace.html" aria-current="true">Heat Pump vs Furnace</a>
+      <a href="tankless-water-heater-sizing.html">Tankless Sizing</a>
+      <a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace</a><span class="sep">/</span><span>Dual-Fuel Switchover Temperature</span></p>
+    <p class="eyebrow">Heating cost calculator</p>
+    <h1>Dual-Fuel Heat Pump Switchover Temperature Calculator</h1>
+    <div class="answer-box" aria-label="Quick answer">
+      <p><strong>Quick answer:</strong> At U.S. average EIA prices (18.64¢/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026) an 80% AFUE gas furnace costs $31.40 per MMBtu of delivered heat, so the heat pump's break-even COP is 1.74 — below the 2.00 COP at 5°F on the example cold-climate curve (3.68 at 47°F), which means the heat pump stays cheaper down to at least 5°F. Raise the electricity price and the switchover climbs: at Massachusetts prices (30.94¢/kWh, $31.72/Mcf) the economic crossover is about 14°F, while U.S. average propane ($2.818/gal) and heating oil ($4.756/gal) push the break-even COP down to 1.42 and 1.27.</p>
+      <p>This is an economic crossover only — the outdoor temperature where cost per MMBtu ties — not the heat pump's capacity balance point; never set the switchover below the temperature where the unit can still carry the house load without backup heat strips.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity (released December 22, 2026), September 2026 natural gas (released November 30, 2026), and the EIA Weekly Heating Oil and Propane Update for the week of December 21, 2026 (released December 23, 2026). Example COP curve: Bosch Climate 5000 18K multi-zone submittal, 3.68 at 47°F and 2.00 at 5°F. Last checked December 25, 2026. Edit the inputs in the calculator below.</p>
+    </div>
+    <p class="lead">A dual-fuel system switches between a heat pump and a gas, propane, or heating oil furnace. This calculator finds the break-even COP — the point where both cost the same per MMBtu of delivered heat — and converts it into the outdoor switchover temperature using the COP-versus-temperature curve you enter for your unit.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <p class="updated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026), natural gas September 2026 (released Nov 30, 2026), propane and heating oil week of December 21, 2026 (released Dec 23, 2026). COP curve: user-entered manufacturer spec (default is one published example). Checked December 25, 2026.</p>
+
+    <section aria-label="Dual-fuel switchover temperature calculator">
+      <div class="calc">
+        <div class="panel">
+          <p class="panel-title"><span class="dot" aria-hidden="true"></span>Your inputs</p>
+
+          <div class="field">
+            <label for="dfState">State</label>
+            <select id="dfState" data-default-state="US"></select>
+            <span class="hint">Sets the electricity price and, if EIA publishes it for the state, the backup fuel price (October 2026 electricity; natural gas September 2026; propane and heating oil week of December 21, 2026). You can edit them below.</span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="dfElec">Electricity price</label>
+              <div class="input-wrap"><input id="dfElec" type="number" inputmode="decimal" min="0" step="0.01" value="18.64"><span class="unit">¢/kWh</span></div>
+            </div>
+            <div class="field">
+              <label for="dfFuel">Backup heat</label>
+              <select id="dfFuel">
+                <option value="gas" selected>Natural gas furnace</option>
+                <option value="propane">Propane furnace</option>
+                <option value="oil">Heating oil furnace</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="dfPrice" id="dfPriceLabel">Natural gas price</label>
+              <div class="input-wrap"><input id="dfPrice" type="number" inputmode="decimal" min="0" step="0.001" value="26.05"><span class="unit" id="dfPriceUnit">$/Mcf</span></div>
+            </div>
+            <div class="field">
+              <label for="dfAfue">Backup furnace AFUE</label>
+              <div class="input-wrap"><input id="dfAfue" type="number" inputmode="decimal" min="50" max="100" step="1" value="80"><span class="unit">%</span></div>
+            </div>
+          </div>
+          <div class="chips" role="group" aria-label="Furnace AFUE presets">
+            <button type="button" data-target="dfAfue" data-value="80">80% · federal min now</button>
+            <button type="button" data-target="dfAfue" data-value="90">90%</button>
+            <button type="button" data-target="dfAfue" data-value="95">95% · 2028 min</button>
+            <button type="button" data-target="dfAfue" data-value="98">98% · condensing</button>
+          </div>
+          <p class="field-note" id="dfPriceNote">U.S. average: EIA September 2026 natural gas average (released Nov 30, 2026), converted at 10.37 therms per Mcf.</p>
+
+          <h3 style="margin-top:6px;">Heat pump COP curve (user-editable estimate)</h3>
+          <div class="field-row">
+            <div class="field">
+              <label for="dfCop47">COP at 47°F</label>
+              <div class="input-wrap"><input id="dfCop47" type="number" inputmode="decimal" min="0.5" max="10" step="0.01" value="3.68"><span class="unit">COP</span></div>
+            </div>
+            <div class="field">
+              <label for="dfCop5">COP at 5°F</label>
+              <div class="input-wrap"><input id="dfCop5" type="number" inputmode="decimal" min="0.5" max="10" step="0.01" value="2.00"><span class="unit">COP</span></div>
+            </div>
+          </div>
+          <p class="field-note" id="dfCopNote">Manufacturer spec input, not a rating: the defaults (3.68 at 47°F, 2.00 at 5°F) are one published example — the Bosch Climate 5000 18K multi-zone submittal (BMS500-AAM018-1CSXRC, mixed ducted). Replace them with your unit's COP at 47°F and 5°F from its AHRI certificate, NEEP cold-climate listing, or engineering submittal. The calculator connects the two points with a straight line.</p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="dfDemand">Annual heat delivered to the home</label>
+              <div class="input-wrap"><input id="dfDemand" type="number" inputmode="decimal" min="1" max="300" step="1" value="40"><span class="unit">MMBtu</span></div>
+            </div>
+            <div class="field">
+              <label for="dfShare">Share of heat above switchover</label>
+              <div class="input-wrap"><input id="dfShare" type="number" inputmode="numeric" min="0" max="100" step="1" value="70"><span class="unit">%</span></div>
+            </div>
+          </div>
+          <div class="chips" role="group" aria-label="Annual heating demand presets">
+            <button type="button" data-target="dfDemand" data-value="20">Mild · 20</button>
+            <button type="button" data-target="dfDemand" data-value="35">Average · 35</button>
+            <button type="button" data-target="dfDemand" data-value="55">Cold · 55</button>
+            <button type="button" data-target="dfDemand" data-value="75">Very cold · 75</button>
+          </div>
+          <div class="chips" role="group" aria-label="Share above switchover presets">
+            <button type="button" data-target="dfShare" data-value="85">Mild · 85%</button>
+            <button type="button" data-target="dfShare" data-value="70">Average · 70%</button>
+            <button type="button" data-target="dfShare" data-value="55">Cold · 55%</button>
+            <button type="button" data-target="dfShare" data-value="45">Very cold · 45%</button>
+          </div>
+          <p class="field-note">The share of annual heat that arrives above the switchover temperature is your estimate — it depends on your climate, not on fuel prices. The chips are starting points only. 40 MMBtu is the same planning load used on the <a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace calculator</a> (EIA's 2020 RECS found 34.4 MMBtu average site energy for space heating per U.S. household that heats).</p>
+        </div>
+
+        <div data-results aria-live="polite">
+          <div class="panel result-main">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Economic switchover temperature</p>
+            <div class="big-num" id="dfHeadline">≤ 5°F</div>
+            <p class="big-sub" id="dfSubline">Break-even COP 1.74 is below the 2.00 COP at 5°F — the heat pump costs less down to 5°F. Switch to backup only for capacity or below the unit's rated low temperature.</p>
+            <div class="result-grid">
+              <div class="result-tile">
+                <div class="k">Break-even COP</div>
+                <div class="v" id="dfTileBe">1.74</div>
+                <div class="s" id="dfTileBeSub">heat pump wins above this COP</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Backup cost</div>
+                <div class="v" id="dfTileFurn">$31.40</div>
+                <div class="s" id="dfTileFurnSub">per MMBtu delivered · 80% AFUE</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Heat pump at 47°F</div>
+                <div class="v" id="dfTileHp47">$14.84</div>
+                <div class="s" id="dfTileHp47Sub">per MMBtu at 47°F · COP 3.68</div>
+              </div>
+              <div class="result-tile">
+                <div class="k">Annual savings (est.)</div>
+                <div class="v" id="dfTileSavings">$310 / yr</div>
+                <div class="s" id="dfTileSavingsSub">40 MMBtu × 70% on the heat pump</div>
+              </div>
+            </div>
+            <p class="share-row"><button type="button" class="copy-link" data-copy-link>Copy share link</button><span class="share-hint">The URL updates as you change inputs.</span></p>
+          </div>
+
+          <div class="panel" style="margin-top:18px;">
+            <p class="panel-title"><span class="dot" aria-hidden="true"></span>Cost per MMBtu at outdoor temperatures</p>
+            <div class="table-wrap" style="box-shadow:none;">
+              <table class="table-compact">
+                <caption class="sr-only">Heat pump and backup furnace cost per MMBtu of delivered heat at 47, 32, 17, and 5°F</caption>
+                <thead>
+                  <tr><th scope="col">Outdoor temp</th><th scope="col" class="num">Heat pump COP</th><th scope="col" class="num">Heat pump $/MMBtu</th><th scope="col" class="num">Backup $/MMBtu</th><th scope="col">Lower cost</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>47°F</td><td class="num" id="dfRow47Cop">3.68</td><td class="num" id="dfRow47Hp">$14.84</td><td class="num" id="dfRow47Furn">$31.40</td><td id="dfRow47Win">Heat pump</td></tr>
+                  <tr><td>32°F</td><td class="num" id="dfRow32Cop">3.08</td><td class="num" id="dfRow32Hp">$17.74</td><td class="num" id="dfRow32Furn">$31.40</td><td id="dfRow32Win">Heat pump</td></tr>
+                  <tr><td>17°F</td><td class="num" id="dfRow17Cop">2.48</td><td class="num" id="dfRow17Hp">$22.03</td><td class="num" id="dfRow17Furn">$31.40</td><td id="dfRow17Win">Heat pump</td></tr>
+                  <tr><td>5°F</td><td class="num" id="dfRow5Cop">2.00</td><td class="num" id="dfRow5Hp">$27.31</td><td class="num" id="dfRow5Furn">$31.40</td><td id="dfRow5Win">Heat pump</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="stat-list" style="margin-top:12px;">
+              <li><span class="k">Electricity price used</span><span class="v" id="dfStatElec">18.64 ¢/kWh</span></li>
+              <li><span class="k">Backup fuel price used</span><span class="v" id="dfStatFuel">$26.05/Mcf = $25.12 / MMBtu burned</span></li>
+              <li><span class="k">Backup furnace cost</span><span class="v" id="dfStatFurn">$31.40 / MMBtu delivered (80% AFUE)</span></li>
+              <li><span class="k">Break-even COP</span><span class="v" id="dfStatBe">1.74</span></li>
+              <li><span class="k">Economic switchover</span><span class="v" id="dfStatCross">≤ 5°F</span></li>
+              <li><span class="k">Heat pump COP curve entered</span><span class="v" id="dfStatCop">3.68 at 47°F → 2.00 at 5°F</span></li>
+              <li><span class="k">Heat pump cost per MMBtu</span><span class="v" id="dfStatHpMmbtu">$14.84 at 47°F · $27.31 at 5°F</span></li>
+              <li><span class="k">Load-weighted COP above switchover</span><span class="v" id="dfStatHpAvg">2.69 (load-weighted above 5°F)</span></li>
+              <li><span class="k">Heat split used for the savings estimate</span><span class="v" id="dfStatShare">70% · 40 MMBtu</span></li>
+            </ul>
+            <div class="note-box" id="dfWarnBox">
+              <p><strong>Before you set the switchover</strong>This is an economic crossover — the outdoor temperature where cost per MMBtu of delivered heat ties. It ignores heat pump capacity, auxiliary resistance heat, defrost, comfort during recovery, time-of-use rates, equipment cost, and rebates or tax credits. Compare it with the thermal balance point and get written quotes from licensed HVAC contractors. Results are planning estimates, not a quote or professional advice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>How this calculator works</h2>
+      <p>Both systems are compared on the same basis: <strong>one MMBtu of useful heat delivered to the house</strong>. The furnace's cost follows from its fuel price and AFUE; the heat pump's cost follows from electricity price and its COP at the outdoor temperature. The switchover temperature is where the two cross.</p>
+      <div class="formula" aria-label="Formulas used by the calculator">
+Break-even COP          = Electricity $/kWh × 293.07 ÷ Backup cost $/MMBtu
+Heat pump COP at T°F    = COP(5°F) + [COP(47°F) − COP(5°F)] × (T − 5) ÷ 42
+Backup $/MMBtu burned   = Gas: price $/Mcf ÷ 10.37 × 10   ·   Propane / oil: price $/gal × 1,000,000 ÷ Btu per gal
+Backup $/MMBtu delivered= Backup $/MMBtu burned ÷ (AFUE ÷ 100)
+Crossover T* (°F)       = 5 + 42 × [Break-even COP − COP(5°F)] ÷ [COP(47°F) − COP(5°F)]
+Heat pump $/MMBtu       = Electricity $/kWh × 293.07 ÷ COP(T)
+Annual savings          = Demand × Backup $/MMBtu − [HP share × 293.07 ÷ COP(avg) × Electricity $/kWh + Backup share × Backup $/MMBtu]
+      </div>
+      <ul>
+        <li><strong>293.07 kWh per MMBtu</strong>: 1 MMBtu = 1,000,000 Btu and 1 kWh = 3,412.14 Btu (EIA).</li>
+        <li><strong>10.37 therms per Mcf</strong>: EIA's 2025 average heat content of delivered natural gas is 1,037 Btu/cf (1,033 in September 2026), and 1 therm = 100,000 Btu (<a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a>).</li>
+        <li><strong>Propane and heating oil</strong>: 1 gallon of propane = 91,452 Btu; 1 gallon of No. 2 heating oil = 138,500 Btu (<a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">EIA conversion factors</a>).</li>
+        <li><strong>Why 47°F and 5°F</strong>: these are the outdoor temperatures most often reported on manufacturer submittals, AHRI certificates and the <a href="https://neep.org/heating-electrification/ccashp-specification-product-list" rel="noopener">NEEP cold-climate air-source heat pump product list</a> (which also reports 17°F). The curve between your two points is a straight line — an estimate; check the unit's table at 17°F and 32°F for a better fit.</li>
+        <li><strong>Load-weighted COP above the switchover</strong>: within the savings estimate, the COP the heat pump achieves over its share of the heating season is averaged between the switchover temperature and 47°F with weight (65 − T), a simple stand-in for the way heating load grows as it gets colder. It is a planning approximation, not a bin-hour (degree-day) calculation.</li>
+        <li><strong>Share above the switchover</strong>: how much of the year's heat arrives while it is warmer than the switchover is a climate question the calculator cannot know from fuel prices. 85% (mild), 70% (average), 55% (cold) and 45% (very cold) are starting points — replace with your own estimate.</li>
+      </ul>
+    </section>
+
+    <section class="prose">
+      <h2>Worked example: U.S. average prices, 40 MMBtu of delivered heat</h2>
+      <div class="example-box">
+        <h3>Inputs</h3>
+        <ul>
+          <li>Electricity: <strong>18.64 ¢/kWh</strong> — EIA U.S. residential average, October 2026.</li>
+          <li>Natural gas: <strong>$26.05/Mcf</strong> — EIA U.S. residential average, September 2026.</li>
+          <li>Backup furnace: <strong>80% AFUE</strong>; heat pump COP curve: <strong>3.68 at 47°F, 2.00 at 5°F</strong> (published example, Bosch Climate 5000 18K); annual heat <strong>40 MMBtu</strong>, 70% above the switchover.</li>
+        </ul>
+        <h3>Step 1 — Backup furnace cost per MMBtu</h3>
+        <p>$26.05/Mcf ÷ 10.37 therms/Mcf = $2.512/therm × 10 therms/MMBtu = $25.12 per MMBtu burned. At 80% AFUE: $25.12 ÷ 0.80 = <strong>$31.40 per MMBtu delivered</strong>.</p>
+        <h3>Step 2 — Break-even COP</h3>
+        <p>0.1864 × 293.07 ÷ $31.40 = <strong>1.74</strong>. Any COP above 1.74 makes the heat pump cheaper per MMBtu.</p>
+        <h3>Step 3 — Switchover temperature</h3>
+        <p>The example curve's COP at 5°F is 2.00, already above the 1.74 break-even, so the heat pump is cheaper at every outdoor temperature from 47°F down to 5°F: the economic switchover is <strong>≤ 5°F</strong>.</p>
+        <h3>Step 4 — What changes the answer</h3>
+        <ul>
+          <li><strong>Massachusetts</strong> (30.94¢/kWh; $31.72/Mcf): furnace $38.24/MMBtu → break-even COP 2.37 → switchover = 5 + 42 × (2.37 − 2.00) ÷ 1.68 = <strong>14.3°F</strong> (about 14°F).</li>
+          <li><strong>New York</strong> (28.59¢/kWh; $28.70/Mcf): furnace $34.59/MMBtu → break-even COP 2.42 → switchover about <strong>16°F</strong>.</li>
+          <li><strong>Minnesota</strong> (15.80¢/kWh; $16.93/Mcf): furnace $20.41/MMBtu → break-even COP 2.27 → switchover about <strong>12°F</strong>.</li>
+          <li><strong>Illinois</strong> (19.95¢/kWh; $21.58/Mcf): furnace $26.01/MMBtu → break-even COP 2.25 → switchover about <strong>11°F</strong>.</li>
+          <li><strong>Michigan</strong> (22.84¢/kWh; $17.16/Mcf): furnace $20.68/MMBtu → break-even COP 3.24 → switchover about <strong>36°F</strong>.</li>
+          <li><strong>U.S. average propane</strong> ($2.818/gal): $2.818 × 1,000,000 ÷ 91,452 = $30.81/MMBtu burned ÷ 0.80 = $38.52/MMBtu → break-even COP 1.42 → ≤ 5°F.</li>
+          <li><strong>U.S. average heating oil</strong> ($4.756/gal): $4.756 × 1,000,000 ÷ 138,500 = $34.34/MMBtu burned ÷ 0.80 = $42.92/MMBtu → break-even COP 1.27 → ≤ 5°F.</li>
+        </ul>
+        <h3>Step 5 — Annual savings on 40 MMBtu</h3>
+        <p>70% of the heat (28 MMBtu) runs on the heat pump above the switchover; the load-weighted COP over 5–47°F is 2.69. Heat pump cost: 28 × 293.07 ÷ 2.69 × $0.1864 = <strong>$569/yr</strong>. Backup cost: 12 MMBtu × $31.40 = <strong>$377/yr</strong>. Total $946 against $1,256 for a gas furnace alone → about <strong>$310/yr saved</strong>.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Economic switchover temperature by state — 80% AFUE natural gas furnace</h2>
+      <p class="section-lead">Each state's EIA electricity and natural-gas prices (October 2026 electricity; September 2026 natural gas) with the example cold-climate COP curve (3.68 at 47°F, 2.00 at 5°F). Use the calculator above to change the fuel, AFUE, or COP curve.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Economic switchover temperature by state (checked December 25, 2026)</caption>
+          <thead>
+            <tr>
+              <th scope="col">State</th>
+              <th scope="col" class="num">Electricity (¢/kWh)</th>
+              <th scope="col" class="num">Natural gas ($/Mcf)</th>
+              <th scope="col" class="num">Gas furnace ($/MMBtu, 80% AFUE)</th>
+              <th scope="col" class="num">Break-even COP</th>
+              <th scope="col">Economic switchover</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="us-row"><td class="state">U.S. average</td><td class="num">18.64</td><td class="num">26.05</td><td class="num">$31.40</td><td class="num">1.74</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Alabama</td><td class="num">16.80</td><td class="num">26.27</td><td class="num">$31.67</td><td class="num">1.55</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Alaska</td><td class="num">28.54</td><td class="num">16.15</td><td class="num">$19.47</td><td class="num">4.30</td><td>≥ 47°F</td></tr>
+            <tr><td class="state">Arizona</td><td class="num">15.46</td><td class="num">26.96</td><td class="num">$32.50</td><td class="num">1.39</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Arkansas</td><td class="num">13.84</td><td class="num">33.33</td><td class="num">$40.18</td><td class="num">1.01</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Colorado</td><td class="num">17.04</td><td class="num">16.55</td><td class="num">$19.95</td><td class="num">2.50</td><td>18°F</td></tr>
+            <tr><td class="state">Connecticut</td><td class="num">25.26</td><td class="num">27.94</td><td class="num">$33.68</td><td class="num">2.20</td><td>10°F</td></tr>
+            <tr><td class="state">Delaware</td><td class="num">19.90</td><td class="num">36.42</td><td class="num">$43.90</td><td class="num">1.33</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Georgia</td><td class="num">15.11</td><td class="num">44.56</td><td class="num">$53.71</td><td class="num">0.82</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Hawaii</td><td class="num">49.68</td><td class="num">75.90</td><td class="num">$91.49</td><td class="num">1.59</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Idaho</td><td class="num">13.25</td><td class="num">11.77</td><td class="num">$14.19</td><td class="num">2.74</td><td>23°F</td></tr>
+            <tr><td class="state">Illinois</td><td class="num">19.95</td><td class="num">21.58</td><td class="num">$26.01</td><td class="num">2.25</td><td>11°F</td></tr>
+            <tr><td class="state">Indiana</td><td class="num">18.14</td><td class="num">21.47</td><td class="num">$25.88</td><td class="num">2.05</td><td>6°F</td></tr>
+            <tr><td class="state">Iowa</td><td class="num">14.45</td><td class="num">21.51</td><td class="num">$25.93</td><td class="num">1.63</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Kentucky</td><td class="num">14.17</td><td class="num">35.12</td><td class="num">$42.33</td><td class="num">0.98</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Massachusetts</td><td class="num">30.94</td><td class="num">31.72</td><td class="num">$38.24</td><td class="num">2.37</td><td>14°F</td></tr>
+            <tr><td class="state">Michigan</td><td class="num">22.84</td><td class="num">17.16</td><td class="num">$20.68</td><td class="num">3.24</td><td>36°F</td></tr>
+            <tr><td class="state">Minnesota</td><td class="num">15.80</td><td class="num">16.93</td><td class="num">$20.41</td><td class="num">2.27</td><td>12°F</td></tr>
+            <tr><td class="state">Mississippi</td><td class="num">15.34</td><td class="num">35.40</td><td class="num">$42.67</td><td class="num">1.05</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Missouri</td><td class="num">13.46</td><td class="num">34.14</td><td class="num">$41.15</td><td class="num">0.96</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Montana</td><td class="num">15.12</td><td class="num">13.88</td><td class="num">$16.73</td><td class="num">2.65</td><td>21°F</td></tr>
+            <tr><td class="state">Nebraska</td><td class="num">13.73</td><td class="num">25.54</td><td class="num">$30.79</td><td class="num">1.31</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Nevada</td><td class="num">13.77</td><td class="num">15.73</td><td class="num">$18.96</td><td class="num">2.13</td><td>8°F</td></tr>
+            <tr><td class="state">New Jersey</td><td class="num">23.36</td><td class="num">19.26</td><td class="num">$23.22</td><td class="num">2.95</td><td>29°F</td></tr>
+            <tr><td class="state">New York</td><td class="num">28.59</td><td class="num">28.70</td><td class="num">$34.59</td><td class="num">2.42</td><td>16°F</td></tr>
+            <tr><td class="state">North Dakota</td><td class="num">13.42</td><td class="num">27.02</td><td class="num">$32.57</td><td class="num">1.21</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Oklahoma</td><td class="num">14.66</td><td class="num">44.30</td><td class="num">$53.40</td><td class="num">0.80</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Oregon</td><td class="num">16.37</td><td class="num">20.54</td><td class="num">$24.76</td><td class="num">1.94</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Pennsylvania</td><td class="num">22.14</td><td class="num">26.42</td><td class="num">$31.85</td><td class="num">2.04</td><td>6°F</td></tr>
+            <tr><td class="state">Rhode Island</td><td class="num">34.22</td><td class="num">30.65</td><td class="num">$36.95</td><td class="num">2.71</td><td>23°F</td></tr>
+            <tr><td class="state">South Carolina</td><td class="num">16.95</td><td class="num">28.88</td><td class="num">$34.81</td><td class="num">1.43</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">South Dakota</td><td class="num">15.75</td><td class="num">17.00</td><td class="num">$20.49</td><td class="num">2.25</td><td>11°F</td></tr>
+            <tr><td class="state">Tennessee</td><td class="num">13.21</td><td class="num">22.17</td><td class="num">$26.72</td><td class="num">1.45</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Texas</td><td class="num">16.17</td><td class="num">39.03</td><td class="num">$47.05</td><td class="num">1.01</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Utah</td><td class="num">12.78</td><td class="num">12.63</td><td class="num">$15.22</td><td class="num">2.46</td><td>17°F</td></tr>
+            <tr><td class="state">Vermont</td><td class="num">25.77</td><td class="num">32.37</td><td class="num">$39.02</td><td class="num">1.94</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Washington</td><td class="num">15.04</td><td class="num">20.95</td><td class="num">$25.25</td><td class="num">1.75</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">West Virginia</td><td class="num">16.76</td><td class="num">35.00</td><td class="num">$42.19</td><td class="num">1.16</td><td>≤ 5°F</td></tr>
+            <tr><td class="state">Wisconsin</td><td class="num">18.94</td><td class="num">17.00</td><td class="num">$20.49</td><td class="num">2.71</td><td>23°F</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">“≤ 5°F” means the break-even COP is at or below the curve's 2.00 COP at 5°F, so the heat pump costs less at every temperature from 47°F down to 5°F. “≥ 47°F” means the break-even COP is above the 3.68 COP at 47°F, so the gas furnace is cheaper across the whole 5–47°F range (Alaska). States without a September 2026 EIA residential gas price are left out. Calculations: furnace = gas price ÷ 10.37 × 10 ÷ 0.80; break-even COP = electricity price ÷ 100 × 293.07 ÷ furnace cost; switchover = 5 + 42 × (break-even COP − 2.00) ÷ 1.68, shown to the nearest °F. This table uses an example COP curve — your unit's curve may differ; the example is not a recommendation.</p>
+    </section>
+
+    <section class="prose">
+      <h2>Economic crossover vs. capacity balance point: what not to do</h2>
+      <ul>
+        <li><strong>Do not switch over colder than the unit can carry the load.</strong> The thermal balance point is where the heat pump's heating capacity equals your home's heat loss. Below it the thermostat calls for auxiliary resistance heat (at COP 1.0) or starts the furnace anyway. Set the switchover at the warmer of the economic crossover and the capacity balance point.</li>
+        <li><strong>Check capacity at 5°F and 17°F before setting the lockout.</strong> AHRI certificates and the NEEP cold-climate list give heating capacity at these temperatures; compare with the design load from a Manual J calculation.</li>
+        <li><strong>Lock out auxiliary heat above the switchover.</strong> If the thermostat lets the resistance strips run above the cutover, the savings shown here disappear — configure the aux lockout temperature to match the switchover.</li>
+        <li><strong>Comfort and defrost can justify a warmer cutover.</strong> Defrost cycles, cold-start recovery and a cooler supply-air temperature are reasons homeowners pick a higher switchover than the cost math suggests.</li>
+        <li><strong>Time-of-use rates change the answer hour by hour.</strong> The comparison uses an average electricity price; if your peak rate is much higher, shifting to gas during peak hours can save more than a temperature cutover.</li>
+        <li><strong>Straight-line COP is an estimate.</strong> Real units vary with load, defrost and control strategy; compare the 17°F and 32°F rows with your manufacturer's expanded performance table.</li>
+        <li><strong>Not included</strong>: equipment and installation cost, maintenance, duct work, thermostat behavior, utility fixed charges, and rebates or tax credits. Federal energy tax credits under Section 25C ended on December 31, 2025. Results are planning estimates, not a quote or professional advice.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data &amp; sources</h2>
+      <div class="panel">
+        <ul class="source-list">
+          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). U.S. residential average 18.64 ¢/kWh. Checked December 25, 2026.</li>
+          <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — data for <strong>September 2026</strong>, released <strong>November 30, 2026</strong> (next release December 31, 2026). U.S. average $26.05/Mcf. State values where published; “—” where EIA reports NA.</li>
+          <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 21, 2026</strong>, released <strong>December 23, 2026</strong> (next release December 30, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. U.S. averages: propane $2.818/gal, heating oil $4.756/gal, excluding taxes.</li>
+          <li><strong>Gas heat content:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_epg0_vgth_btucf_a.htm" rel="noopener">Heat Content of Natural Gas Delivered to Consumers</a> — 1,037 Btu/cf annual 2025; 1,033 Btu/cf September 2026; <a href="https://www.eia.gov/tools/faqs/faq.php?id=45" rel="noopener">EIA FAQ #45</a> gives 1 Mcf = 10.37 therms.</li>
+          <li><strong>Btu conversion factors:</strong> U.S. EIA, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412 Btu; 1 therm = 100,000 Btu; propane 91,452 Btu/gal; heating oil 138,500 Btu/gal).</li>
+          <li><strong>Example COP curve:</strong> Bosch Home Comfort, <a href="https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/climate5000_g3_18k_multi_zone_reg_heat_ess_03.2023-1.pdf" rel="noopener">Climate 5000 Series 18K BTU Multi Zone — Engineering Submittal Sheet</a> (BMS500-AAM018-1CSXRC, mixed ducted: COP 3.68 at 47°F, 2.00 at 5°F). One published example only — not a recommendation. Replace with your model's data from its AHRI certificate or the <a href="https://neep.org/heating-electrification/ccashp-specification-product-list" rel="noopener">NEEP ccASHP product list</a>.</li>
+          <li><strong>Heat pump ratings:</strong> <a href="https://www.ahrinet.org/advocacy/residential-heat-pumps" rel="noopener">AHRI — Residential Heat Pumps</a> (7.5 HSPF2 national standard); <a href="https://www.energystar.gov/products/air_source_heat_pumps/key-product-criteria" rel="noopener">ENERGY STAR — Heat Pump Equipment Key Product Criteria</a> (7.8 HSPF2; cold-climate: HSPF2 ≥ 8.1 ducted, COP at 5°F ≥ 1.75).</li>
+          <li><strong>Furnace standard:</strong> DOE, <a href="https://www.energy.gov/cmei/buildings/consumer-furnaces" rel="noopener">Consumer Furnaces</a>; <a href="https://www.federalregister.gov/documents/2023/12/18/2023-25514/energy-conservation-program-energy-conservation-standards-for-consumer-furnaces" rel="noopener">88 FR 87502 (Dec 18, 2023)</a>; 10 CFR 430.32(e). Training/planning content only — verify with a licensed HVAC contractor.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>How do I calculate the dual-fuel switchover temperature?</summary>
+          <p>Convert the backup fuel to dollars per MMBtu of delivered heat: for natural gas, price per Mcf ÷ 10.37 therms per Mcf × 10 therms per MMBtu ÷ (AFUE ÷ 100); for propane or heating oil, price per gallon × 1,000,000 ÷ Btu per gallon ÷ (AFUE ÷ 100). Then divide the heat pump's electricity cost per MMBtu by that number: break-even COP = electricity $/kWh × 293.07 ÷ backup $/MMBtu. At U.S. average prices (18.64¢/kWh, $26.05/Mcf, 80% AFUE) the furnace costs $31.40 per MMBtu and the break-even COP is 1.74; on the example COP curve (3.68 at 47°F, 2.00 at 5°F) the heat pump stays cheaper down to 5°F. At Massachusetts prices (30.94¢/kWh, $31.72/Mcf) the break-even COP is 2.37 and the economic switchover is about 14°F. Enter your own prices in the calculator to get your temperature.</p>
+        </details>
+        <details>
+          <summary>Is the economic switchover the same as the heat pump balance point?</summary>
+          <p>No. The economic switchover is where the cost per MMBtu of delivered heat ties; it depends only on fuel prices and the COP curve. The thermal balance point is where the heat pump's capacity at the outdoor temperature equals your home's heat loss. A dual-fuel system should not switch over below the temperature where the heat pump can still carry the load without auxiliary resistance heat, so use the warmer of the two temperatures. Look up heating capacity at 47°F, 17°F and 5°F on the unit's AHRI certificate or the NEEP cold-climate air-source heat pump product list, and compare it with a Manual J load calculation from your contractor.</p>
+        </details>
+        <details>
+          <summary>Where do I get COP at 47°F and 5°F for my heat pump?</summary>
+          <p>From your model's expanded performance table in the manufacturer's engineering submittal, the AHRI certificate, or the NEEP cold-climate air-source heat pump (ccASHP) product list, which reports capacity and COP at 47°F, 17°F and 5°F. The default curve is one published example, not a recommendation: the Bosch Climate 5000 18K multi-zone submittal for model BMS500-AAM018-1CSXRC lists COP 3.68 at 47°F and 2.00 at 5°F (mixed ducted configuration). For a rough cross-check, seasonal COP is about HSPF2 ÷ 3.412: the federal minimum is 7.5 HSPF2 (COP 2.20), and ENERGY STAR cold-climate ducted units need at least 8.1 HSPF2 plus a COP of at least 1.75 at 5°F. This calculator draws a straight line between your two points — compare its 17°F and 32°F rows with the manufacturer's table to see how well that fits your unit.</p>
+        </details>
+        <details>
+          <summary>Why do many homes still switch over to gas at 40°F?</summary>
+          <p>Older single-stage heat pumps lost much of their capacity and efficiency by 40°F, so a 40°F cutover was once good advice. With today's EIA prices and the example cold-climate curve, the economic switchover is about 14°F in Massachusetts, 12°F in Minnesota, 11°F in Illinois, 16°F in New York and 36°F in Michigan, and 5°F or below in 20 of the 38 states where EIA publishes a residential natural gas price. A higher switchover can still make sense for comfort, for avoiding defrost and cold-start recovery, for time-of-use electricity rates, or when the unit's capacity at 5°F is below your home's design load — but as a cost per MMBtu it usually leaves savings on the table.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <h2>Related calculators</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Heat Pump vs Gas Furnace Operating Cost Calculator</h3>
+          <p>Annual operating cost, break-even COP, and the 50-state table — the seasonal companion to this switchover calculator.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace.html">Open the calculator</a>
+        </article>
+        <article class="card">
+          <span class="tag">Massachusetts</span>
+          <h3>Heat Pump vs Gas Furnace Cost in Massachusetts</h3>
+          <p>Massachusetts EIA prices preloaded: $1,395/yr heat pump vs $1,529/yr 80% gas furnace, with propane and oil comparisons.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace-massachusetts.html">Open the Massachusetts guide</a>
+        </article>
+        <article class="card">
+          <span class="tag">New York</span>
+          <h3>Heat Pump vs Gas Furnace Cost in New York</h3>
+          <p>New York EIA prices preloaded: $1,289/yr heat pump vs $1,384/yr 80% gas furnace, with a break-even COP walkthrough.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace-new-york.html">Open the New York guide</a>
+        </article>
+        <article class="card">
+          <span class="tag">Minnesota</span>
+          <h3>Heat Pump vs Gas Furnace Cost in Minnesota</h3>
+          <p>Minnesota EIA prices preloaded: $712/yr heat pump vs $816/yr 80% gas furnace, with the zone 6A/7 cold-climate checklist.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace-minnesota.html">Open the Minnesota guide</a>
+        </article>
+        <article class="card">
+          <span class="tag">Illinois</span>
+          <h3>Heat Pump vs Gas Furnace Cost in Illinois</h3>
+          <p>Illinois EIA prices preloaded: $900/yr heat pump vs $1,041/yr 80% gas furnace, with the 5A/4A climate split.</p>
+          <a class="card-link" href="heat-pump-vs-gas-furnace-illinois.html">Open the Illinois guide</a>
+        </article>
+        <article class="card">
+          <span class="tag">Thermostat</span>
+          <h3>Thermostat 1°F Savings Calculator</h3>
+          <p>What a 1°F setback for 8 hours saves on your heating bill, using the same EIA state prices.</p>
+          <a class="card-link" href="thermostat-1-degree-savings-calculator.html">Open the calculator</a>
+        </article>
+      </div>
+    </section>
+
+<p class="updated">Last updated: December 25, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">HomeHeatCalc</span>
+        <p>Free, independent US calculators for home heating and water-heating costs, built on public EIA and DOE data. No sign-up, no email wall.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="heat-pump-vs-gas-furnace.html">Heat Pump vs Gas Furnace Cost</a></li>
+          <li><a href="tankless-water-heater-sizing.html">Tankless Water Heater Sizing</a></li>
+          <li><a href="heat-pump-water-heater-cost.html">Heat Pump Water Heater Cost</a></li>
+          <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
+          <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
+          <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Dual-Fuel Switchover Temp</a></li>
+          <li><a href="/">All calculators</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="about.html">About &amp; Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 25, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>© 2026 HomeHeatCalc. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js" defer></script>
+<script src="assets/calculators.js" defer></script>
+</body>
+</html>

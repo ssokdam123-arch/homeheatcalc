@@ -280,7 +280,7 @@
         txt('hpOtherOilQty', nf0.format(oilGal) + ' gal');
         txt('hpOtherOilCost', money0(oilGal * s.oil));
       }
-      var base = 'Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 14, 2026 where published.';
+      var base = 'Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 21, 2026 where published.';
       if (s.propane === null && s.oil === null && stateSel.value !== 'US') {
         base += ' EIA does not publish ' + missing.join(' or ') + ' prices for ' + s.name + ' — select “U.S. average” to see national figures, or enter your local price.';
       } else if (missing.length) {
@@ -983,6 +983,219 @@
     compute();
   }
 
+  /* ============================================================
+     7. Dual-fuel switchover (crossover) temperature
+        Break-even COP = electricity $/kWh × 293.07 ÷ backup $/MMBtu.
+        COP(T) is a user-editable straight line between COP at 47°F and
+        COP at 5°F (inputs copied from the unit's AHRI/NEEP data).
+        Economic crossover only — not the capacity balance point.
+     ============================================================ */
+  function initDF() {
+    var stateSel = $('dfState');
+    if (!stateSel) { return; }
+    fillStates(stateSel);
+    var fuelSel = $('dfFuel');
+    var params = readParams();
+    var ready = false;
+    var FUELS = {
+      gas: { label: 'Natural gas price', unit: '$/Mcf', short: 'Mcf', name: 'natural gas', win: 'Gas furnace', btu: 0 },
+      propane: { label: 'Propane price', unit: '$/gal', short: 'gal', name: 'propane', win: 'Propane furnace', btu: PROPANE_BTU_PER_GAL },
+      oil: { label: 'Heating oil price', unit: '$/gal', short: 'gal', name: 'heating oil', win: 'Oil furnace', btu: OIL_BTU_PER_GAL }
+    };
+    function fuelKey() { var f = fuelSel ? fuelSel.value : 'gas'; return FUELS[f] ? f : 'gas'; }
+    function fuelInfo() { return FUELS[fuelKey()]; }
+    function statePrice(code, fk) {
+      var s = stateEntry(code);
+      var v = s[fk];
+      if (v !== null && v !== undefined) { return { v: v, missing: false, name: s.name }; }
+      return { v: DATA.us[fk], missing: true, name: s.name };
+    }
+    function fuelMmbtuInput(fk, price) {
+      if (fk === 'gas') { return price * 10 / THERMS_PER_MCF; }
+      return price * 1000000 / FUELS[fk].btu;
+    }
+    function copAt(t, c5, c47) { return c5 + (c47 - c5) * (t - 5) / 42; }
+    function htmlDefault(id) { var el = $(id); return el ? parseFloat(el.defaultValue) : NaN; }
+    function plainNum3(n) { return String(Math.round(n * 1000) / 1000); }
+
+    function writeUrl() {
+      var code = stateSel.value;
+      var s = stateEntry(code);
+      var fk = fuelKey();
+      var base = statePrice(code, fk).v;
+      var out = {};
+      if (code !== pageDefaultCode(stateSel)) { out.state = code; }
+      if (differ(val('dfElec'), s.elec)) { out.elec = plainNum(val('dfElec')); }
+      if (fk !== 'gas') { out.fuel = fk; }
+      if (differ(val('dfPrice'), base)) { out.price = plainNum3(val('dfPrice')); }
+      if (differ(val('dfAfue'), htmlDefault('dfAfue'))) { out.afue = plainNum(val('dfAfue')); }
+      if (differ(val('dfCop47'), htmlDefault('dfCop47'))) { out.cop47 = plainNum(val('dfCop47')); }
+      if (differ(val('dfCop5'), htmlDefault('dfCop5'))) { out.cop5 = plainNum(val('dfCop5')); }
+      if (differ(val('dfDemand'), htmlDefault('dfDemand'))) { out.demand = plainNum(val('dfDemand')); }
+      if (differ(val('dfShare'), htmlDefault('dfShare'))) { out.share = plainNum(val('dfShare')); }
+      replaceQuery(out);
+    }
+
+    function compute() {
+      var code = stateSel.value;
+      var s = stateEntry(code);
+      var fk = fuelKey();
+      var info = FUELS[fk];
+      var elec = val('dfElec');
+      var price = val('dfPrice');
+      var afue = val('dfAfue');
+      var c47 = val('dfCop47');
+      var c5 = val('dfCop5');
+      var demand = val('dfDemand');
+      var share = val('dfShare');
+      var rows = [47, 32, 17, 5];
+      var zero = ['dfHeadline', 'dfSubline', 'dfTileBe', 'dfTileBeSub', 'dfTileFurn', 'dfTileFurnSub',
+        'dfTileHp47', 'dfTileHp47Sub', 'dfTileSavings', 'dfTileSavingsSub', 'dfStatElec', 'dfStatFuel',
+        'dfStatFurn', 'dfStatBe', 'dfStatCross', 'dfStatCop', 'dfStatHpMmbtu', 'dfStatHpAvg', 'dfStatShare'];
+
+      function zeroRows() {
+        rows.forEach(function (t) {
+          ['Cop', 'Hp', 'Furn', 'Win'].forEach(function (k) { txt('dfRow' + t + k, '—'); });
+        });
+      }
+
+      if (!pos(elec) || !pos(price) || !pos(afue) || afue > 100 || !pos(c47) || !pos(c5) || c47 <= c5 ||
+          !pos(demand) || demand > 300 || !(isFinite(share) && share >= 0 && share <= 100)) {
+        zero.forEach(function (id) { txt(id, '—'); });
+        zeroRows();
+        txt('dfSubline', 'Enter positive prices, AFUE 1–100%, COP at 47°F above COP at 5°F, and a share between 0 and 100%.');
+        updateChips();
+        return;
+      }
+
+      var af = afue / 100;
+      var inputMmbtu = fuelMmbtuInput(fk, price);
+      var furn = inputMmbtu / af;
+      var be = (elec / 100) * KWH_PER_MMBTU / furn;
+      var tStar = 5 + 42 * (be - c5) / (c47 - c5);
+      var mode = (be <= c5) ? 'below' : (be >= c47 ? 'above' : 'in');
+      var low = mode === 'below' ? 5 : (mode === 'in' ? tStar : null);
+
+      var copAvg = NaN;
+      var savings = 0;
+      if (low !== null) {
+        var dEn = 65 * (47 - low) - (47 * 47 - low * low) / 2;
+        var nEn = 32.5 * (47 * 47 - low * low) - (47 * 47 * 47 - low * low * low) / 3;
+        var tBar = nEn / dEn;
+        copAvg = copAt(tBar, c5, c47);
+        var hpPart = demand * share / 100;
+        var hpCost = hpPart * KWH_PER_MMBTU / copAvg * elec / 100;
+        var bkCost = demand * (1 - share / 100) * furn;
+        savings = demand * furn - hpCost - bkCost;
+        if (savings < 0) { savings = 0; }
+      }
+
+      var crossTxt = mode === 'in' ? nf0.format(tStar) + '°F' : (mode === 'below' ? '≤ 5°F' : '≥ 47°F');
+      txt('dfHeadline', crossTxt);
+      if (mode === 'in') {
+        txt('dfSubline', 'Heat pump cheaper above ' + nf0.format(tStar) + '°F; ' + info.name + ' furnace cheaper below it (break-even COP ' + nf2.format(be) + ').');
+      } else if (mode === 'below') {
+        txt('dfSubline', 'Break-even COP ' + nf2.format(be) + ' is below the ' + nf2.format(c5) + ' COP at 5°F — the heat pump costs less down to 5°F. Switch to backup only for capacity or below the unit\'s rated low temperature.');
+      } else {
+        txt('dfSubline', 'Break-even COP ' + nf2.format(be) + ' is above the ' + nf2.format(c47) + ' COP at 47°F — the ' + info.name + ' furnace costs less across 5–47°F.');
+      }
+
+      var hp47 = (elec / 100) * KWH_PER_MMBTU / c47;
+      var hp5 = (elec / 100) * KWH_PER_MMBTU / c5;
+      txt('dfTileBe', nf2.format(be));
+      txt('dfTileBeSub', 'heat pump wins above this COP');
+      txt('dfTileFurn', '$' + nf2.format(furn));
+      txt('dfTileFurnSub', 'per MMBtu delivered · ' + pct(afue) + '% AFUE');
+      txt('dfTileHp47', '$' + nf2.format(hp47));
+      txt('dfTileHp47Sub', 'per MMBtu at 47°F · COP ' + nf2.format(c47));
+      txt('dfTileSavings', '$' + nf0.format(savings) + ' / yr');
+      txt('dfTileSavingsSub', mode === 'above'
+        ? 'none — backup costs less at 5–47°F'
+        : nf0.format(demand) + ' MMBtu × ' + pct(share) + '% on the heat pump');
+
+      rows.forEach(function (t) {
+        var cop = copAt(t, c5, c47);
+        var hpc = (elec / 100) * KWH_PER_MMBTU / cop;
+        txt('dfRow' + t + 'Cop', nf2.format(cop));
+        txt('dfRow' + t + 'Hp', '$' + nf2.format(hpc));
+        txt('dfRow' + t + 'Furn', '$' + nf2.format(furn));
+        txt('dfRow' + t + 'Win', hpc < furn ? 'Heat pump' : info.win);
+      });
+
+      txt('dfStatElec', nf2.format(elec) + ' ¢/kWh');
+      txt('dfStatFuel', '$' + nf2.format(price) + '/' + info.short + ' = $' + nf2.format(inputMmbtu) + ' / MMBtu burned');
+      txt('dfStatFurn', '$' + nf2.format(furn) + ' / MMBtu delivered (' + pct(afue) + '% AFUE)');
+      txt('dfStatBe', nf2.format(be));
+      txt('dfStatCross', crossTxt);
+      txt('dfStatCop', nf2.format(c47) + ' at 47°F → ' + nf2.format(c5) + ' at 5°F');
+      txt('dfStatHpMmbtu', '$' + nf2.format(hp47) + ' at 47°F · $' + nf2.format(hp5) + ' at 5°F');
+      txt('dfStatHpAvg', isFinite(copAvg) ? nf2.format(copAvg) + ' (load-weighted above ' + (mode === 'below' ? '5' : nf0.format(tStar)) + '°F)' : '—');
+      txt('dfStatShare', pct(share) + '% · ' + nf0.format(demand) + ' MMBtu');
+
+      var warnBox = $('dfWarnBox');
+      if (warnBox) {
+        var sp = statePrice(code, fk);
+        if (sp.missing && code !== 'US') {
+          warnBox.innerHTML = '<p><strong>No ' + info.name + ' price for ' + sp.name + '</strong>EIA does not publish a residential ' + info.name +
+            ' price for ' + sp.name + ', so the U.S. average $' + nf2.format(sp.v) + ' ' + info.unit +
+            ' is loaded. Enter your supplier\'s price for a local answer.</p>';
+        } else if (mode === 'above') {
+          warnBox.innerHTML = '<p><strong>Backup wins at every temperature on this curve</strong>With these prices and COP curve the backup furnace is cheaper from 5°F to 47°F. Re-check the unit\'s COP at 47°F and your delivered fuel price; if both are right, a heat pump will not cut your heating bill on cost alone. Confirm capacity at your design temperature with a licensed contractor.</p>';
+        } else {
+          warnBox.innerHTML = '<p><strong>Before you set the switchover</strong>This is an economic crossover — the outdoor temperature where cost per MMBtu of delivered heat ties. It ignores heat pump capacity, auxiliary resistance heat, defrost, comfort during recovery, time-of-use rates, equipment cost, and rebates or tax credits. Compare it with the thermal balance point and get written quotes from licensed HVAC contractors. Results are planning estimates, not a quote or professional advice.</p>';
+        }
+      }
+      updateChips();
+      if (ready) { scheduleUrlWrite(writeUrl); }
+    }
+
+    function applyFuelPrice() {
+      var code = stateSel.value;
+      var fk = fuelKey();
+      var info = FUELS[fk];
+      var sp = statePrice(code, fk);
+      txt('dfPriceLabel', info.label);
+      txt('dfPriceUnit', info.unit);
+      $('dfPrice').value = String(sp.v);
+      var period = fk === 'gas'
+        ? 'September 2026 natural gas average (released Nov 30, 2026), converted at 10.37 therms per Mcf'
+        : 'week of December 21, 2026 ' + info.name + ' average (released Dec 23, 2026), taxes excluded';
+      if (sp.missing && code !== 'US') {
+        txt('dfPriceNote', sp.name + ': EIA does not publish a residential ' + info.name + ' price for this state, so the U.S. average $' + nf2.format(sp.v) + ' ' + info.unit + ' is loaded. Replace it with your local price.');
+      } else {
+        txt('dfPriceNote', (code === 'US' ? 'U.S. average' : sp.name) + ': EIA ' + period + '.');
+      }
+      compute();
+    }
+
+    function applyState() {
+      var s = stateEntry(stateSel.value);
+      $('dfElec').value = nf2.format(s.elec);
+      applyFuelPrice();
+    }
+
+    stateSel.addEventListener('change', applyState);
+    if (fuelSel) { fuelSel.addEventListener('change', applyFuelPrice); }
+    ['dfElec', 'dfPrice', 'dfAfue', 'dfCop47', 'dfCop5', 'dfDemand', 'dfShare'].forEach(function (id) {
+      var el = $(id);
+      if (el) { el.addEventListener('input', compute); }
+    });
+    applyState();
+    var p = params;
+    var v;
+    var f = selectedParam(p, 'fuel', ['gas', 'propane', 'oil']);
+    if (f && fuelSel) { fuelSel.value = f; applyFuelPrice(); }
+    if ((v = numParam(p, 'elec', 1, 100)) !== null) { $('dfElec').value = v; }
+    if ((v = numParam(p, 'price', 0.01, 500)) !== null) { $('dfPrice').value = v; }
+    if ((v = numParam(p, 'afue', 1, 100)) !== null) { $('dfAfue').value = v; }
+    if ((v = numParam(p, 'cop47', 0.5, 10)) !== null) { $('dfCop47').value = v; }
+    if ((v = numParam(p, 'cop5', 0.5, 10)) !== null) { $('dfCop5').value = v; }
+    if ((v = numParam(p, 'demand', 1, 300)) !== null) { $('dfDemand').value = v; }
+    if ((v = numParam(p, 'share', 0, 100)) !== null) { $('dfShare').value = v; }
+    ready = true;
+    compute();
+  }
+
   function boot() {
     initHP();
     initTL();
@@ -990,6 +1203,7 @@
     initCG();
     initTS();
     initGW();
+    initDF();
   }
 
   if (document.readyState === 'loading') {

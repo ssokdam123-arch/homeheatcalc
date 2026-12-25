@@ -65,7 +65,7 @@
       "description": "Compares annual operating cost of a heat pump and a gas furnace in Minnesota using EIA state residential fuel prices (October 2026 electricity, September 2026 natural gas), seasonal COP, and furnace AFUE.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -91,7 +91,7 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
       "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
@@ -110,7 +110,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -150,7 +150,7 @@
           "name": "What about propane and heating oil furnaces in Minnesota?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 prices give a propane furnace about $1,185 a year (547 gallons at $2.168/gal) and a heating oil furnace about $1,578 a year (361 gallons at $4.37/gal), compared with $712 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $998 and $1,329. Minnesota propane is well below the U.S. average of $2.808/gal, so rural households without pipeline gas should compare a heat pump against propane ($1,185), not against pipeline gas."
+            "text": "At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-21, 2026 prices give a propane furnace about $1,187 a year (547 gallons at $2.171/gal) and a heating oil furnace about $1,534 a year (361 gallons at $4.248/gal), compared with $712 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $1,000 and $1,291. Minnesota propane is well below the U.S. average of $2.818/gal, so rural households without pipeline gas should compare a heat pump against propane ($1,187), not against pipeline gas."
           }
         },
         {
@@ -162,7 +162,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     }
   ]
 }
@@ -202,7 +202,7 @@
     <div class="answer-box" aria-label="Quick answer">
       <p><strong>Quick answer:</strong> At EIA's October 2026 Minnesota residential electricity price (15.80¢/kWh) and September 2026 natural gas price ($16.93/Mcf, about $1.63/therm), a heat pump with a seasonal COP of 2.6 costs about $712 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $816 — a saving of about $104 a year.</p>
       <p>The break-even COP is 2.27 against an 80% AFUE furnace; against a 95% AFUE condensing furnace ($687 a year) the gas furnace is cheaper unless the heat pump's seasonal COP is above 2.69.</p>
-      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 25, 2026. Edit the inputs in the calculator below.</p>
     </div>
     <p class="lead">Minnesota pairs cheap pipeline gas ($16.93/Mcf, about $1.63/therm) with electricity that is well below the U.S. average (15.80¢/kWh in October 2026, about 15% under it) — cheap power that tips the comparison toward a heat pump. This page loads EIA's October 2026 Minnesota electricity price and September 2026 natural gas price into the calculator, shows the break-even COP, and covers the state's climate zones, groundwater, and the mistakes that flip the answer.</p>
   </div>
@@ -210,7 +210,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026), natural gas September 2026 (released Nov 30, 2026), propane and heating oil week of Dec 14, 2026. Minnesota residential averages. Last checked December 24, 2026.</p>
+    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026), natural gas September 2026 (released Nov 30, 2026), propane and heating oil week of Dec 21, 2026. Minnesota residential averages. Last checked December 25, 2026.</p>
 
     <section aria-label="Operating cost calculator">
       <div class="calc">
@@ -321,12 +321,12 @@
                 <tbody>
                   <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$712</td></tr>
                   <tr><td>Gas furnace (<span id="hpOtherAfue1">80</span>% AFUE)</td><td class="num" id="hpOtherGasQty">500 therms</td><td class="num" id="hpOtherGasCost">$816</td></tr>
-                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$1,185</td></tr>
-                  <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">361 gal</td><td class="num" id="hpOtherOilCost">$1,578</td></tr>
+                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$1,187</td></tr>
+                  <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">361 gal</td><td class="num" id="hpOtherOilCost">$1,534</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="field-note" id="hpOtherNote" style="margin-top:8px;">Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 14, 2026 where published.</p>
+            <p class="field-note" id="hpOtherNote" style="margin-top:8px;">Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 21, 2026 where published.</p>
             <div class="note-box">
               <p><strong>What's not included</strong>Equipment and installation cost, maintenance, duct work, auxiliary/backup heat, thermostat behavior, and rebates or tax credits. Results are planning estimates, not a quote or professional advice.</p>
             </div>
@@ -340,15 +340,15 @@
       <p class="section-lead">Every number in the calculator starts from an EIA published state average. You can overwrite any price with your own utility rate.</p>
       <div class="table-wrap">
         <table>
-          <caption>Minnesota vs U.S. average residential prices — EIA snapshot checked December 24, 2026</caption>
+          <caption>Minnesota vs U.S. average residential prices — EIA snapshot checked December 25, 2026</caption>
           <thead>
             <tr><th scope="col">Fuel</th><th scope="col" class="num">Minnesota</th><th scope="col" class="num">U.S. average</th><th scope="col">Data period</th><th scope="col">Source</th></tr>
           </thead>
           <tbody>
             <tr><td>Electricity</td><td class="num">15.80 ¢/kWh</td><td class="num">18.64 ¢/kWh</td><td>October 2026</td><td><a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">EIA Electric Power Monthly, Table 5.6.A</a></td></tr>
             <tr><td>Natural gas</td><td class="num">$16.93 / Mcf<br>($1.63 / therm)</td><td class="num">$26.05 / Mcf<br>($2.51 / therm)</td><td>September 2026</td><td><a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">EIA Natural Gas Monthly, Average Residential Price</a></td></tr>
-            <tr><td>Propane (excl. taxes)</td><td class="num">$2.168 / gal</td><td class="num">$2.808 / gal</td><td>Week of Dec 14, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
-            <tr><td>Heating oil, No. 2 (excl. taxes)</td><td class="num">$4.37 / gal</td><td class="num">$4.828 / gal</td><td>Week of Dec 14, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
+            <tr><td>Propane (excl. taxes)</td><td class="num">$2.171 / gal</td><td class="num">$2.808 / gal</td><td>Week of Dec 21, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
+            <tr><td>Heating oil, No. 2 (excl. taxes)</td><td class="num">$4.248 / gal</td><td class="num">$4.828 / gal</td><td>Week of Dec 21, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -401,7 +401,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><strong>Minimum-efficiency heat pump (7.5 HSPF2, COP 2.20):</strong> 5,329 kWh × $0.1580 = $842/yr — $26 more than the 80% furnace. The federal minimum rating is not a cold-climate rating.</li>
           <li><strong>Cold-climate ratings:</strong> 8.1 HSPF2 ducted (COP 2.37) ≈ $782/yr — $34 less than the 80% furnace; 8.5 HSPF2 (COP 2.49) ≈ $744/yr; 10 HSPF2 (COP 2.93) ≈ $632/yr, $184 less than the 80% furnace and $55 less than the 95% furnace.</li>
           <li><strong>Backup resistance heat:</strong> at 15.80¢/kWh, one MMBtu from electric resistance strips at COP 1 costs 293.07 × $0.1580 = <strong>$46.31</strong>, against $20.41 from an 80% gas furnace and $17.81 from a COP 2.6 heat pump. Every winter hour the heat pump leans on backup strips erases part of the savings.</li>
-          <li><strong>Propane furnace (80% AFUE):</strong> 547 gallons × $2.168 = $1,185/yr (95% AFUE: $998). The COP 2.6 heat pump saves $473/yr against it. <strong>Heating oil furnace (80%):</strong> 361 gallons × $4.37 = $1,578/yr (95% AFUE: $1,329).</li>
+          <li><strong>Propane furnace (80% AFUE):</strong> 547 gallons × $2.171 = $1,187/yr (95% AFUE: $1,000). The COP 2.6 heat pump saves $475/yr against it. <strong>Heating oil furnace (80%):</strong> 361 gallons × $4.248 = $1,534/yr (95% AFUE: $1,291).</li>
         </ul>
       </div>
     </section>
@@ -437,7 +437,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><strong>2. Comparing against an 80% furnace when your quote is a 95% furnace.</strong> The break-even COP jumps from 2.27 to 2.69. Units manufactured on or after December 18, 2028 must meet 95% AFUE under federal standards, so a replacement quote today is often already a condensing furnace.</li>
           <li><strong>3. Buying the 7.5 HSPF2 federal-minimum unit.</strong> COP 2.20 is below Minnesota's break-even 2.27 — the "efficient" heat pump costs $26/yr more than an 80% furnace. In zone 6A/7 look for ENERGY STAR cold-climate ratings: at least 8.1 HSPF2 (ducted) or 8.5 HSPF2 (non-ducted), COP ≥ 1.75 at 5°F, and ≥ 70% capacity at 5°F for ducted units.</li>
           <li><strong>4. Ignoring auxiliary resistance heat.</strong> At 15.80¢/kWh a MMBtu of resistance heat costs $46.31, 2.3 times the $20.41/MMBtu of an 80% gas furnace. In a zone 7 winter, how many hours the system relies on strips matters more than the headline HSPF2.</li>
-          <li><strong>5. Comparing to pipeline gas when your house runs on propane.</strong> Much of rural Minnesota has no gas main. Minnesota propane at $2.168/gal is cheaper than the national average, yet an 80% propane furnace still costs $1,185/yr against $712/yr for a COP 2.6 heat pump — a $473/yr gap, the opposite of the pipeline-gas story.</li>
+          <li><strong>5. Comparing to pipeline gas when your house runs on propane.</strong> Much of rural Minnesota has no gas main. Minnesota propane at $2.171/gal is cheaper than the national average, yet an 80% propane furnace still costs $1,187/yr against $712/yr for a COP 2.6 heat pump — a $475/yr gap, the opposite of the pipeline-gas story.</li>
           <li><strong>6. Counting on a federal tax credit.</strong> The federal Section 25C credit ended December 31, 2025. Rebates from the state or your utility change often — confirm them with the Minnesota Department of Commerce State Energy Office or your utility, and compare written quotes that include any required electrical or duct work.</li>
         </ul>
       </div>
@@ -448,7 +448,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <p class="section-lead">Annual operating cost for 40 MMBtu of delivered heat, EIA October 2026 electricity and September 2026 natural gas prices, heat pump COP 2.6, and an 80% AFUE gas furnace.</p>
       <div class="table-wrap">
         <table>
-          <caption>Heat pump vs 80% AFUE gas furnace around Minnesota (checked December 24, 2026)</caption>
+          <caption>Heat pump vs 80% AFUE gas furnace around Minnesota (checked December 25, 2026)</caption>
           <thead>
             <tr><th scope="col">State</th><th scope="col" class="num">Electricity (¢/kWh)</th><th scope="col" class="num">Natural gas ($/Mcf)</th><th scope="col" class="num">Heat pump (COP 2.6)</th><th scope="col" class="num">Gas furnace (80% AFUE)</th><th scope="col">Lower-cost option</th></tr>
           </thead>
@@ -470,9 +470,9 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). Minnesota residential average 15.80 ¢/kWh; U.S. average 18.64 ¢/kWh. Checked December 24, 2026.</li>
+          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). Minnesota residential average 15.80 ¢/kWh; U.S. average 18.64 ¢/kWh. Checked December 25, 2026.</li>
           <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — data for <strong>September 2026</strong>, released <strong>November 30, 2026</strong> (next release December 31, 2026). Minnesota $16.93/Mcf; U.S. average $26.05/Mcf.</li>
-          <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 14, 2026</strong>, released <strong>December 16, 2026</strong> (next release December 23, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. Minnesota: propane $2.168/gal, heating oil $4.37/gal, excluding taxes.</li>
+          <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 21, 2026</strong>, released <strong>December 23, 2026</strong> (next release December 30, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. Minnesota: propane $2.171/gal, heating oil $4.248/gal, excluding taxes.</li>
           <li><strong>Gas heat content &amp; Btu factors:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_EPG0_VGTH_BTUCF_A.htm" rel="noopener">Heat Content of Natural Gas Delivered to Consumers</a> (1,037 Btu/cf annual 2025; 1,033 Btu/cf September 2026) and <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412 Btu; 1 therm = 100,000 Btu; propane 91,452 Btu/gal; heating oil 138,500 Btu/gal).</li>
           <li><strong>Climate zones:</strong> International Code Council, <a href="https://codes.iccsafe.org/content/IECC2021P2/chapter-3-ce-general-requirements" rel="noopener">2021 IECC Chapter 3</a>, Table C301.1 (county climate zones) and Table C301.3 (HDD65°F definitions); Pacific Northwest National Laboratory, <a href="https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-33270.pdf" rel="noopener">PNNL-33270</a> (Building America climate zones by county, 2022).</li>
           <li><strong>Heating degree days:</strong> NOAA NCEI, <a href="https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals" rel="noopener">1991–2020 U.S. Climate Normals</a>, station USW00014922 (Minneapolis/St. Paul AP): 7,399 HDD65°F, 830 CDD65°F per year.</li>
@@ -497,7 +497,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
         </details>
         <details>
           <summary>What about propane and heating oil furnaces in Minnesota?</summary>
-          <p>At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 prices give a propane furnace about $1,185 a year (547 gallons at $2.168/gal) and a heating oil furnace about $1,578 a year (361 gallons at $4.37/gal), compared with $712 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $998 and $1,329. Minnesota propane is well below the U.S. average of $2.808/gal, so rural households without pipeline gas should compare a heat pump against propane ($1,185), not against pipeline gas.</p>
+          <p>At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-21, 2026 prices give a propane furnace about $1,187 a year (547 gallons at $2.171/gal) and a heating oil furnace about $1,534 a year (361 gallons at $4.248/gal), compared with $712 for a COP 2.6 heat pump. At 95% AFUE those furnace costs fall to about $1,000 and $1,291. Minnesota propane is well below the U.S. average of $2.818/gal, so rural households without pipeline gas should compare a heat pump against propane ($1,187), not against pipeline gas.</p>
         </details>
         <details>
           <summary>Does the calculator include Minnesota rebates or installation costs?</summary>
@@ -533,10 +533,16 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <p>At Minnesota prices, a UEF 3.3 heat pump water heater runs about $184/yr against $334/yr for a gas tank.</p>
           <a class="card-link" href="heat-pump-water-heater-cost.html?state=MN">Open the calculator</a>
         </article>
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Dual-Fuel Heat Pump Switchover Temperature Calculator</h3>
+          <p>Minnesota prices with the example COP curve: the economic switchover against an 80% AFUE gas furnace is about 12°F (break-even COP 2.27).</p>
+          <a class="card-link" href="dual-fuel-heat-pump-crossover-temperature-calculator.html?state=MN">Open the switchover calculator</a>
+        </article>
       </div>
     </section>
 
-    <p class="updated">Last updated: December 24, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 25, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -556,6 +562,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
           <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
           <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Dual-Fuel Switchover Temp</a></li>
           <li><a href="/">All calculators</a></li>
         </ul>
       </div>
@@ -570,7 +577,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 25, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

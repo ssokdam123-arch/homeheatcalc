@@ -34,7 +34,7 @@
         "name": "HomeHeatCalc",
         "url": "https://homeheatcalc.com/"
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "Organization",
@@ -45,7 +45,7 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
       "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
@@ -64,7 +64,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -88,7 +88,7 @@
           "name": "Where do the fuel prices on HomeHeatCalc come from?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A for October 2026 electricity and the Natural Gas Monthly average residential price for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 14, 2026. Every calculator page shows the data period, release date, and source link."
+            "text": "Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A for October 2026 electricity and the Natural Gas Monthly average residential price for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 21, 2026. Every calculator page shows the data period, release date, and source link."
           }
         },
         {
@@ -108,7 +108,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     }
   ]
 }
@@ -147,7 +147,7 @@
     <div class="answer-box" aria-label="Quick answer">
       <p><strong>Quick answer:</strong> At U.S. average EIA prices (18.64¢/kWh electricity, October 2026; $26.05/Mcf natural gas, September 2026), a seasonal-COP 2.6 heat pump costs about $840 a year against $1,256 for an 80% AFUE gas furnace for 40 MMBtu of heat, and a UEF 3.3 heat pump water heater costs about $217 against $514 for a UEF 0.64 gas tank.</p>
       <p>Every calculator loads state-level EIA prices, shows its formula, and states when it was last checked.</p>
-      <p class="answer-note">Based on EIA October 2026 residential electricity averages, September 2026 natural gas averages, and a 40 MMBtu heating load. Last checked December 24, 2026. Every calculator shows its inputs, sources, and last-checked date.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages, September 2026 natural gas averages, and a 40 MMBtu heating load. Last checked December 25, 2026. Every calculator shows its inputs, sources, and last-checked date.</p>
     </div>
     <p class="lead">Three free calculators built on official U.S. EIA fuel prices and DOE test methods: compare a heat pump with a gas furnace, size a tankless water heater for winter groundwater, and see whether a heat pump water heater pays back against a gas tank.</p>
     <div class="hero-actions">
@@ -291,11 +291,26 @@
     </section>
 
     <section>
+      <h2>New: dual-fuel switchover temperature</h2>
+      <p class="section-lead">The outdoor temperature where a heat pump and your backup furnace cost the same per MMBtu of delivered heat — using EIA state prices and your unit's COP curve.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Dual-Fuel Heat Pump Switchover Temperature Calculator</h3>
+          <p class="card-stat">≤ 5°F<small> economic switchover at U.S. average prices (80% AFUE gas, example COP curve)*</small></p>
+          <p>Enter your state, backup fuel (natural gas, propane, or heating oil), AFUE, and the heat pump's COP at 47°F and 5°F. Get the break-even COP, switchover temperature, cost per MMBtu at 47/32/17/5°F, annual savings, and a 38-state table.</p>
+          <a class="card-link" href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Open the calculator</a>
+        </article>
+      </div>
+      <p class="table-note">*U.S. average October 2026 electricity (18.64¢/kWh) and September 2026 natural gas ($26.05/Mcf), 80% AFUE, COP 3.68 at 47°F and 2.00 at 5°F (one published example — replace with your unit's data), 40 MMBtu delivered heat. Your numbers will differ.</p>
+    </section>
+
+    <section>
       <h2>Latest U.S. average fuel prices used on this site</h2>
-      <p class="section-lead">Every price below is a published EIA average with its own period and release date. We checked all four on <strong>December 24, 2026</strong> and will refresh them after the next EIA releases (January 25, 2027 for electricity; December 23, 2026 for heating fuels; December 31, 2026 for natural gas).</p>
+      <p class="section-lead">Every price below is a published EIA average with its own period and release date. We checked all four on <strong>December 25, 2026</strong> and will refresh them after the next EIA releases (January 25, 2027 for electricity; December 30, 2026 for heating fuels; December 31, 2026 for natural gas).</p>
       <div class="table-wrap">
         <table>
-          <caption>U.S. residential average prices — snapshot checked December 24, 2026</caption>
+          <caption>U.S. residential average prices — snapshot checked December 25, 2026</caption>
           <thead>
             <tr>
               <th scope="col">Fuel</th>
@@ -322,16 +337,16 @@
             </tr>
             <tr>
               <td>Propane (residential, excl. taxes)</td>
-              <td class="num">$2.808 / gal</td>
-              <td>Week of Dec 14, 2026</td>
-              <td>Dec 16, 2026</td>
+              <td class="num">$2.818 / gal</td>
+              <td>Week of Dec 21, 2026</td>
+              <td>Dec 23, 2026</td>
               <td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td>
             </tr>
             <tr>
               <td>Heating oil, No. 2 (residential, excl. taxes)</td>
-              <td class="num">$4.828 / gal</td>
-              <td>Week of Dec 14, 2026</td>
-              <td>Dec 16, 2026</td>
+              <td class="num">$4.756 / gal</td>
+              <td>Week of Dec 21, 2026</td>
+              <td>Dec 23, 2026</td>
               <td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td>
             </tr>
           </tbody>
@@ -364,7 +379,7 @@
       <div class="faq">
         <details open>
           <summary>Where do the fuel prices on HomeHeatCalc come from?</summary>
-          <p>Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A for October 2026 electricity and the Natural Gas Monthly average residential price for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 14, 2026. Every calculator page shows the data period, release date, and source link.</p>
+          <p>Electricity and natural gas prices come from the U.S. Energy Information Administration (EIA): Electric Power Monthly Table 5.6.A for October 2026 electricity and the Natural Gas Monthly average residential price for September 2026. Propane and heating oil prices come from EIA's Weekly Heating Oil and Propane Update for the week of December 21, 2026. Every calculator page shows the data period, release date, and source link.</p>
         </details>
         <details>
           <summary>Are the calculators free to use?</summary>
@@ -396,6 +411,7 @@
           <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
           <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
           <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Dual-Fuel Switchover Temp</a></li>
           <li><a href="/">All calculators</a></li>
         </ul>
       </div>
@@ -410,7 +426,7 @@
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 25, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

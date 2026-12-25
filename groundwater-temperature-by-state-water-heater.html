@@ -65,7 +65,7 @@
       "description": "State-level average groundwater temperature from the Rinnai map with the temperature rise to 120°F, required BTU/h, tankless size class, and electric kW/amps for a chosen flow.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-23",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -88,7 +88,7 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
       "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
@@ -107,7 +107,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -125,14 +125,14 @@
     },
     {
       "@type": "FAQPage",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "What is the groundwater temperature in my state?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F to 75°F depending on where you live. The colder-end presets used on this site run from 35°F in Minnesota and Alaska to 75°F in Hawaii, with 37°F in North Dakota, Wisconsin, Michigan and Maine, 42°F in New York and most of the northern Plains, 47°F across much of the Northeast and Midwest, 57°F in Texas and Oklahoma, and 67°F in Florida and the Gulf states. The table on this page lists the full range for all 50 states and the District of Columbia. The map shows general zones — actual inlet temperature varies with local geology and season, so measure your own cold tap in winter if you can."
+            "text": "On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F to 75°F depending on where you live. The colder-end presets used on this site run from 35°F in Minnesota and Alaska to 75°F in Hawaii, with 37°F in North Dakota, Wisconsin, Michigan, Maine, Colorado and Wyoming, 42°F in New York and most of the northern Plains, 47°F across much of the Northeast and Midwest, 57°F in Texas, Oklahoma, Arkansas, Georgia and Tennessee, 62°F in Alabama, Louisiana, Mississippi and South Carolina, and 67°F in Florida. The table on this page lists the full range for all 50 states and the District of Columbia. The map shows general zones — actual inlet temperature varies with local geology and season, so measure your own cold tap in winter if you can."
           }
         },
         {
@@ -208,7 +208,7 @@
   <div class="answer-box" aria-label="Quick answer">
     <p><strong>Quick answer:</strong> On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F in Minnesota and Alaska to 75°F in Hawaii, with most Northeast and Great Lakes states in the 42–47°F bands.</p>
     <p>At a 120°F setpoint, a 4.0 GPM two-shower load needs 90,000 BTU/h of heat in Hawaii (45°F rise, 120,000 BTU/h class) but 170,000 BTU/h in Minnesota (85°F rise, 199,000 BTU/h class) — a 199,000 BTU/h gas unit at 93% efficiency.</p>
-    <p class="answer-note">Groundwater ranges: Rinnai North America Ground Water Temperature Map (2022), colder end used as the sizing preset. Sizing: 500 × GPM × ΔT; gas input at 93% efficiency. Last checked December 24, 2026.</p>
+    <p class="answer-note">Groundwater ranges: Rinnai North America Ground Water Temperature Map (2022), colder end used as the sizing preset. Sizing: 500 × GPM × ΔT; gas input at 93% efficiency. Last checked December 25, 2026.</p>
   </div>
     <p class="lead">Your winter groundwater temperature sets the temperature rise a tankless water heater must deliver — the colder the water, the larger the unit. This page lists the Rinnai map range for every state, the conservative colder-end preset used for sizing, and what that means in BTU/h, unit class, and amps for a two-shower load.</p>
   </div>
@@ -216,7 +216,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Groundwater source: Rinnai North America Ground Water Temperature Map (2022), which reproduces the U.S. EPA shallow groundwater map; the colder end of each state's range is used as the winter sizing preset. Sizing equation: 500 × GPM × ΔT. Last checked December 24, 2026.</p>
+    <p class="updated">Groundwater source: Rinnai North America Ground Water Temperature Map (2022), which reproduces the U.S. EPA shallow groundwater map; the colder end of each state's range is used as the winter sizing preset. Sizing equation: 500 × GPM × ΔT. Last checked December 25, 2026.</p>
 
     <section aria-label="Groundwater temperature by state calculator">
       <div class="calc">
@@ -304,8 +304,8 @@ Electric power (kW)   = Required heat ÷ 3,412.14 ÷ 0.99
 Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       </div>
       <ul>
-        <li><strong>Coldest states:</strong> Minnesota and Alaska use a 35°F preset (range 35–42°F); North Dakota, Wisconsin, Michigan and Maine 37°F; New York, Vermont, New Hampshire, Iowa, South Dakota and much of the Mountain West 42°F.</li>
-        <li><strong>Warmest states:</strong> Hawaii 75°F; Florida, South Carolina, Georgia, Mississippi, Louisiana and Alabama 62–67°F; Texas 57–72°F.</li>
+        <li><strong>Coldest states:</strong> Minnesota and Alaska use a 35°F preset (range 35–42°F); North Dakota, Wisconsin, Michigan, Maine, Colorado and Wyoming 37°F; New York, Vermont, New Hampshire, Iowa, South Dakota and much of the Mountain West 42°F.</li>
+        <li><strong>Warmest states:</strong> Hawaii 75°F; Florida 67°F (range 67–77°F); South Carolina, Mississippi, Louisiana and Alabama 62–67°F; Georgia 57–67°F; Texas 57–72°F.</li>
         <li><strong>What it means in practice:</strong> two 2.0 GPM showers (4.0 GPM) at 120°F need a 120,000 BTU/h class unit in Hawaii and Florida, 140,000 in Texas, 160,000 in Massachusetts and California, 180,000 in New York, and 199,000 in Minnesota and Alaska — before any electric sizing, which needs roughly 26–50 kW.</li>
       </ul>
     </section>
@@ -315,7 +315,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       <p class="section-lead">Rinnai map range for average inlet groundwater, the colder-end preset used for sizing, the rise to a 120°F setpoint, and what a two-shower load (4.0 GPM) needs. The 199,000 BTU/h column is what the largest common residential gas tankless unit delivers at 93% efficiency.</p>
       <div class="table-wrap">
         <table>
-          <caption>Groundwater temperature by state and tankless water heater sizing — two 2.0 GPM showers, 120°F setpoint (checked December 24, 2026)</caption>
+          <caption>Groundwater temperature by state and tankless water heater sizing — two 2.0 GPM showers, 120°F setpoint (checked December 25, 2026)</caption>
           <thead>
             <tr>
               <th scope="col">State</th>
@@ -403,7 +403,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       <div class="faq">
         <details open>
           <summary>What is the groundwater temperature in my state?</summary>
-          <p>On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F to 75°F depending on where you live. The colder-end presets used on this site run from 35°F in Minnesota and Alaska to 75°F in Hawaii, with 37°F in North Dakota, Wisconsin, Michigan and Maine, 42°F in New York and most of the northern Plains, 47°F across much of the Northeast and Midwest, 57°F in Texas and Oklahoma, and 67°F in Florida and the Gulf states. The table on this page lists the full range for all 50 states and the District of Columbia. The map shows general zones — actual inlet temperature varies with local geology and season, so measure your own cold tap in winter if you can.</p>
+          <p>On the Rinnai U.S. groundwater map (2022), average inlet groundwater ranges from 35°F to 75°F depending on where you live. The colder-end presets used on this site run from 35°F in Minnesota and Alaska to 75°F in Hawaii, with 37°F in North Dakota, Wisconsin, Michigan, Maine, Colorado and Wyoming, 42°F in New York and most of the northern Plains, 47°F across much of the Northeast and Midwest, 57°F in Texas, Oklahoma, Arkansas, Georgia and Tennessee, 62°F in Alabama, Louisiana, Mississippi and South Carolina, and 67°F in Florida. The table on this page lists the full range for all 50 states and the District of Columbia. The map shows general zones — actual inlet temperature varies with local geology and season, so measure your own cold tap in winter if you can.</p>
         </details>
         <details>
           <summary>What temperature rise does a tankless water heater need?</summary>
@@ -472,7 +472,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       </div>
     </section>
 
-    <p class="updated">Last updated: December 24, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 25, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -492,6 +492,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
           <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
           <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
           <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Dual-Fuel Switchover Temp</a></li>
           <li><a href="/">All calculators</a></li>
         </ul>
       </div>
@@ -506,7 +507,7 @@ Max GPM from 199k     = 199,000 × 0.93 ÷ (500 × ΔT)
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 25, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

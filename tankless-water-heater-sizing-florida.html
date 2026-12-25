@@ -65,8 +65,8 @@
       },
       "description": "Sizes a gas or electric tankless water heater for Florida using the 67°F winter groundwater preset, the 500 × GPM × ΔT sizing equation, and typical fixture flow rates.",
       "softwareVersion": "2026.12",
-      "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -90,7 +90,7 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
       "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
@@ -109,7 +109,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -161,7 +161,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     }
   ]
 }
@@ -201,7 +201,7 @@
     <div class="answer-box" aria-label="Quick answer">
       <p><strong>Quick answer:</strong> The Florida preset is 67°F, so heating to 120°F is a 53°F rise. One 2.0 GPM shower plus a 1.5 GPM kitchen faucet (3.5 GPM) needs 500 × 3.5 × 53 = 92,750 BTU/h of heat output, or about 99,731 BTU/h of gas input at 93% efficiency — a 120,000 BTU/h class unit.</p>
       <p>Two 2.0 GPM showers (4.0 GPM) need 106,000 BTU/h of output (about 113,978 BTU/h of gas input), a 120,000 BTU/h class unit; a shower plus a 4.0 GPM bathtub filler (6.0 GPM) needs 159,000 BTU/h (about 170,968 BTU/h of input), a 180,000 BTU/h class unit.</p>
-      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on the 500 × GPM × ΔT sizing equation and the Rinnai U.S. groundwater map (2022), colder end of each state's range. Last checked December 25, 2026. Edit the inputs in the calculator below.</p>
     </div>
     <p class="lead">Florida's winter groundwater is among the warmest in the U.S. — 67–77°F on the Rinnai map — so the rise to 120°F is only 43–53°F, and the same tankless unit delivers far more hot water than in northern states. This page loads the Florida groundwater preset (67°F) into the sizing calculator and walks through the gas input, electric power, and unit size class for common fixture combinations. Florida's residential electricity price (15.38¢/kWh, EIA October 2026) is about 17% below the U.S. average, which also makes the electric comparison worth running.</p>
   </div>
@@ -209,7 +209,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). Florida winter groundwater preset: 67°F (Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of each state's range). Checked December 24, 2026.</p>
+    <p class="updated">Method: DOE / PNNL Building America sizing equation (500 × GPM × ΔT). Florida winter groundwater preset: 67°F (Rinnai U.S. groundwater map (2022), reproducing the EPA shallow groundwater map, colder end of each state's range). Checked December 25, 2026.</p>
 
     <section aria-label="Tankless sizing calculator">
       <div class="calc">
@@ -437,7 +437,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 24, 2026.</li>
+          <li><strong>DOE / PNNL sizing formula and fixture flows:</strong> U.S. Department of Energy, Building America Solution Center — <a href="https://basc.pnnl.gov/redcalc/tool/dhw-instantaneous-sizing" rel="noopener">DHW Instantaneous Sizing</a> (input heat value = peak flow × temperature rise × 500 ÷ recovery efficiency; Table 1 typical flow rates from ASHRAE Handbook of Fundamentals). Accessed December 25, 2026.</li>
           <li><strong>DOE tankless guidance:</strong> DOE Building America, <a href="https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf" rel="noopener">Measure Guideline: Transitioning to a Tankless Water Heater</a> (IBACOS, September 2012) — desired output temperature 120°F for most uses; size on the minimum incoming water temperature.</li>
           <li><strong>Sizing steps and groundwater:</strong> PNNL Building America Solution Center, <a href="https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters" rel="noopener">Gas-Fired Tankless Water Heaters</a> — list coincident draws, use winter groundwater temperature, minimum activation flow ~0.5 GPM.</li>
           <li><strong>Groundwater temperature map:</strong> Rinnai America, <a href="https://www.rinnai.ca/download/download?filename=Condensing+Group+Water+Temperature+Guide+US+and+Canada.pdf&amp;path=%2Fs--mf1nDZGN--%2Fq9skyf0gbfxyyuvgba9h.pdf" rel="noopener">United States &amp; Canada Ground Water Temperature Map</a> (08/2022), which reproduces the U.S. EPA shallow groundwater temperature map (after Collins, 1925). State presets use the colder end of each state's range.</li>
@@ -499,7 +499,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </section>
 
-    <p class="updated">Last updated: December 24, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
+    <p class="updated">Last updated: December 25, 2026. Sizing is a planning estimate — always confirm the final unit against the manufacturer's flow-versus-temperature-rise table and local code. See our <a href="disclaimer.html">disclaimer</a>.</p>
   </div>
 </main>
 
@@ -519,6 +519,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
           <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
           <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
           <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Dual-Fuel Switchover Temp</a></li>
           <li><a href="/">All calculators</a></li>
         </ul>
       </div>
@@ -533,7 +534,7 @@ Unit size class          = round gas input up to 120k / 140k / 160k / 180k / 199
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 25, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>

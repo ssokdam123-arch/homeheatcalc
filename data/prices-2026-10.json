@@ -1,11 +1,11 @@
 {
-  "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+  "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
   "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
   "homepage": "https://homeheatcalc.com/",
   "pricePeriods": {
     "electricity": "2026-10 (EIA Electric Power Monthly Table 5.6.A, released 2026-12-22; next release 2027-01-25)",
     "naturalGas": "2026-09 (EIA Natural Gas Monthly average residential price, released 2026-11-30)",
-    "propaneAndHeatingOil": "week of 2026-12-14 (EIA Weekly Heating Oil and Propane Update, released 2026-12-16)",
+    "propaneAndHeatingOil": "week of 2026-12-21 (EIA Weekly Heating Oil and Propane Update, released 2026-12-23; next release 2026-12-30)",
     "groundwater": "Rinnai North America Ground Water Temperature Map (08/2022), colder end of each state's range"
   },
   "sources": [
@@ -23,13 +23,13 @@
     "gw": "degrees F",
     "gwRange": "degrees F [colder end, warmer end]"
   },
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "us": {
     "name": "U.S. average",
     "elec": 18.64,
     "gas": 26.05,
-    "propane": 2.808,
-    "oil": 4.828,
+    "propane": 2.818,
+    "oil": 4.756,
     "gw": null
   },
   "states": {
@@ -37,7 +37,7 @@
       "name": "Alabama",
       "elec": 16.8,
       "gas": 26.27,
-      "propane": null,
+      "propane": 3.709,
       "oil": null,
       "gw": 62,
       "gwRange": [
@@ -73,7 +73,7 @@
       "name": "Arkansas",
       "elec": 13.84,
       "gas": 33.33,
-      "propane": 2.735,
+      "propane": 2.739,
       "oil": null,
       "gw": 57,
       "gwRange": [
@@ -97,7 +97,7 @@
       "name": "Colorado",
       "elec": 17.04,
       "gas": 16.55,
-      "propane": 2.518,
+      "propane": 2.53,
       "oil": null,
       "gw": 37,
       "gwRange": [
@@ -109,8 +109,8 @@
       "name": "Connecticut",
       "elec": 25.26,
       "gas": 27.94,
-      "propane": 4.286,
-      "oil": 4.479,
+      "propane": 4.341,
+      "oil": 4.464,
       "gw": 47,
       "gwRange": [
         47,
@@ -121,8 +121,8 @@
       "name": "Delaware",
       "elec": 19.9,
       "gas": 36.42,
-      "propane": 3.958,
-      "oil": 5.23,
+      "propane": 3.992,
+      "oil": 5.206,
       "gw": 52,
       "gwRange": [
         52,
@@ -145,7 +145,7 @@
       "name": "Florida",
       "elec": 15.38,
       "gas": null,
-      "propane": null,
+      "propane": 5.185,
       "oil": null,
       "gw": 67,
       "gwRange": [
@@ -157,7 +157,7 @@
       "name": "Georgia",
       "elec": 15.11,
       "gas": 44.56,
-      "propane": 3.296,
+      "propane": 3.324,
       "oil": null,
       "gw": 57,
       "gwRange": [
@@ -181,7 +181,7 @@
       "name": "Idaho",
       "elec": 13.25,
       "gas": 11.77,
-      "propane": 2.729,
+      "propane": 2.722,
       "oil": null,
       "gw": 42,
       "gwRange": [
@@ -193,7 +193,7 @@
       "name": "Illinois",
       "elec": 19.95,
       "gas": 21.58,
-      "propane": 2.039,
+      "propane": 2.054,
       "oil": null,
       "gw": 47,
       "gwRange": [
@@ -205,8 +205,8 @@
       "name": "Indiana",
       "elec": 18.14,
       "gas": 21.47,
-      "propane": 2.793,
-      "oil": 4.12,
+      "propane": 2.772,
+      "oil": 4.052,
       "gw": 47,
       "gwRange": [
         47,
@@ -217,8 +217,8 @@
       "name": "Iowa",
       "elec": 14.45,
       "gas": 21.51,
-      "propane": 1.778,
-      "oil": 4.215,
+      "propane": 1.774,
+      "oil": 4.069,
       "gw": 42,
       "gwRange": [
         42,
@@ -229,7 +229,7 @@
       "name": "Kansas",
       "elec": 15.45,
       "gas": null,
-      "propane": 2.29,
+      "propane": 2.314,
       "oil": null,
       "gw": 52,
       "gwRange": [
@@ -241,8 +241,8 @@
       "name": "Kentucky",
       "elec": 14.17,
       "gas": 35.12,
-      "propane": 2.791,
-      "oil": 4.622,
+      "propane": 2.793,
+      "oil": 4.443,
       "gw": 52,
       "gwRange": [
         52,
@@ -265,8 +265,8 @@
       "name": "Maine",
       "elec": 30.44,
       "gas": null,
-      "propane": 3.602,
-      "oil": 4.833,
+      "propane": 3.609,
+      "oil": 4.71,
       "gw": 37,
       "gwRange": [
         37,
@@ -277,8 +277,8 @@
       "name": "Maryland",
       "elec": 22.2,
       "gas": null,
-      "propane": 3.951,
-      "oil": 5.16,
+      "propane": 3.975,
+      "oil": 5.018,
       "gw": 52,
       "gwRange": [
         52,
@@ -289,8 +289,8 @@
       "name": "Massachusetts",
       "elec": 30.94,
       "gas": 31.72,
-      "propane": 3.744,
-      "oil": 4.843,
+      "propane": 3.726,
+      "oil": 4.823,
       "gw": 47,
       "gwRange": [
         47,
@@ -301,8 +301,8 @@
       "name": "Michigan",
       "elec": 22.84,
       "gas": 17.16,
-      "propane": 2.496,
-      "oil": 4.214,
+      "propane": 2.499,
+      "oil": 4.012,
       "gw": 37,
       "gwRange": [
         37,
@@ -313,8 +313,8 @@
       "name": "Minnesota",
       "elec": 15.8,
       "gas": 16.93,
-      "propane": 2.168,
-      "oil": 4.37,
+      "propane": 2.171,
+      "oil": 4.248,
       "gw": 35,
       "gwRange": [
         35,
@@ -325,7 +325,7 @@
       "name": "Mississippi",
       "elec": 15.34,
       "gas": 35.4,
-      "propane": 3.217,
+      "propane": 3.225,
       "oil": null,
       "gw": 62,
       "gwRange": [
@@ -337,7 +337,7 @@
       "name": "Missouri",
       "elec": 13.46,
       "gas": 34.14,
-      "propane": 2.317,
+      "propane": 2.321,
       "oil": null,
       "gw": 52,
       "gwRange": [
@@ -349,7 +349,7 @@
       "name": "Montana",
       "elec": 15.12,
       "gas": 13.88,
-      "propane": 2.388,
+      "propane": 2.397,
       "oil": null,
       "gw": 42,
       "gwRange": [
@@ -361,8 +361,8 @@
       "name": "Nebraska",
       "elec": 13.73,
       "gas": 25.54,
-      "propane": 1.82,
-      "oil": 3.947,
+      "propane": 1.821,
+      "oil": 3.839,
       "gw": 47,
       "gwRange": [
         47,
@@ -385,8 +385,8 @@
       "name": "New Hampshire",
       "elec": 29.24,
       "gas": null,
-      "propane": 3.864,
-      "oil": 4.917,
+      "propane": 3.894,
+      "oil": 4.743,
       "gw": 42,
       "gwRange": [
         42,
@@ -397,8 +397,8 @@
       "name": "New Jersey",
       "elec": 23.36,
       "gas": 19.26,
-      "propane": 4.113,
-      "oil": 5.044,
+      "propane": 4.101,
+      "oil": 5.004,
       "gw": 47,
       "gwRange": [
         47,
@@ -421,8 +421,8 @@
       "name": "New York",
       "elec": 28.59,
       "gas": 28.7,
-      "propane": 3.783,
-      "oil": 5.114,
+      "propane": 3.817,
+      "oil": 5.034,
       "gw": 42,
       "gwRange": [
         42,
@@ -433,8 +433,8 @@
       "name": "North Carolina",
       "elec": 16.77,
       "gas": null,
-      "propane": 3.742,
-      "oil": 4.838,
+      "propane": 3.747,
+      "oil": 4.731,
       "gw": 52,
       "gwRange": [
         52,
@@ -457,8 +457,8 @@
       "name": "Ohio",
       "elec": 19.77,
       "gas": null,
-      "propane": 2.858,
-      "oil": 4.35,
+      "propane": 2.855,
+      "oil": 4.24,
       "gw": 47,
       "gwRange": [
         47,
@@ -469,7 +469,7 @@
       "name": "Oklahoma",
       "elec": 14.66,
       "gas": 44.3,
-      "propane": 2.485,
+      "propane": 2.49,
       "oil": null,
       "gw": 57,
       "gwRange": [
@@ -493,8 +493,8 @@
       "name": "Pennsylvania",
       "elec": 22.14,
       "gas": 26.42,
-      "propane": 3.259,
-      "oil": 4.63,
+      "propane": 3.3,
+      "oil": 4.547,
       "gw": 47,
       "gwRange": [
         47,
@@ -505,8 +505,8 @@
       "name": "Rhode Island",
       "elec": 34.22,
       "gas": 30.65,
-      "propane": 4.086,
-      "oil": 4.734,
+      "propane": 4.054,
+      "oil": 4.777,
       "gw": 47,
       "gwRange": [
         47,
@@ -529,7 +529,7 @@
       "name": "South Dakota",
       "elec": 15.75,
       "gas": 17.0,
-      "propane": 1.958,
+      "propane": 1.965,
       "oil": null,
       "gw": 42,
       "gwRange": [
@@ -541,7 +541,7 @@
       "name": "Tennessee",
       "elec": 13.21,
       "gas": 22.17,
-      "propane": 3.444,
+      "propane": 3.422,
       "oil": null,
       "gw": 57,
       "gwRange": [
@@ -553,7 +553,7 @@
       "name": "Texas",
       "elec": 16.17,
       "gas": 39.03,
-      "propane": 3.224,
+      "propane": 3.236,
       "oil": null,
       "gw": 57,
       "gwRange": [
@@ -565,7 +565,7 @@
       "name": "Utah",
       "elec": 12.78,
       "gas": 12.63,
-      "propane": 2.558,
+      "propane": 2.546,
       "oil": null,
       "gw": 42,
       "gwRange": [
@@ -578,7 +578,7 @@
       "elec": 25.77,
       "gas": 32.37,
       "propane": 3.884,
-      "oil": 4.672,
+      "oil": 4.636,
       "gw": 42,
       "gwRange": [
         42,
@@ -589,8 +589,8 @@
       "name": "Virginia",
       "elec": 17.89,
       "gas": null,
-      "propane": 3.754,
-      "oil": 4.954,
+      "propane": 3.767,
+      "oil": 4.817,
       "gw": 47,
       "gwRange": [
         47,
@@ -625,8 +625,8 @@
       "name": "Wisconsin",
       "elec": 18.94,
       "gas": 17.0,
-      "propane": 2.15,
-      "oil": 4.148,
+      "propane": 2.166,
+      "oil": 3.995,
       "gw": 37,
       "gwRange": [
         37,

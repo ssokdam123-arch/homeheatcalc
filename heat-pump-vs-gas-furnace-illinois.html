@@ -65,7 +65,7 @@
       "description": "Compares annual operating cost of a heat pump and a gas furnace in Illinois using EIA state residential fuel prices (October 2026 electricity, September 2026 natural gas), seasonal COP, and furnace AFUE.",
       "softwareVersion": "2026.12",
       "datePublished": "2026-12-20",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "publisher": {
         "@type": "Organization",
         "name": "HomeHeatCalc",
@@ -91,7 +91,7 @@
     },
     {
       "@type": "Dataset",
-      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 14, 2026 propane and heating oil)",
+      "name": "HomeHeatCalc U.S. residential heating fuel prices (EIA, October 2026 electricity; September 2026 natural gas; week of December 21, 2026 propane and heating oil)",
       "description": "State-level residential electricity (cents/kWh), natural gas ($/Mcf), propane and heating oil ($/gal), and winter-leaning groundwater temperature (degrees F) used by HomeHeatCalc calculators.",
       "url": "https://homeheatcalc.com/data/prices-2026-10.json",
       "creator": {
@@ -110,7 +110,7 @@
         "@type": "Place",
         "name": "United States"
       },
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "variableMeasured": [
         "Residential electricity price (cents/kWh)",
         "Residential natural gas price ($/Mcf)",
@@ -150,7 +150,7 @@
           "name": "What about propane and heating oil furnaces in Illinois?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 propane price for Illinois ($2.039/gal) gives a propane furnace about $1,115 a year (547 gallons); at 95% AFUE, about $939. EIA's weekly update does not publish an Illinois heating oil price, so the calculator shows “—” for heating oil in Illinois — do not substitute the U.S. average without checking your local supplier's price."
+            "text": "At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-21, 2026 propane price for Illinois ($2.054/gal) gives a propane furnace about $1,123 a year (547 gallons); at 95% AFUE, about $946. EIA's weekly update does not publish an Illinois heating oil price, so the calculator shows “—” for heating oil in Illinois — do not substitute the U.S. average without checking your local supplier's price."
           }
         },
         {
@@ -162,7 +162,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     }
   ]
 }
@@ -202,7 +202,7 @@
     <div class="answer-box" aria-label="Quick answer">
       <p><strong>Quick answer:</strong> At EIA's October 2026 Illinois residential electricity price (19.95¢/kWh) and September 2026 natural gas price ($21.58/Mcf, about $2.08/therm), a heat pump with a seasonal COP of 2.6 costs about $900 a year to deliver 40 MMBtu of heat, while an 80% AFUE gas furnace costs about $1,041 — a saving of about $141 a year.</p>
       <p>The break-even COP is 2.25 against an 80% AFUE furnace, or 2.67 against a 95% AFUE condensing furnace ($876 a year — $23 a year less than the heat pump).</p>
-      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 24, 2026. Edit the inputs in the calculator below.</p>
+      <p class="answer-note">Based on EIA October 2026 residential electricity averages (released December 22, 2026) and September 2026 natural gas averages (released November 30, 2026). Last checked December 25, 2026. Edit the inputs in the calculator below.</p>
     </div>
     <p class="lead">Illinois sits on the dividing line: electricity is about 7% above the U.S. average (19.95¢/kWh) while natural gas is 17% below it ($21.58/Mcf, about $2.08/therm). That makes a COP 2.6 heat pump a clear winner against an 80% furnace — but a 95% condensing furnace now edges it out. This page loads the October 2026 Illinois electricity price and September 2026 natural gas price, shows the break-even COP, and covers the state's 5A/4A climate split and the mistakes that flip the answer.</p>
   </div>
@@ -210,7 +210,7 @@
 
 <main id="main">
   <div class="wrap">
-    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026), natural gas September 2026 (released Nov 30, 2026), propane and heating oil week of Dec 14, 2026. Illinois residential averages. Last checked December 24, 2026.</p>
+    <p class="updated" id="hpUpdated">Fuel prices: EIA, electricity October 2026 (released Dec 22, 2026), natural gas September 2026 (released Nov 30, 2026), propane and heating oil week of Dec 21, 2026. Illinois residential averages. Last checked December 25, 2026.</p>
 
     <section aria-label="Operating cost calculator">
       <div class="calc">
@@ -321,12 +321,12 @@
                 <tbody>
                   <tr><td>Heat pump (COP <span id="hpOtherCop">2.6</span>)</td><td class="num" id="hpOtherHpQty">4,509 kWh</td><td class="num" id="hpOtherHpCost">$900</td></tr>
                   <tr><td>Gas furnace (<span id="hpOtherAfue1">80</span>% AFUE)</td><td class="num" id="hpOtherGasQty">500 therms</td><td class="num" id="hpOtherGasCost">$1,041</td></tr>
-                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$1,115</td></tr>
+                  <tr><td>Propane furnace (<span id="hpOtherAfue2">80</span>% AFUE)</td><td class="num" id="hpOtherPropQty">547 gal</td><td class="num" id="hpOtherPropCost">$1,123</td></tr>
                   <tr><td>Heating oil furnace (<span id="hpOtherAfue3">80</span>% AFUE)</td><td class="num" id="hpOtherOilQty">—</td><td class="num" id="hpOtherOilCost">—</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="field-note" id="hpOtherNote" style="margin-top:8px;">Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 14, 2026 where published. Not published for Illinois: heating oil.</p>
+            <p class="field-note" id="hpOtherNote" style="margin-top:8px;">Propane and heating oil use the same AFUE you entered and the EIA state prices for the week of December 21, 2026 where published. Not published for Illinois: heating oil.</p>
             <div class="note-box">
               <p><strong>What's not included</strong>Equipment and installation cost, maintenance, duct work, auxiliary/backup heat, thermostat behavior, and rebates or tax credits. Results are planning estimates, not a quote or professional advice.</p>
             </div>
@@ -340,15 +340,15 @@
       <p class="section-lead">Every number in the calculator starts from an EIA published state average. You can overwrite any price with your own utility rate.</p>
       <div class="table-wrap">
         <table>
-          <caption>Illinois vs U.S. average residential prices — EIA snapshot checked December 24, 2026</caption>
+          <caption>Illinois vs U.S. average residential prices — EIA snapshot checked December 25, 2026</caption>
           <thead>
             <tr><th scope="col">Fuel</th><th scope="col" class="num">Illinois</th><th scope="col" class="num">U.S. average</th><th scope="col">Data period</th><th scope="col">Source</th></tr>
           </thead>
           <tbody>
             <tr><td>Electricity</td><td class="num">19.95 ¢/kWh</td><td class="num">18.64 ¢/kWh</td><td>October 2026</td><td><a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">EIA Electric Power Monthly, Table 5.6.A</a></td></tr>
             <tr><td>Natural gas</td><td class="num">$21.58 / Mcf<br>($2.08 / therm)</td><td class="num">$26.05 / Mcf<br>($2.51 / therm)</td><td>September 2026</td><td><a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">EIA Natural Gas Monthly, Average Residential Price</a></td></tr>
-            <tr><td>Propane (excl. taxes)</td><td class="num">$2.039 / gal</td><td class="num">$2.808 / gal</td><td>Week of Dec 14, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
-            <tr><td>Heating oil, No. 2 (excl. taxes)</td><td class="num">Not published</td><td class="num">$4.828 / gal</td><td>Week of Dec 14, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
+            <tr><td>Propane (excl. taxes)</td><td class="num">$2.054 / gal</td><td class="num">$2.808 / gal</td><td>Week of Dec 21, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
+            <tr><td>Heating oil, No. 2 (excl. taxes)</td><td class="num">Not published</td><td class="num">$4.828 / gal</td><td>Week of Dec 21, 2026</td><td><a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">EIA Weekly Heating Oil and Propane Update</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -401,7 +401,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><strong>Minimum-efficiency heat pump (7.5 HSPF2, COP 2.20):</strong> 5,329 kWh × $0.1995 = $1,063/yr — $22 more than the 80% furnace and $187 more than a 95% furnace.</li>
           <li><strong>Cold-climate ratings:</strong> 8.1 HSPF2 ducted (COP 2.37) ≈ $987/yr; 8.5 HSPF2 (COP 2.49) ≈ $939/yr; 10 HSPF2 (COP 2.93) ≈ $798/yr — $78 less than a 95% furnace and $243 less than an 80% furnace.</li>
           <li><strong>Backup resistance heat:</strong> at 19.95¢/kWh, one MMBtu from electric resistance strips at COP 1 costs 293.07 × $0.1995 = <strong>$58.46</strong>, against $26.01 from an 80% gas furnace and $22.49 from a COP 2.6 heat pump. A strip-heat hour costs about 2.2 times as much as the same heat from gas.</li>
-          <li><strong>Propane furnace (80% AFUE):</strong> 547 gallons × $2.039 = $1,115/yr (95% AFUE: $939). The COP 2.6 heat pump saves $215/yr against it. Heating oil: no Illinois price in the EIA update, so the calculator shows “—”.</li>
+          <li><strong>Propane furnace (80% AFUE):</strong> 547 gallons × $2.054 = $1,123/yr (95% AFUE: $946). The COP 2.6 heat pump saves $223/yr against it. Heating oil: no Illinois price in the EIA update, so the calculator shows “—”.</li>
         </ul>
       </div>
     </section>
@@ -437,7 +437,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><strong>2. Stopping at the 80% furnace comparison.</strong> Most replacement quotes in Illinois are condensing furnaces. Against a 95% AFUE furnace ($876/yr) the COP 2.6 heat pump costs $23/yr more, and a 98% furnace ($849/yr) needs a heat pump above COP 2.75. Units manufactured on or after December 18, 2028 must meet 95% AFUE under federal standards.</li>
           <li><strong>3. Treating all of Illinois like Chicago.</strong> Southern Illinois is zone 4A with a materially smaller heating load. Entering 40 MMBtu for a zone 4A home overstates both annual costs and the dollar difference; start from the Mild (20) or Average (35) preset.</li>
           <li><strong>4. Assuming Illinois electricity is cheap.</strong> Illinois electricity (19.95¢/kWh) is above the U.S. average, so the state is a harder market for heat pumps than the national numbers suggest. Compare the break-even COP (2.25 vs 80%, 2.67 vs 95%) with the HSPF2 of the model you are quoted.</li>
-          <li><strong>5. Substituting the U.S. heating-oil price for Illinois.</strong> EIA's weekly update publishes an Illinois propane price ($2.039/gal) but no Illinois heating-oil price. The calculator shows “—” for oil; use your supplier's current per-gallon price in the field instead of the national $4.828/gal.</li>
+          <li><strong>5. Substituting the U.S. heating-oil price for Illinois.</strong> EIA's weekly update publishes an Illinois propane price ($2.054/gal) but no Illinois heating-oil price. The calculator shows “—” for oil; use your supplier's current per-gallon price in the field instead of the national $4.756/gal.</li>
           <li><strong>6. Ignoring auxiliary heat and the 25C credit's end.</strong> Resistance backup at 19.95¢/kWh costs $58.46/MMBtu — 2.2 times gas heat — and the federal Section 25C tax credit ended December 31, 2025. Ask for room-by-room load calculations and capacity at your design temperature, and confirm any Illinois or utility incentive in writing before you sign.</li>
         </ul>
       </div>
@@ -448,7 +448,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <p class="section-lead">Annual operating cost for 40 MMBtu of delivered heat, EIA October 2026 electricity and September 2026 natural gas prices, heat pump COP 2.6, and an 80% AFUE gas furnace.</p>
       <div class="table-wrap">
         <table>
-          <caption>Heat pump vs 80% AFUE gas furnace around Illinois (checked December 24, 2026)</caption>
+          <caption>Heat pump vs 80% AFUE gas furnace around Illinois (checked December 25, 2026)</caption>
           <thead>
             <tr><th scope="col">State</th><th scope="col" class="num">Electricity (¢/kWh)</th><th scope="col" class="num">Natural gas ($/Mcf)</th><th scope="col" class="num">Heat pump (COP 2.6)</th><th scope="col" class="num">Gas furnace (80% AFUE)</th><th scope="col">Lower-cost option</th></tr>
           </thead>
@@ -471,9 +471,9 @@ Cost per MMBtu  = Annual cost ÷ Demand
       <h2>Data &amp; sources</h2>
       <div class="panel">
         <ul class="source-list">
-          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). Illinois residential average 19.95 ¢/kWh; U.S. average 18.64 ¢/kWh. Checked December 24, 2026.</li>
+          <li><strong>Electricity:</strong> U.S. Energy Information Administration, <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" rel="noopener">Electric Power Monthly, Table 5.6.A</a> — data for <strong>October 2026</strong>, released <strong>December 22, 2026</strong> (next release January 25, 2027). Illinois residential average 19.95 ¢/kWh; U.S. average 18.64 ¢/kWh. Checked December 25, 2026.</li>
           <li><strong>Natural gas:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_pri_sum_a_EPG0_PRS_DMcf_m.htm" rel="noopener">Average Residential Price (Natural Gas Monthly)</a> — data for <strong>September 2026</strong>, released <strong>November 30, 2026</strong> (next release December 31, 2026). Illinois $21.58/Mcf; U.S. average $26.05/Mcf.</li>
-          <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 14, 2026</strong>, released <strong>December 16, 2026</strong> (next release December 23, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. Illinois: propane $2.039/gal, excluding taxes; no Illinois heating-oil price published.</li>
+          <li><strong>Propane &amp; heating oil:</strong> U.S. EIA, <a href="https://www.eia.gov/petroleum/heatingoilpropane/" rel="noopener">Weekly Heating Oil and Propane Update</a> — week of <strong>December 21, 2026</strong>, released <strong>December 23, 2026</strong> (next release December 30, 2026). <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPLLPA_PRS_DPGAL_W.htm" rel="noopener">Propane table</a> · <a href="https://www.eia.gov/dnav/pet/pet_pri_wfr_a_EPD2F_PRS_DPGAL_W.htm" rel="noopener">Heating oil table</a>. Illinois: propane $2.054/gal, excluding taxes; no Illinois heating-oil price published.</li>
           <li><strong>Gas heat content &amp; Btu factors:</strong> U.S. EIA, <a href="https://www.eia.gov/dnav/ng/ng_cons_heat_a_EPG0_VGTH_BTUCF_A.htm" rel="noopener">Heat Content of Natural Gas Delivered to Consumers</a> (1,037 Btu/cf annual 2025; 1,033 Btu/cf September 2026) and <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php" rel="noopener">Energy Explained — British thermal units</a> (1 kWh = 3,412 Btu; 1 therm = 100,000 Btu; propane 91,452 Btu/gal; heating oil 138,500 Btu/gal).</li>
           <li><strong>Climate zones:</strong> International Code Council, <a href="https://codes.iccsafe.org/content/IECC2021P2/chapter-3-ce-general-requirements" rel="noopener">2021 IECC Chapter 3</a>, Table C301.1 (county climate zones) and Table C301.3 (HDD65°F definitions); Pacific Northwest National Laboratory, <a href="https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-33270.pdf" rel="noopener">PNNL-33270</a> (Building America climate zones by county, 2022).</li>
           <li><strong>Heating degree days:</strong> NOAA NWS Chicago, <a href="https://www.weather.gov/lot/chicago_normals" rel="noopener">Chicago (O'Hare) 1991–2020 Climate Normals</a> — 5,974 HDD65°F, 1,003 CDD65°F per year (from NOAA NCEI 1991–2020 normals).</li>
@@ -498,7 +498,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
         </details>
         <details>
           <summary>What about propane and heating oil furnaces in Illinois?</summary>
-          <p>At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-14, 2026 propane price for Illinois ($2.039/gal) gives a propane furnace about $1,115 a year (547 gallons); at 95% AFUE, about $939. EIA's weekly update does not publish an Illinois heating oil price, so the calculator shows “—” for heating oil in Illinois — do not substitute the U.S. average without checking your local supplier's price.</p>
+          <p>At the same 40 MMBtu and 80% AFUE, EIA's week-of-December-21, 2026 propane price for Illinois ($2.054/gal) gives a propane furnace about $1,123 a year (547 gallons); at 95% AFUE, about $946. EIA's weekly update does not publish an Illinois heating oil price, so the calculator shows “—” for heating oil in Illinois — do not substitute the U.S. average without checking your local supplier's price.</p>
         </details>
         <details>
           <summary>Does the calculator include Illinois rebates or installation costs?</summary>
@@ -534,10 +534,16 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <p>At Illinois prices, a UEF 3.3 heat pump water heater runs about $232/yr against $426/yr for a gas tank.</p>
           <a class="card-link" href="heat-pump-water-heater-cost.html?state=IL">Open the calculator</a>
         </article>
+        <article class="card">
+          <span class="tag">Heating</span>
+          <h3>Dual-Fuel Heat Pump Switchover Temperature Calculator</h3>
+          <p>Illinois prices with the example COP curve: the economic switchover against an 80% AFUE gas furnace is about 11°F (break-even COP 2.25).</p>
+          <a class="card-link" href="dual-fuel-heat-pump-crossover-temperature-calculator.html?state=IL">Open the switchover calculator</a>
+        </article>
       </div>
     </section>
 
-    <p class="updated">Last updated: December 24, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
+    <p class="updated">Last updated: December 25, 2026. Prices are historical averages and change monthly or weekly — re-check before making a purchase. See our <a href="disclaimer.html">disclaimer</a> and <a href="about.html">methodology</a>.</p>
   </div>
 </main>
 
@@ -557,6 +563,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
           <li><a href="heat-pump-water-heater-cold-garage-cost.html">HPWH in a Cold Garage</a></li>
           <li><a href="thermostat-1-degree-savings-calculator.html">Thermostat 1°F Savings</a></li>
           <li><a href="groundwater-temperature-by-state-water-heater.html">Groundwater by State</a></li>
+          <li><a href="dual-fuel-heat-pump-crossover-temperature-calculator.html">Dual-Fuel Switchover Temp</a></li>
           <li><a href="/">All calculators</a></li>
         </ul>
       </div>
@@ -571,7 +578,7 @@ Cost per MMBtu  = Annual cost ÷ Demand
       </div>
     </div>
     <div class="footer-legal">
-      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 24, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
+      <p>Data: U.S. Energy Information Administration (EIA) and U.S. Department of Energy (DOE). Prices checked December 25, 2026. Estimates only — not a quote or professional advice. HomeHeatCalc is not affiliated with or endorsed by EIA, DOE, EPA, or ENERGY STAR.</p>
       <p>© 2026 HomeHeatCalc. All rights reserved.</p>
     </div>
   </div>
